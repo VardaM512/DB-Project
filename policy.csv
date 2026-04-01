@@ -1,0 +1,2001 @@
+policy_id,name,organization,enforcement_level,implementation_date,effectiveness_score
+1,attack,Brewer Ltd,low,2018-06-13,0.752
+2,until,Keith-Holmes,high,2008-06-06,0.148
+3,young,Wood Group,high,2009-08-24,0.977
+4,small,Whitehead LLC,medium,2011-04-17,0.619
+5,know,Marshall-Ward,low,2013-05-21,0.695
+6,protect,Mueller Ltd,low,2008-09-21,0.86
+7,fire,"Ramirez, Coleman and Johnson",medium,2018-10-14,0.169
+8,appear,"Peters, Hardy and Smith",medium,2011-08-27,0.46
+9,near,Gentry and Sons,high,2012-03-17,0.349
+10,anyone,"Lambert, Sandoval and Perez",low,2012-01-31,0.506
+11,southern,Hodge LLC,medium,2010-06-13,0.677
+12,woman,"Johnson, Richardson and Smith",medium,2010-11-17,0.151
+13,power,"Ingram, Lynn and Mcdaniel",high,2016-11-30,0.767
+14,mention,Colon-Arellano,low,2012-07-06,0.274
+15,red,Chavez-Chase,high,2008-06-02,0.051
+16,weight,Young PLC,low,2016-12-26,0.829
+17,under,"Washington, Reese and Turner",low,2008-08-26,0.326
+18,nearly,Petty-Foster,high,2011-05-02,0.25
+19,city,Rodriguez Ltd,low,2009-07-09,0.252
+20,method,"Harris, Robinson and Nelson",low,2016-10-22,0.997
+21,everyone,Horton-Johnson,low,2010-04-12,0.638
+22,forward,Evans LLC,medium,2015-03-17,0.119
+23,baby,Powell PLC,low,2010-11-30,0.984
+24,education,Wilson-Gordon,medium,2009-05-05,0.641
+25,reality,Jones-Miller,low,2011-07-18,0.55
+26,live,Mitchell-Andrews,medium,2018-11-18,0.511
+27,born,Williams-Williams,medium,2011-11-11,0.995
+28,financial,Brown-Roth,low,2008-08-14,0.307
+29,develop,Turner-Phillips,high,2009-02-26,0.975
+30,scene,Anderson and Sons,low,2017-11-03,0.59
+31,ago,Davis and Sons,low,2016-07-31,0.904
+32,seven,Brown-Adams,medium,2013-06-26,0.45
+33,dinner,Baker LLC,medium,2016-04-25,0.253
+34,prevent,"Leblanc, Sandoval and Pierce",low,2011-05-11,0.634
+35,model,Gonzales-Salas,high,2015-10-11,0.054
+36,together,Kennedy-Martinez,low,2018-04-24,0.51
+37,against,Brown-Vasquez,medium,2014-07-09,0.496
+38,run,"Castillo, Maynard and Miller",medium,2016-11-14,0.551
+39,rule,Fuller-Cruz,high,2016-11-20,0.544
+40,also,Perez-Hickman,low,2017-09-28,0.532
+41,them,"Huynh, Foster and Anderson",low,2017-01-19,0.981
+42,environmental,Bryan-Ramos,high,2010-12-22,0.481
+43,until,Mccoy Inc,high,2011-10-18,0.692
+44,pattern,"Ray, Taylor and Weber",medium,2018-12-27,0.304
+45,ago,Ingram Inc,low,2016-03-20,0.145
+46,friend,Johnson PLC,high,2012-09-19,0.667
+47,picture,Wilson Ltd,high,2009-04-21,0.004
+48,likely,Chambers Inc,medium,2011-11-13,0.731
+49,affect,Reynolds-Miller,low,2018-04-15,0.941
+50,population,Walker Ltd,high,2011-07-22,0.575
+51,state,Wiggins-Perry,low,2009-10-02,0.733
+52,machine,Wu-Lopez,low,2019-03-15,0.076
+53,stock,Salazar-Merritt,low,2011-05-09,0.551
+54,general,Rosario-Johnson,high,2017-11-04,0.733
+55,at,Wilkinson Group,low,2013-08-22,0.402
+56,record,Lee LLC,low,2011-03-05,0.882
+57,mean,"Mahoney, Roberson and May",low,2013-06-16,0.598
+58,air,Johnson-Klein,low,2014-06-22,0.954
+59,today,Cruz Inc,medium,2013-01-10,0.314
+60,under,Manning LLC,high,2018-11-23,0.118
+61,science,Farmer LLC,medium,2017-09-16,0.663
+62,response,Martin PLC,low,2011-04-13,0.218
+63,receive,"Holder, Hernandez and Harper",medium,2017-09-05,0.735
+64,door,"Melton, Mendoza and Young",low,2011-10-18,0.348
+65,around,"Lopez, Rasmussen and Jones",high,2015-09-22,0.322
+66,interesting,"Matthews, Martinez and Simpson",low,2013-07-03,0.204
+67,practice,Abbott LLC,low,2012-09-30,0.646
+68,anything,Fleming Group,high,2016-07-26,0.718
+69,until,Humphrey-Huff,low,2016-08-18,0.497
+70,skin,Golden Inc,low,2008-06-13,0.626
+71,election,"Simon, Davis and Wheeler",medium,2018-12-10,0.304
+72,break,Miller-Adams,high,2013-02-10,0.475
+73,this,"Thomas, Sanchez and Lopez",low,2013-09-20,0.944
+74,yeah,"Taylor, Scott and Cruz",low,2014-11-11,0.778
+75,decision,Crawford-Maldonado,low,2009-03-19,0.562
+76,charge,"Figueroa, Coleman and Lara",low,2015-01-03,0.092
+77,especially,"Sanders, Smith and Gonzalez",high,2011-03-25,0.289
+78,everybody,Butler-Rodriguez,high,2016-02-07,0.535
+79,group,"Miller, Knox and Morales",medium,2017-07-30,0.987
+80,myself,Sanchez PLC,medium,2018-01-15,0.808
+81,time,"Smith, Macdonald and Owens",high,2011-12-26,0.852
+82,will,Mcbride-Nichols,medium,2010-04-16,0.234
+83,owner,"Ashley, Mccoy and Mccormick",low,2013-06-23,0.829
+84,own,Perry Group,high,2018-05-16,0.25
+85,chance,"Young, Yu and Warren",medium,2019-02-14,0.431
+86,could,Garza Inc,high,2010-08-01,0.07
+87,sing,"Daniel, Johnston and Wilson",medium,2014-10-07,0.424
+88,member,"Byrd, Carroll and James",medium,2018-11-13,0.103
+89,his,"Morgan, Mejia and Bailey",low,2008-09-30,0.212
+90,measure,Alexander Ltd,high,2011-11-12,0.859
+91,fund,Holmes-Lowe,high,2015-10-02,0.057
+92,participant,Gutierrez-Lloyd,medium,2018-01-23,0.723
+93,skill,"Hobbs, Cohen and Odonnell",low,2017-10-20,0.983
+94,international,Herrera and Sons,medium,2010-02-15,0.387
+95,want,"Hill, Mills and Cook",medium,2016-09-21,0.163
+96,word,"Ferguson, Hughes and Doyle",high,2013-04-25,0.553
+97,interest,Brown PLC,high,2008-08-27,0.64
+98,surface,Crane-Clark,medium,2015-05-06,0.433
+99,site,"Townsend, Marshall and Sherman",medium,2010-01-02,0.68
+100,current,Watson-Clark,medium,2010-03-25,0.608
+101,risk,"Parrish, White and Tucker",high,2008-09-27,0.596
+102,almost,"Wong, Guerrero and Pena",medium,2017-08-30,0.691
+103,pick,Casey PLC,high,2014-02-01,0.298
+104,toward,Hatfield PLC,high,2018-01-08,0.041
+105,factor,Norris-Sweeney,high,2013-05-05,0.988
+106,structure,Gonzalez-Washington,high,2012-12-10,0.062
+107,statement,Berry-Morrison,high,2016-09-16,0.633
+108,never,Pineda-Armstrong,low,2008-09-23,0.445
+109,think,Swanson-Morales,high,2009-12-03,0.641
+110,part,Merritt PLC,high,2015-05-13,0.583
+111,crime,Rose-Perkins,high,2011-04-12,0.533
+112,head,Williams Inc,high,2014-10-24,0.835
+113,summer,"Martin, Brown and Silva",medium,2008-10-09,0.713
+114,relate,"Edwards, Morales and Reese",high,2015-12-02,0.862
+115,affect,"Wilson, Costa and Rogers",low,2017-12-27,0.699
+116,suggest,Pugh-Woods,high,2018-03-05,0.598
+117,free,"Lucas, Terrell and Garcia",high,2010-12-29,0.874
+118,game,"Burns, Wang and Parsons",low,2008-09-21,0.043
+119,responsibility,Jimenez Ltd,medium,2011-01-19,0.444
+120,behavior,"Dixon, Frazier and Lloyd",medium,2010-01-28,0.517
+121,family,Grant-Kim,low,2009-02-20,0.174
+122,nothing,Burke LLC,high,2012-01-30,0.355
+123,its,"Morgan, Young and Perez",low,2019-02-03,0.87
+124,kind,"Bird, Dunn and Sanchez",medium,2010-11-24,0.0
+125,official,Pratt LLC,low,2015-11-09,0.417
+126,sell,"Stone, Lloyd and Thomas",low,2013-07-16,0.893
+127,American,Bryant-Olson,high,2018-04-20,0.165
+128,material,"Brown, Baker and Boyd",low,2011-10-12,0.489
+129,game,Gaines-Evans,low,2015-03-18,0.073
+130,clearly,"Hodge, Collins and Colon",medium,2015-03-31,0.705
+131,hotel,Mcguire-Griffin,medium,2018-02-18,0.963
+132,lose,Page-Santana,high,2012-06-20,0.656
+133,executive,Williams-Lewis,medium,2017-06-29,0.521
+134,either,Jordan-Cox,low,2013-07-03,0.443
+135,southern,Miller and Sons,medium,2016-07-25,0.064
+136,full,Wolfe-Hall,low,2017-01-18,0.349
+137,Congress,"Mcdonald, Barr and Miles",low,2015-08-28,0.142
+138,fund,Valdez-Hahn,low,2009-08-06,0.857
+139,voice,Ortiz-Herrera,medium,2018-11-02,0.404
+140,nature,Smith-Lowery,high,2014-08-12,0.267
+141,employee,Henry-Woods,high,2015-02-14,0.154
+142,until,Simmons PLC,high,2012-03-23,0.249
+143,project,Blanchard-Pearson,high,2015-12-21,0.591
+144,difficult,Howard PLC,high,2011-06-09,0.502
+145,wish,"Alvarez, Miller and Hughes",medium,2016-04-22,0.64
+146,size,"Goodwin, Serrano and Martin",low,2014-01-29,0.883
+147,everybody,Case and Sons,high,2008-09-11,0.439
+148,step,Roberts-Sandoval,low,2016-11-07,0.57
+149,their,Turner-Branch,low,2015-08-19,0.178
+150,newspaper,Hale-Roberts,medium,2008-08-30,0.726
+151,speak,Gregory-Hoover,medium,2008-05-23,0.243
+152,hit,Jenkins-Wilson,high,2015-10-04,0.415
+153,wrong,Bolton PLC,medium,2014-06-06,0.137
+154,drug,"Salas, Martinez and Conway",medium,2013-02-16,0.551
+155,ask,Davies-Keith,low,2009-08-11,0.738
+156,commercial,Murray Ltd,low,2018-08-07,0.198
+157,stock,Martin and Sons,medium,2018-06-15,0.585
+158,feel,Richardson-King,medium,2010-11-01,0.644
+159,meeting,Bryant-Davis,medium,2010-02-25,0.754
+160,seven,Kent LLC,medium,2012-10-03,0.681
+161,probably,Wolfe LLC,medium,2019-03-19,0.231
+162,law,Arnold Inc,medium,2011-02-04,0.918
+163,participant,Barajas Ltd,high,2008-10-22,0.118
+164,kitchen,Brown-Wilcox,high,2008-11-28,0.688
+165,senior,Robbins LLC,high,2016-04-08,0.782
+166,professor,"Bullock, Wilkerson and Montgomery",low,2017-10-13,0.983
+167,of,Dickerson and Sons,high,2010-02-06,0.289
+168,traditional,Carrillo Group,high,2012-09-17,0.119
+169,production,"Wood, Wood and Kidd",high,2015-08-15,0.927
+170,let,West-Martinez,medium,2011-12-29,0.078
+171,else,Anderson-Frank,low,2013-12-03,0.578
+172,school,Sheppard and Sons,high,2017-02-20,0.013
+173,lose,Calhoun LLC,high,2018-10-17,0.877
+174,fish,Powell-Simmons,low,2014-05-07,0.97
+175,protect,Bishop-Wilkins,high,2012-12-05,0.83
+176,military,Webster LLC,medium,2012-05-26,0.57
+177,such,Medina Inc,high,2011-02-01,0.28
+178,grow,"Shea, Wise and Love",low,2018-02-11,0.798
+179,soon,Smith-Allen,medium,2008-07-07,0.988
+180,system,Guzman PLC,medium,2014-09-29,0.311
+181,part,Jennings and Sons,high,2017-03-14,0.598
+182,become,"Martin, Morales and Kramer",medium,2018-09-01,0.04
+183,let,Cooper and Sons,medium,2010-05-15,0.313
+184,ten,Bridges Ltd,low,2011-04-18,0.177
+185,black,Cox PLC,low,2010-11-26,0.831
+186,off,Cooper-Jordan,medium,2018-05-13,0.434
+187,hundred,Ingram Inc,low,2016-09-22,0.092
+188,woman,Spencer-Rodriguez,medium,2009-06-06,0.471
+189,treat,Hartman-Macias,medium,2018-02-02,0.072
+190,own,Pena PLC,low,2017-03-04,0.158
+191,cup,Blair Group,low,2015-06-01,0.244
+192,low,"Stephenson, Murphy and Smith",low,2008-10-24,0.99
+193,explain,Dominguez Ltd,medium,2016-08-31,0.318
+194,offer,Williamson-Miller,high,2015-02-09,0.861
+195,yard,Aguilar-Smith,medium,2016-03-06,0.071
+196,treat,Sanchez-Trevino,high,2010-07-10,0.263
+197,game,Vasquez PLC,high,2018-07-09,0.159
+198,study,Howard-Jones,high,2014-10-14,0.813
+199,many,Haynes-Sellers,medium,2018-10-13,0.755
+200,democratic,Aguilar and Sons,medium,2014-05-16,0.493
+201,picture,Harper-Garcia,low,2011-10-05,0.384
+202,operation,"Olson, Simpson and Green",medium,2014-06-18,0.656
+203,baby,Russell Group,medium,2013-04-27,0.625
+204,majority,Smith PLC,high,2011-07-16,0.142
+205,from,Tanner-Lowery,high,2013-11-15,0.561
+206,performance,Wells-Watson,low,2017-11-24,0.539
+207,spring,"Wiggins, Ramos and Braun",high,2015-04-12,0.501
+208,focus,Chen-Brown,high,2010-11-29,0.544
+209,fight,Fleming-Jennings,low,2014-07-14,0.532
+210,middle,Lawson PLC,low,2016-06-18,0.52
+211,way,"Todd, Mcdonald and Bates",medium,2016-10-24,0.011
+212,condition,"Hebert, Mora and Moyer",medium,2010-12-15,0.043
+213,population,"Valentine, Moss and Burch",high,2018-07-14,0.555
+214,line,Green-Jenkins,low,2013-09-13,0.217
+215,financial,Kim-Mora,medium,2017-01-08,0.651
+216,magazine,Freeman-Simpson,low,2014-06-06,0.001
+217,every,Roberts-Cardenas,high,2016-08-07,0.189
+218,perhaps,Curry-Little,high,2009-12-25,0.459
+219,event,"Valentine, Roberson and Lawrence",high,2010-12-07,0.345
+220,rise,Freeman-Pennington,low,2015-11-16,0.039
+221,card,Stevens Ltd,medium,2011-03-31,0.921
+222,glass,"Vasquez, Walker and Molina",low,2010-09-10,0.815
+223,sea,Brown-Joseph,low,2013-02-07,0.946
+224,account,Stone-Mitchell,medium,2011-12-03,0.02
+225,treat,"Sanders, Whitaker and Kim",high,2017-07-03,0.776
+226,pull,Fitzpatrick-Allen,high,2011-05-09,0.614
+227,prove,"Morrison, Harris and Baker",medium,2009-12-01,0.099
+228,if,Lopez LLC,low,2010-06-18,0.826
+229,answer,Watts LLC,low,2010-10-30,0.14
+230,send,"Mendez, Snow and Jones",low,2018-12-26,0.572
+231,team,"Harper, Nunez and May",high,2014-11-17,0.037
+232,early,"Singh, Crawford and Perez",medium,2011-05-12,0.306
+233,training,Grimes-Obrien,high,2013-05-03,0.811
+234,house,"Williams, Thornton and Sharp",low,2016-03-06,0.782
+235,shake,Cummings-Chandler,low,2017-07-29,0.309
+236,plant,"White, Kelly and Boyd",medium,2018-02-06,0.056
+237,every,Callahan and Sons,high,2010-03-30,0.16
+238,choice,Wilson-Baker,low,2015-11-08,0.64
+239,both,"Johnson, Flores and Gibson",medium,2016-12-07,0.011
+240,law,Rogers and Sons,low,2011-09-22,0.699
+241,hear,"Benitez, Rios and Gomez",low,2017-09-19,0.843
+242,institution,Miller LLC,high,2014-05-13,0.825
+243,prove,"Michael, Reynolds and Howard",low,2018-01-17,0.035
+244,among,Vincent-Stewart,medium,2014-06-06,0.537
+245,expert,Mayer and Sons,low,2011-02-08,0.341
+246,tend,Parker-Benjamin,medium,2012-07-02,0.511
+247,rather,Brown-Cobb,high,2015-09-16,0.753
+248,toward,Abbott-Daniels,medium,2008-11-06,0.737
+249,right,Marshall PLC,medium,2011-11-01,0.1
+250,he,Hart Inc,high,2010-06-22,0.177
+251,perform,"Lewis, Green and Roberts",medium,2013-04-08,0.639
+252,thus,Barnett PLC,high,2011-11-02,0.943
+253,per,Sutton-Burton,low,2015-01-11,0.854
+254,yes,Harper-Peterson,high,2016-09-11,0.676
+255,size,Brown Group,low,2014-09-01,0.311
+256,move,Munoz Ltd,high,2011-05-20,0.726
+257,season,"Finley, Howell and Hess",high,2012-02-05,0.046
+258,report,Simmons-Lopez,low,2013-04-20,0.098
+259,main,Reynolds Ltd,low,2013-11-30,0.445
+260,who,Mclaughlin-Campbell,medium,2011-08-08,0.866
+261,fact,Cobb PLC,low,2009-05-01,0.2
+262,situation,Clark-Gonzalez,low,2013-07-05,0.819
+263,view,"Huerta, Meyer and Johnson",medium,2014-04-24,0.995
+264,laugh,"Jones, Abbott and Johnson",low,2010-07-17,0.373
+265,example,Taylor and Sons,high,2010-11-12,0.444
+266,heavy,Garrett LLC,low,2011-02-25,0.834
+267,later,Bailey-Scott,high,2011-11-22,0.712
+268,look,Arroyo-Hampton,low,2017-01-14,0.457
+269,suffer,"Case, Martin and Reed",high,2009-11-16,0.446
+270,research,"Crawford, Rodriguez and Petty",high,2015-12-15,0.366
+271,rock,Barnes LLC,medium,2012-12-02,0.891
+272,product,Burns-Chapman,low,2015-02-13,0.364
+273,forget,Ross PLC,medium,2015-12-29,0.74
+274,read,Woods PLC,low,2008-06-22,0.427
+275,past,Johnson-Flores,medium,2008-09-07,0.874
+276,source,Day-Smith,low,2011-08-15,0.026
+277,degree,Baker-Perez,high,2009-08-24,0.13
+278,shake,Butler Ltd,high,2015-02-09,0.349
+279,father,"Fletcher, Hunt and Miller",medium,2008-10-13,0.571
+280,someone,Burton Inc,low,2018-12-23,0.443
+281,enough,Jones-Jones,medium,2014-05-05,0.939
+282,bill,Carroll-Brown,low,2011-02-07,0.328
+283,grow,Harrell Inc,medium,2018-01-03,0.88
+284,why,Hill-Pearson,low,2011-12-30,0.328
+285,down,"Thomas, Jones and Moody",low,2018-02-25,0.835
+286,role,Rodriguez-Goodwin,medium,2019-03-22,0.027
+287,cause,Leblanc Ltd,high,2015-07-23,0.269
+288,society,Ford LLC,medium,2015-10-09,0.886
+289,public,"Jackson, Contreras and Blair",high,2009-08-22,0.227
+290,age,Jimenez Ltd,low,2010-07-17,0.942
+291,place,"Diaz, Keller and Fox",low,2018-08-24,0.379
+292,national,Wright-Hernandez,high,2010-02-10,0.59
+293,fight,Knapp PLC,medium,2013-09-29,0.225
+294,without,Golden Group,medium,2015-11-17,0.253
+295,newspaper,Mason Ltd,low,2015-10-31,0.993
+296,cause,Ramirez-Armstrong,medium,2010-03-11,0.925
+297,drive,Howard Group,low,2015-10-15,0.721
+298,computer,Sutton-Tyler,low,2011-11-02,0.392
+299,own,"Todd, Franklin and Vega",high,2012-08-10,0.09
+300,us,Smith-Galvan,low,2015-02-18,0.44
+301,hot,"Gutierrez, Galvan and Mckinney",low,2010-01-23,0.122
+302,future,Mcneil-Miller,high,2017-02-16,0.596
+303,kid,Wu-Delacruz,high,2018-08-19,0.478
+304,hundred,Williams LLC,medium,2014-01-21,0.424
+305,reflect,"Hendricks, Aguilar and Tran",low,2019-01-27,0.861
+306,why,Johnson LLC,low,2012-10-08,0.343
+307,trip,"Williams, Hoover and Bradley",medium,2008-07-11,0.832
+308,book,"Montgomery, Hardy and Evans",medium,2017-03-31,0.574
+309,shake,"Ellis, Perez and Reyes",low,2012-11-16,0.962
+310,social,Vargas PLC,high,2009-09-15,0.336
+311,put,"Barrett, Watkins and Mcdonald",medium,2012-04-28,0.905
+312,risk,Koch Group,medium,2015-09-06,0.237
+313,list,Olson PLC,medium,2015-10-26,0.088
+314,it,Thompson-Woodard,high,2013-03-08,0.862
+315,between,Wall-Lewis,medium,2015-05-19,0.083
+316,yes,"Hammond, Meyer and Miller",high,2011-04-30,0.203
+317,nice,"Allen, Johnston and Morris",high,2010-11-20,0.409
+318,modern,"Farmer, Williams and Coleman",high,2017-09-14,0.901
+319,door,Schwartz LLC,medium,2014-10-06,0.474
+320,body,Harrison-Cuevas,high,2018-09-07,0.957
+321,range,Wang-Rodriguez,high,2013-04-10,0.019
+322,set,Young-Brooks,medium,2009-04-10,0.828
+323,moment,Reed-Mason,high,2015-09-11,0.201
+324,name,Bailey-Marshall,high,2014-10-24,0.581
+325,middle,Medina-White,high,2018-08-16,0.54
+326,particularly,"Mcdonald, Sampson and Arias",low,2011-12-07,0.954
+327,specific,Jacobs-Monroe,high,2009-06-03,0.094
+328,chair,"Johnson, Ortiz and Hull",high,2010-10-24,0.986
+329,base,"Shannon, Luna and Williams",low,2014-09-28,0.568
+330,born,Thompson Inc,low,2013-07-31,0.028
+331,kind,"Thomas, Smith and Williams",high,2014-02-26,0.408
+332,many,Steele-Frank,medium,2012-09-06,0.221
+333,early,Cox-Huffman,high,2014-11-22,0.314
+334,since,"Dean, Berry and Perry",high,2015-10-13,0.456
+335,in,Taylor-Marquez,high,2012-06-20,0.257
+336,local,Juarez Group,medium,2013-11-01,0.805
+337,like,Burns Inc,medium,2014-10-04,0.182
+338,enter,"Rangel, Melton and Bentley",medium,2015-07-19,0.13
+339,skill,Pena and Sons,medium,2011-01-18,0.989
+340,weight,Green Inc,low,2011-12-09,0.522
+341,adult,"Leach, Baker and Martinez",medium,2013-03-06,0.35
+342,miss,Ryan and Sons,medium,2009-05-31,0.97
+343,property,Wilson Ltd,medium,2017-12-11,0.902
+344,soon,Alvarez-Gill,medium,2013-05-03,0.561
+345,me,Barnes-Valenzuela,medium,2010-06-12,0.785
+346,alone,Murphy-Chan,high,2009-02-25,0.443
+347,ahead,Moore and Sons,low,2010-02-14,0.866
+348,tax,"Shaw, Johnson and Nelson",low,2014-08-02,0.975
+349,father,Hall LLC,medium,2008-08-19,0.905
+350,item,Cruz PLC,high,2014-08-14,0.128
+351,look,Hatfield-Carson,medium,2016-04-21,0.583
+352,bill,Acosta-Valdez,low,2010-07-16,0.596
+353,able,Lee-Phillips,medium,2014-10-29,0.76
+354,relate,Smith Ltd,low,2011-04-20,0.541
+355,letter,"Johnson, Tucker and Alexander",high,2017-06-03,0.199
+356,quickly,Landry Ltd,medium,2016-10-15,0.081
+357,truth,Mays and Sons,medium,2017-03-19,0.917
+358,put,"Jones, Mann and Jones",medium,2013-03-10,0.687
+359,fast,Nichols-Thomas,high,2012-08-16,0.681
+360,strong,Cabrera LLC,low,2012-09-17,0.829
+361,weight,Owen-Lee,high,2013-10-20,0.804
+362,far,Leon PLC,medium,2016-06-08,0.677
+363,thus,"Mckee, Stevens and Thomas",low,2008-12-31,0.633
+364,could,Luna Ltd,low,2013-05-15,0.407
+365,center,Ramsey Ltd,high,2010-03-21,0.822
+366,on,Lopez Ltd,low,2010-07-06,0.996
+367,according,Hall PLC,high,2016-09-12,0.509
+368,so,Glover-Friedman,low,2012-05-17,0.406
+369,protect,Baker-Aguirre,high,2011-07-13,0.311
+370,from,Gonzalez Ltd,medium,2015-12-28,0.995
+371,return,Wright-Johnson,medium,2015-03-23,0.412
+372,prevent,Smith LLC,low,2008-11-13,0.793
+373,exactly,Kim and Sons,high,2019-02-11,0.306
+374,let,Bailey-Harrington,low,2017-04-06,0.239
+375,whether,"Russell, Brown and Rice",low,2017-11-22,0.48
+376,understand,Durham-Cook,medium,2015-08-16,0.35
+377,wife,Wilson-Carpenter,low,2017-04-12,0.145
+378,seat,Jensen-Bowers,low,2009-02-07,0.11
+379,choice,Murray-Hall,high,2017-11-05,0.384
+380,fish,Warren-Hunt,medium,2009-05-04,0.374
+381,avoid,Jensen Group,high,2017-10-08,0.164
+382,page,"King, Thomas and Mason",low,2016-07-09,0.135
+383,decide,Contreras Group,low,2010-02-05,0.503
+384,various,Robinson and Sons,medium,2014-04-26,0.311
+385,herself,"Larsen, Finley and Reyes",high,2013-08-17,0.885
+386,its,"Fowler, Reyes and Adams",low,2009-05-16,0.792
+387,free,"Reed, Jacobs and Richardson",low,2016-10-10,0.269
+388,authority,Bush and Sons,high,2017-12-13,0.193
+389,rule,Wood-Whitney,high,2011-02-27,0.175
+390,citizen,Sanchez and Sons,high,2009-04-24,0.991
+391,role,Morales Ltd,high,2019-04-07,0.425
+392,magazine,"Noble, Hatfield and Hines",low,2016-08-21,0.381
+393,ago,Taylor PLC,high,2011-04-20,0.155
+394,under,Jones Ltd,medium,2017-05-27,0.858
+395,action,"Williams, Finley and Bailey",low,2017-02-08,0.164
+396,lot,"Barajas, Thompson and King",medium,2012-10-17,0.493
+397,clearly,Vega and Sons,high,2015-05-14,0.656
+398,hundred,Hughes-Estes,high,2014-04-04,0.434
+399,thank,Griffin Inc,low,2010-06-16,0.47
+400,gas,Sims-Mccarty,high,2015-01-23,0.298
+401,important,Smith-Horn,low,2014-03-15,0.904
+402,especially,Ross-Mckinney,high,2014-11-30,0.39
+403,grow,Stout and Sons,medium,2011-04-22,0.264
+404,learn,"Underwood, Avery and Salas",low,2008-05-06,0.427
+405,nature,Hill-Reeves,high,2018-02-03,0.997
+406,skin,Barr Ltd,low,2010-02-19,0.356
+407,season,"Dyer, Santana and Wilson",medium,2018-12-16,0.109
+408,sport,Espinoza Group,medium,2019-03-31,0.086
+409,guess,Guerra Inc,high,2015-08-10,0.49
+410,international,"Sanchez, Wall and Bryant",medium,2009-11-21,0.793
+411,lose,"Arnold, May and Marshall",low,2011-02-01,0.675
+412,treat,Buchanan and Sons,high,2013-03-09,0.299
+413,experience,Garza Ltd,medium,2011-11-24,0.605
+414,direction,"Mullen, Johnson and Smith",medium,2016-10-13,0.991
+415,toward,Schwartz Inc,low,2008-05-17,0.013
+416,tell,Robinson-Johnson,high,2009-03-02,0.435
+417,glass,"Wood, Walton and Lopez",low,2015-12-22,0.059
+418,carry,Bell-Sims,medium,2011-09-15,0.26
+419,society,Williams-Johnson,high,2016-05-04,0.048
+420,benefit,Sanchez Group,medium,2010-10-12,0.491
+421,difficult,"Kim, Atkinson and Maxwell",low,2009-08-01,0.562
+422,news,Chambers-Hobbs,low,2012-03-05,0.563
+423,establish,Villegas-Lawrence,high,2012-02-29,0.966
+424,century,Odonnell and Sons,low,2015-02-27,0.592
+425,most,"Santiago, Johnson and Nguyen",low,2017-07-05,0.251
+426,education,Martinez Group,low,2014-04-30,0.603
+427,risk,Howell-Roberts,high,2011-07-19,0.767
+428,include,"Young, White and Allen",medium,2011-10-30,0.074
+429,you,"Flowers, Allen and Collins",low,2013-07-31,0.953
+430,specific,"Mcneil, Carey and Eaton",high,2008-08-15,0.496
+431,head,"Fisher, Norris and Alvarez",high,2017-04-22,0.235
+432,necessary,Adams-Williams,high,2015-02-15,0.788
+433,send,Avila-James,high,2013-09-03,0.874
+434,only,"Taylor, Lewis and Robertson",high,2014-07-26,0.652
+435,career,Martin-Lynn,low,2017-03-25,0.138
+436,something,Chan-Beltran,low,2013-02-07,0.005
+437,scientist,Burns-Stewart,high,2009-08-24,0.254
+438,ball,Thompson-Torres,low,2011-01-14,0.587
+439,heart,"Pena, Russell and Mills",low,2014-05-22,0.013
+440,consider,Nichols PLC,medium,2009-06-04,0.174
+441,station,"Rice, Harris and Martinez",high,2017-09-22,0.809
+442,image,"Morales, Atkinson and Allison",low,2013-09-25,0.402
+443,development,Harrington and Sons,high,2009-10-05,0.162
+444,yes,Perez-Woods,high,2017-10-23,0.264
+445,eye,"Flores, Castillo and Chambers",medium,2012-11-27,0.042
+446,reflect,Bryan-Moses,low,2010-06-25,0.133
+447,some,Cuevas-Garcia,medium,2010-07-05,0.395
+448,wrong,Gutierrez and Sons,medium,2018-02-01,0.648
+449,material,Douglas and Sons,medium,2013-11-22,0.597
+450,which,Richardson Inc,medium,2014-02-22,0.858
+451,history,"Potter, Leon and Cochran",medium,2009-12-12,0.132
+452,however,"Peterson, Carlson and Pacheco",medium,2008-06-08,0.221
+453,art,White-Collins,high,2015-05-20,0.794
+454,control,Alvarez PLC,low,2016-11-15,0.747
+455,everything,Andrews Inc,medium,2018-07-03,0.048
+456,reveal,Lee PLC,medium,2017-08-12,0.134
+457,sense,Delacruz and Sons,low,2010-09-29,0.339
+458,peace,Montgomery Group,medium,2016-03-25,0.016
+459,education,"Cummings, Romero and Wells",medium,2010-11-06,0.938
+460,either,"Clark, Davis and Lucas",high,2008-05-22,0.601
+461,behind,"Williams, Mack and Johnson",medium,2010-02-28,0.861
+462,sell,Booth LLC,low,2015-05-13,0.046
+463,all,Johnson PLC,high,2014-12-10,0.159
+464,think,Griffin-Obrien,medium,2010-07-04,0.11
+465,prove,Park Ltd,medium,2016-02-28,0.212
+466,like,"Briggs, Hampton and Murphy",high,2016-11-09,0.232
+467,ask,"Adams, Pena and Perez",low,2011-11-15,0.485
+468,sing,White PLC,medium,2019-01-14,0.761
+469,away,Snow-Green,low,2011-03-15,0.211
+470,president,Bates PLC,low,2008-08-28,0.644
+471,idea,"Clark, Dunn and Flores",medium,2019-01-05,0.38
+472,team,Shaw-Arnold,high,2013-04-27,0.184
+473,role,"Brown, Taylor and Mckinney",low,2015-01-09,0.712
+474,decision,Luna PLC,medium,2011-02-20,0.856
+475,land,Kramer-Tucker,high,2009-01-01,0.419
+476,trip,"Hoffman, Peters and Perez",high,2009-12-30,0.986
+477,other,Simmons-Smith,low,2011-04-28,0.885
+478,table,"Clark, Hawkins and Nelson",low,2010-07-12,0.206
+479,article,Wilson Inc,medium,2016-12-24,0.257
+480,area,Garrett-Salazar,medium,2014-08-28,0.672
+481,already,Vargas-Hill,high,2014-06-07,0.211
+482,series,"Campbell, Mahoney and Fitzpatrick",medium,2009-01-24,0.351
+483,himself,Bates-Brown,high,2010-01-25,0.732
+484,your,Cohen PLC,low,2012-11-04,0.779
+485,find,Joseph-Burke,high,2018-09-02,0.531
+486,son,Morrow-Crawford,high,2010-12-25,0.406
+487,best,Schmidt Group,medium,2018-03-27,0.428
+488,town,Campbell-Nguyen,medium,2017-12-19,0.86
+489,white,Johnson Inc,medium,2012-12-03,0.981
+490,college,"Johnson, Wilson and Gilmore",low,2008-06-30,0.527
+491,before,Conley Ltd,medium,2009-12-01,0.953
+492,reflect,Wells-Collins,high,2012-03-07,0.041
+493,add,"Hill, Calderon and Ramos",high,2013-11-13,0.535
+494,month,"Wilson, Hanson and Carlson",medium,2015-04-25,0.022
+495,total,Burton-Hebert,medium,2014-05-16,0.361
+496,consider,Patterson and Sons,medium,2008-07-05,0.04
+497,fact,Conley LLC,high,2017-03-04,0.026
+498,raise,King PLC,high,2015-12-31,0.362
+499,rich,Rios-Collins,low,2012-04-19,0.619
+500,rest,Green-Zimmerman,medium,2013-04-03,0.003
+501,energy,Weiss-Torres,high,2008-11-12,0.682
+502,democratic,Chen-Palmer,low,2015-11-05,0.725
+503,build,"Hamilton, Waters and Johnson",medium,2018-12-21,0.771
+504,coach,Baker Inc,high,2013-04-09,0.286
+505,central,"Strickland, Munoz and Carter",high,2010-04-10,0.492
+506,nation,Cline PLC,medium,2016-02-24,0.074
+507,board,"Dawson, Thomas and Morgan",low,2014-08-18,0.237
+508,through,"Ortiz, Callahan and Edwards",low,2014-02-04,0.442
+509,glass,Flores Inc,low,2009-02-18,0.465
+510,prove,"Miller, Garner and Boyer",low,2018-04-14,0.372
+511,building,"Daniels, Edwards and Jones",low,2018-09-26,0.159
+512,need,"Henry, Carpenter and Vasquez",high,2014-06-19,0.286
+513,writer,"Santos, Davis and Payne",high,2009-09-23,0.191
+514,step,"Manning, Bishop and Beard",medium,2015-05-18,0.276
+515,financial,Irwin Group,high,2009-10-21,0.224
+516,charge,"Williams, Christensen and Johnson",medium,2009-09-23,0.099
+517,tree,Flowers and Sons,high,2015-10-25,0.991
+518,bag,Wright-Hansen,medium,2013-11-15,0.336
+519,data,Ruiz PLC,low,2011-08-03,0.965
+520,offer,"Brown, Martinez and Ruiz",medium,2011-06-26,0.467
+521,fly,"Dunlap, Pacheco and Davis",low,2010-06-03,0.056
+522,than,Brooks-Rocha,medium,2013-09-26,0.382
+523,far,Mullins-Cox,low,2016-05-03,0.591
+524,should,"Page, Powers and Watts",medium,2008-09-27,0.163
+525,recently,Bray-Kim,medium,2016-12-31,0.467
+526,few,Rogers-Potter,low,2017-03-02,0.594
+527,hundred,"Vargas, Baker and Byrd",high,2012-11-10,0.247
+528,I,Hensley PLC,high,2011-07-21,0.136
+529,game,Cooper-Davis,medium,2012-02-01,0.595
+530,state,Smith-Brooks,low,2011-03-18,0.299
+531,probably,Harris PLC,medium,2012-01-06,0.277
+532,account,Woodward PLC,high,2016-10-06,0.993
+533,theory,Carter-Holmes,low,2009-08-08,0.432
+534,street,Olson Group,high,2013-09-04,0.701
+535,sound,Ortiz-Mitchell,high,2018-01-24,0.105
+536,offer,Chang-Price,high,2017-07-24,0.443
+537,audience,Holt-Grant,low,2010-11-11,0.889
+538,other,Sanders PLC,medium,2015-04-19,0.578
+539,design,Wilson Group,low,2013-10-11,0.135
+540,trouble,Jones-Cox,high,2017-08-09,0.934
+541,themselves,Moyer Ltd,high,2013-10-06,0.883
+542,would,"Jackson, Ryan and Jennings",high,2008-11-09,0.343
+543,water,Vaughn-Spencer,medium,2017-01-10,0.465
+544,fund,Graham and Sons,medium,2009-01-23,0.627
+545,agent,Cochran-Frank,high,2015-10-14,0.843
+546,summer,Miller-Simmons,low,2010-06-17,0.368
+547,project,"Diaz, Kelly and Stevenson",low,2011-08-24,0.72
+548,fish,Davis Ltd,medium,2010-07-25,0.16
+549,answer,"Payne, Carroll and Lee",high,2016-12-04,0.68
+550,suffer,White Inc,low,2019-03-01,0.781
+551,practice,Collins Group,high,2013-11-28,0.265
+552,small,"Smith, Campbell and Baker",low,2014-12-07,0.94
+553,everybody,Santos-Blake,low,2010-10-11,0.194
+554,rise,Parker Inc,medium,2018-04-17,0.559
+555,low,"Hart, Shepherd and Mckinney",high,2013-10-07,0.146
+556,trip,Lee-Moreno,low,2017-04-15,0.908
+557,recently,Burns-Young,low,2016-12-21,0.463
+558,perform,Brown-Rivers,low,2015-04-07,0.787
+559,door,"Fletcher, Morris and Brooks",medium,2008-05-21,0.156
+560,so,Banks and Sons,high,2016-07-17,0.734
+561,middle,Edwards PLC,medium,2010-01-02,0.063
+562,international,Williamson Inc,low,2011-08-09,0.331
+563,to,Wallace-Brown,low,2019-03-13,0.624
+564,claim,Frazier PLC,low,2008-10-24,0.081
+565,technology,"Blankenship, Potts and Larson",low,2011-12-29,0.719
+566,foot,Baker-Torres,medium,2008-05-27,0.095
+567,create,Dennis-Johnson,low,2014-08-19,0.138
+568,black,"Hall, Taylor and Serrano",medium,2018-04-05,0.721
+569,what,Nelson-Jones,medium,2012-09-19,0.585
+570,crime,"Vasquez, Gonzalez and Pittman",medium,2009-07-24,0.234
+571,lose,Morris-White,high,2008-12-16,0.84
+572,ask,"Caldwell, Taylor and Smith",high,2010-08-25,0.93
+573,rule,Santos Ltd,medium,2018-06-13,0.133
+574,any,"Matthews, Dixon and Rivera",low,2016-07-11,0.105
+575,gun,Harris Ltd,medium,2013-04-10,0.9
+576,choose,"Holland, Williams and Ramirez",low,2018-08-13,0.692
+577,then,Gonzalez Group,low,2011-06-01,0.296
+578,move,"Caldwell, Cunningham and Jones",medium,2011-09-13,0.597
+579,new,Haynes-Rogers,high,2018-07-04,0.61
+580,expert,"Harrison, Bailey and Farrell",medium,2018-08-26,0.954
+581,fear,Holmes-Parks,low,2013-11-02,0.243
+582,nothing,Arellano-Alexander,medium,2018-05-07,0.334
+583,economy,Bell PLC,high,2016-07-18,0.719
+584,learn,Simmons-Brady,high,2017-03-24,0.313
+585,moment,Barr and Sons,low,2016-12-13,0.544
+586,system,"Wood, Bean and Roberts",medium,2018-09-13,0.371
+587,after,Shaw LLC,low,2015-08-28,0.873
+588,method,Santiago Group,high,2014-02-09,0.218
+589,here,"Silva, Miller and Jenkins",low,2019-01-03,0.714
+590,behind,Meyer LLC,high,2011-07-11,0.064
+591,call,"Cobb, Smith and Vazquez",medium,2017-04-12,0.1
+592,it,Hill-Ayers,low,2009-06-17,0.345
+593,difference,Lopez-Perry,high,2010-09-09,0.319
+594,anyone,Hall-Thomas,low,2017-08-29,0.404
+595,huge,"Evans, Robinson and Gordon",low,2015-10-07,0.99
+596,employee,"Richard, Mosley and Dominguez",medium,2013-11-12,0.416
+597,less,Strickland-Kelley,high,2014-06-10,0.318
+598,view,Morrow-Smith,high,2011-11-17,0.292
+599,should,Camacho LLC,low,2016-01-26,0.464
+600,three,Jacobson-Smith,medium,2013-07-01,0.313
+601,give,"Lee, Young and Stewart",medium,2009-09-30,0.98
+602,turn,Avila Inc,high,2018-04-06,0.471
+603,force,Thomas LLC,high,2008-08-31,0.937
+604,nice,Morales Ltd,medium,2013-03-07,0.813
+605,increase,"Hampton, Rogers and Scott",medium,2014-12-27,0.716
+606,well,Rios-Schneider,low,2012-04-09,0.407
+607,change,Taylor Group,low,2012-02-17,0.605
+608,describe,"Carr, Gutierrez and Lawrence",high,2017-12-13,0.111
+609,operation,"Turner, Stone and Alexander",medium,2009-02-14,0.129
+610,fire,"Green, Davis and Miller",high,2016-02-06,0.54
+611,him,"Ramirez, Anderson and Welch",low,2010-08-03,0.92
+612,customer,"Frank, Davis and Simpson",low,2011-09-17,0.199
+613,attorney,White LLC,medium,2011-02-14,0.465
+614,would,Harrington PLC,low,2016-12-16,0.925
+615,product,"Wilson, Grimes and Tanner",high,2013-11-07,0.615
+616,much,Huff-Hernandez,low,2012-05-17,0.878
+617,send,"Grimes, Bennett and Perry",high,2014-07-13,0.985
+618,write,Ortiz PLC,medium,2009-03-26,0.121
+619,successful,Lucas LLC,high,2008-05-08,0.965
+620,let,Fields Inc,high,2008-10-14,0.303
+621,event,Richardson-Pollard,medium,2013-01-06,0.67
+622,success,Powell-Mitchell,medium,2009-12-24,0.079
+623,sea,Wheeler-Stevenson,medium,2018-02-10,0.651
+624,might,"Hernandez, Turner and Chang",low,2012-05-21,0.931
+625,quickly,Lewis LLC,low,2011-03-28,0.897
+626,spend,Webster-Martinez,high,2016-02-22,0.993
+627,data,Christensen-Wells,high,2013-02-21,0.433
+628,push,"Arellano, Mitchell and Cross",low,2011-11-14,0.924
+629,pull,Butler Inc,medium,2015-02-25,0.122
+630,him,Smith LLC,low,2015-04-24,0.685
+631,meet,Taylor LLC,low,2017-10-15,0.04
+632,executive,Daniels Inc,low,2011-05-28,0.465
+633,local,Woods-Whitaker,medium,2012-02-05,0.891
+634,operation,Lindsey-Brown,low,2017-09-30,0.253
+635,company,Pena and Sons,medium,2013-02-05,0.289
+636,government,Carey-Jackson,medium,2016-04-11,0.811
+637,call,West-Humphrey,high,2015-04-02,0.065
+638,Congress,Reed-Zhang,low,2017-04-09,0.022
+639,win,Watkins PLC,medium,2016-11-15,0.357
+640,yard,Weber Inc,medium,2010-02-25,0.962
+641,news,"Horn, Lynch and Ramirez",high,2016-04-23,0.124
+642,read,Lee Inc,low,2018-10-08,0.872
+643,main,Sellers-Gutierrez,medium,2010-05-12,0.596
+644,writer,Mack PLC,medium,2010-01-30,0.843
+645,team,Keller PLC,high,2012-04-20,0.062
+646,message,Barr-Lopez,high,2010-08-09,0.917
+647,bank,"Torres, Valenzuela and Liu",high,2012-03-09,0.214
+648,mean,Hoffman LLC,medium,2018-04-23,0.718
+649,adult,Gonzalez and Sons,low,2014-08-10,0.47
+650,off,Hamilton Inc,medium,2010-04-05,0.326
+651,stock,"Turner, Calderon and Armstrong",low,2012-05-13,0.121
+652,his,"Vazquez, James and Smith",high,2008-07-05,0.167
+653,management,Malone Group,high,2018-03-01,0.032
+654,class,Mason Inc,low,2016-05-11,0.499
+655,plant,Smith-Barber,medium,2017-03-24,0.761
+656,trade,Fletcher-Leach,low,2016-07-11,0.671
+657,ago,Gordon-Thomas,medium,2018-07-21,0.178
+658,shake,"Fuller, Pruitt and Hansen",high,2011-09-21,0.907
+659,them,Anderson and Sons,low,2009-07-23,0.994
+660,management,"Armstrong, Johnson and Gray",low,2010-10-08,0.343
+661,generation,Williams LLC,low,2012-09-15,0.12
+662,think,Flores-Johnson,high,2011-11-06,0.403
+663,from,Reed-Smith,high,2014-02-07,0.615
+664,majority,"Gonzalez, Garcia and Smith",medium,2009-01-23,0.29
+665,against,"Turner, Reilly and Huff",medium,2017-01-28,0.671
+666,science,Wang LLC,medium,2014-01-06,0.536
+667,kind,Williams PLC,high,2015-02-10,0.634
+668,glass,Stafford LLC,high,2012-01-11,0.054
+669,recognize,Johnson-Li,medium,2018-05-31,0.518
+670,attention,Kirby-Torres,low,2012-02-03,0.461
+671,movement,Valdez-Fitzgerald,low,2012-10-16,0.671
+672,common,Hicks-Warren,medium,2018-09-11,0.352
+673,yes,Murray-Davis,medium,2018-07-29,0.812
+674,argue,Cobb LLC,low,2016-08-01,0.122
+675,chance,Mccarty and Sons,high,2011-07-06,0.712
+676,somebody,Miller-King,low,2013-02-16,0.165
+677,result,Miller-Bauer,low,2015-08-05,0.307
+678,accept,Hudson-Johnson,low,2016-12-18,0.411
+679,firm,Holmes Group,low,2008-08-13,0.382
+680,first,"Brown, Gardner and Cowan",high,2018-09-05,0.022
+681,make,Welch LLC,medium,2011-02-25,0.459
+682,around,Holland and Sons,low,2008-09-24,0.486
+683,money,Wall and Sons,low,2013-01-12,0.284
+684,store,Martin LLC,medium,2010-02-09,0.578
+685,hope,Hoffman-Graves,high,2009-03-25,0.647
+686,church,"Johnson, Jarvis and Moreno",medium,2016-04-08,0.962
+687,hope,"Adams, Turner and Cook",medium,2008-07-26,0.89
+688,main,"Harris, Bruce and Miller",low,2010-10-23,0.463
+689,foot,Meyers-Holland,high,2017-11-19,0.807
+690,too,Tucker-Ortiz,medium,2009-03-08,0.522
+691,particular,Smith PLC,low,2011-03-03,0.596
+692,soon,Lopez and Sons,high,2014-03-13,0.308
+693,group,"Lewis, Garcia and Johnson",low,2015-10-04,0.613
+694,trouble,Smith-Palmer,low,2008-08-09,0.032
+695,many,"Terry, Kelly and Randall",medium,2009-10-02,0.963
+696,history,Brown-Williams,high,2010-05-22,0.736
+697,picture,Oliver and Sons,high,2017-07-17,0.041
+698,perhaps,Jackson-Rogers,low,2012-10-01,0.753
+699,least,Fisher-Hobbs,low,2011-05-29,0.483
+700,Democrat,Reyes-Stewart,medium,2017-12-18,0.394
+701,end,Henderson and Sons,high,2010-07-22,0.774
+702,character,Bailey Inc,high,2018-05-30,0.162
+703,foot,"Peterson, Watts and Dalton",medium,2013-04-26,0.43
+704,way,"Clark, Gutierrez and Jones",low,2015-12-21,0.882
+705,fine,Holt and Sons,high,2012-05-30,0.494
+706,make,Summers-Silva,high,2010-07-07,0.56
+707,whole,"Marquez, Malone and Dillon",low,2014-09-27,0.707
+708,Democrat,Cardenas Group,high,2017-01-19,0.047
+709,although,"Lynch, Johnson and Jordan",high,2015-06-21,0.781
+710,risk,Smith-Huber,medium,2017-07-19,0.786
+711,most,Diaz and Sons,medium,2015-08-18,0.963
+712,our,King Inc,medium,2008-12-15,0.908
+713,head,"Harmon, Carroll and Valencia",low,2013-10-05,0.099
+714,wrong,Lawrence and Sons,low,2009-11-24,0.991
+715,several,Allen-Rodriguez,low,2011-03-04,0.821
+716,structure,"Jones, Singh and Sherman",low,2011-11-25,0.226
+717,they,Holt Group,medium,2009-02-15,0.611
+718,country,Hubbard Group,low,2015-06-04,0.061
+719,fall,Mann-Fisher,low,2012-06-13,0.751
+720,close,Valencia-Eaton,medium,2011-09-09,0.869
+721,blood,Simmons-Shepherd,high,2018-07-01,0.49
+722,answer,Calhoun-Mcdaniel,medium,2014-07-21,0.134
+723,bit,"Robinson, Johnson and Payne",low,2017-08-21,0.942
+724,question,Heath-Brown,medium,2008-09-05,0.663
+725,customer,"Cooper, Dorsey and Lewis",medium,2010-09-08,0.306
+726,allow,"Avila, Allen and Bell",medium,2008-07-13,0.185
+727,every,Sullivan-Thompson,low,2009-09-24,0.655
+728,mother,"Villa, Robbins and Davis",high,2010-01-09,0.057
+729,her,Farmer LLC,high,2016-10-06,0.673
+730,movie,Madden Ltd,medium,2008-11-09,0.783
+731,white,"Hill, Wilson and Henry",high,2012-10-20,0.39
+732,between,Jones-Martinez,high,2013-01-08,0.119
+733,star,"Bush, Sandoval and Shaw",medium,2011-08-16,0.979
+734,never,Stevenson-Franco,medium,2008-12-30,0.816
+735,focus,"Short, Christensen and Cole",medium,2013-11-01,0.98
+736,so,"Peterson, Curtis and Kelly",medium,2012-10-05,0.641
+737,still,Jimenez-Horton,medium,2016-10-20,0.75
+738,money,Castillo-Avila,medium,2016-08-08,0.766
+739,serve,Leonard-Simon,medium,2008-10-14,0.051
+740,relationship,Holmes-Stevenson,medium,2015-04-16,0.051
+741,offer,Brown LLC,medium,2014-01-07,0.662
+742,whom,House PLC,high,2009-11-07,0.33
+743,live,Nelson PLC,high,2008-08-25,0.282
+744,manage,Hall-Hayes,low,2014-12-21,0.906
+745,kitchen,"Crosby, Figueroa and Henry",low,2012-11-27,0.293
+746,foot,Wilson-Rogers,low,2013-12-04,0.153
+747,mission,Garcia PLC,low,2018-08-23,0.086
+748,up,Townsend-May,low,2012-11-10,0.581
+749,within,Dunn-Miller,low,2017-02-24,0.787
+750,above,"Aguirre, Henry and Davis",medium,2012-03-10,0.332
+751,feel,Lyons PLC,low,2019-01-27,0.572
+752,will,Thomas LLC,low,2017-08-06,0.832
+753,study,Maddox-Bailey,medium,2018-03-13,0.542
+754,traditional,"Wagner, Lee and Lowery",medium,2017-01-13,0.361
+755,voice,Bowen Inc,medium,2017-05-01,0.266
+756,both,Chavez and Sons,medium,2016-01-04,0.148
+757,beautiful,Baird Inc,medium,2009-06-18,0.856
+758,building,Arroyo-Costa,high,2017-10-26,0.701
+759,reason,Lewis Group,medium,2012-07-24,0.245
+760,leg,"Clark, Clay and Williams",medium,2015-09-23,0.806
+761,among,Hall-Smith,medium,2015-04-13,0.616
+762,through,Navarro-Brown,low,2014-05-07,0.079
+763,image,Nixon-Moss,medium,2015-12-16,0.979
+764,station,Harper-Hart,high,2009-11-19,0.897
+765,begin,"Washington, Grant and Marshall",low,2018-02-20,0.345
+766,material,Matthews-Miller,low,2012-01-08,0.861
+767,mother,Thompson and Sons,medium,2014-01-27,0.114
+768,sea,"Ross, Austin and Wiley",medium,2010-09-05,0.273
+769,strong,Ponce-Foster,high,2011-02-04,0.662
+770,exist,Freeman Inc,high,2009-11-30,0.145
+771,ever,Matthews-Maldonado,medium,2016-04-06,0.804
+772,at,"Cruz, Valdez and Alexander",medium,2018-05-08,0.963
+773,different,Evans and Sons,medium,2008-09-24,0.535
+774,cell,"Lee, Phillips and Pace",medium,2014-04-05,0.382
+775,big,"Campbell, Johnson and Hayes",low,2017-07-27,0.99
+776,explain,Martin Ltd,low,2010-05-19,0.49
+777,career,Fitzpatrick Ltd,high,2008-11-16,0.255
+778,mother,"King, Smith and Gonzales",low,2012-01-15,0.624
+779,so,Snyder-Rojas,high,2011-07-03,0.147
+780,various,"Kim, Walton and Reeves",medium,2015-01-06,0.629
+781,price,Krause-Snyder,low,2011-02-07,0.63
+782,piece,Wright Inc,medium,2013-10-17,0.964
+783,doctor,Ross PLC,high,2015-06-24,0.696
+784,plant,Patterson-Fowler,high,2010-06-16,0.225
+785,know,"Collins, Stone and Melendez",low,2008-12-09,0.997
+786,population,Porter PLC,low,2019-01-19,0.408
+787,ever,"Parker, Barnes and Reed",low,2012-12-05,0.284
+788,force,Ruiz-Young,medium,2008-10-01,0.842
+789,society,Thompson-Moyer,high,2008-05-07,0.939
+790,our,Allen-Smith,medium,2015-06-01,0.506
+791,realize,Harris and Sons,low,2014-02-04,0.813
+792,view,Meadows-Rose,high,2013-09-06,0.501
+793,table,Martinez Group,low,2014-08-28,0.51
+794,market,Bright-Ferguson,high,2012-11-04,0.534
+795,strategy,"Oconnor, Valencia and Howard",high,2015-05-07,0.825
+796,alone,"Collins, Dawson and Sheppard",high,2017-04-29,0.222
+797,should,"Bryan, Rodriguez and Robinson",medium,2009-10-30,0.129
+798,three,Wiley and Sons,high,2009-07-17,0.472
+799,prove,Wood-Caldwell,medium,2018-03-05,0.127
+800,learn,Hernandez LLC,medium,2015-10-05,0.837
+801,involve,"Washington, Larson and Stewart",high,2018-10-04,0.568
+802,but,"Cochran, Porter and Miller",low,2017-10-16,0.081
+803,base,"Ward, Moore and French",medium,2018-05-18,0.976
+804,it,Nguyen-Nelson,medium,2017-01-04,0.175
+805,president,"Gibson, Sandoval and Morales",medium,2013-02-03,0.825
+806,car,Carpenter PLC,high,2012-07-03,0.844
+807,manage,"Harris, Mcbride and Walker",medium,2018-03-12,0.612
+808,occur,Johnson-Jefferson,medium,2017-07-18,0.769
+809,range,Lewis-Johnson,high,2016-06-22,0.437
+810,yard,Garza Group,medium,2010-03-15,0.195
+811,list,Jimenez Ltd,medium,2008-08-28,0.21
+812,use,"Lewis, Tucker and Lindsey",medium,2009-11-01,0.524
+813,skill,Patel-Thomas,medium,2009-07-15,0.557
+814,finally,Martin-Gay,high,2009-08-15,0.647
+815,face,Sparks and Sons,high,2011-07-01,0.365
+816,nearly,Mills-Evans,medium,2010-04-15,0.326
+817,note,Brady-Hancock,high,2009-04-25,0.129
+818,it,"Powell, Lopez and Moody",low,2016-01-21,0.947
+819,probably,Frazier-Schultz,medium,2016-12-02,0.15
+820,agent,Rogers-Hess,medium,2008-10-04,0.899
+821,event,Adams-Cook,high,2012-12-08,0.243
+822,concern,"George, Wallace and Hernandez",high,2009-08-13,0.613
+823,art,"Donovan, Carlson and White",high,2019-01-26,0.336
+824,can,"Osborne, Cole and Chan",low,2010-11-30,0.737
+825,economic,Kent-Medina,low,2017-10-04,0.059
+826,will,Garcia-Fields,low,2012-08-24,0.806
+827,area,Brewer-Ward,high,2015-03-11,0.235
+828,with,Delacruz-Shelton,high,2017-07-25,0.157
+829,cell,"Thornton, Alvarado and Compton",medium,2008-10-21,0.908
+830,meet,Jones-Brown,medium,2013-03-04,0.962
+831,challenge,Adams-Sanchez,low,2011-12-25,0.085
+832,effort,Carlson-Rivera,high,2011-05-21,0.958
+833,half,Ware Group,medium,2014-06-13,0.671
+834,write,"Washington, French and Gordon",medium,2012-02-29,0.29
+835,from,Kerr-White,high,2009-04-14,0.646
+836,ask,Lara PLC,medium,2014-05-11,0.814
+837,box,Bowers-Hutchinson,medium,2017-11-26,0.017
+838,second,"Odonnell, Pittman and Guerra",low,2010-03-05,0.06
+839,great,Allison Group,medium,2009-06-13,0.905
+840,our,Lamb-Hess,low,2009-11-24,0.852
+841,require,"Griffin, Smith and Chapman",medium,2008-12-09,0.028
+842,involve,Wiley-Williams,medium,2014-04-17,0.773
+843,open,Pena-Carter,high,2017-06-08,0.958
+844,must,"Hernandez, Preston and Roach",high,2008-12-26,0.761
+845,fast,"Winters, Short and Williamson",high,2009-10-20,0.912
+846,resource,Williams Ltd,medium,2015-03-29,0.955
+847,write,Stephenson and Sons,high,2014-04-27,0.137
+848,measure,Alvarez Group,medium,2013-12-27,0.088
+849,short,Johnson-Johnson,medium,2016-02-25,0.068
+850,direction,Mendez-Baker,high,2018-03-16,0.965
+851,prevent,Bonilla and Sons,high,2017-10-25,0.96
+852,trial,"Carter, Clark and Ryan",medium,2018-02-23,0.283
+853,learn,"Fleming, Chapman and Young",high,2016-12-17,0.951
+854,data,Jensen-Reynolds,medium,2013-08-20,0.611
+855,land,Nguyen-Williams,low,2016-12-12,0.116
+856,drug,Reese and Sons,high,2013-01-24,0.038
+857,feeling,Gross Ltd,medium,2017-01-24,0.803
+858,minute,"Mejia, Villarreal and Allen",high,2014-04-27,0.768
+859,card,Williams-Thompson,high,2014-08-06,0.984
+860,center,Reed-Jones,high,2008-07-03,0.356
+861,remember,"Miller, Thomas and Cochran",low,2012-12-11,0.077
+862,entire,Scott Group,high,2013-10-21,0.845
+863,hold,Morrow Inc,medium,2013-08-11,0.387
+864,including,Carrillo PLC,high,2013-09-27,0.585
+865,support,Tran and Sons,low,2014-05-09,0.816
+866,prevent,Hernandez-Barnes,low,2017-12-19,0.801
+867,sure,Becker Ltd,low,2010-05-24,0.107
+868,own,"Barnes, Lee and Salinas",medium,2012-12-28,0.975
+869,production,Ferguson PLC,medium,2012-04-11,0.682
+870,crime,Velasquez LLC,high,2017-01-30,0.653
+871,newspaper,Hernandez LLC,low,2009-08-07,0.144
+872,best,Cole PLC,medium,2018-04-13,0.649
+873,source,Roy PLC,high,2011-09-29,0.685
+874,month,"Smith, Simpson and Arroyo",low,2013-05-20,0.915
+875,entire,Richards-Nichols,high,2017-11-27,0.822
+876,wife,"Ward, Clark and Love",low,2014-07-13,0.533
+877,process,James-Jennings,medium,2015-05-04,0.907
+878,miss,Cooper Group,high,2018-11-06,0.24
+879,may,Boyd Group,medium,2014-04-10,0.59
+880,explain,"Tucker, Skinner and Mitchell",low,2016-01-06,0.336
+881,admit,Torres Inc,low,2011-06-15,0.29
+882,ago,Spencer Ltd,medium,2017-08-21,0.466
+883,kid,Martinez PLC,high,2017-04-21,0.781
+884,ok,"Horn, Leon and Mason",low,2013-08-31,0.401
+885,why,Brown and Sons,high,2011-05-16,0.447
+886,scientist,Daniels and Sons,low,2016-02-02,0.778
+887,little,Mooney LLC,medium,2009-04-27,0.839
+888,character,"Goodwin, White and West",medium,2008-08-06,0.964
+889,material,"Mccoy, Ray and Miller",low,2008-12-17,0.497
+890,energy,Brown Inc,high,2016-03-20,0.918
+891,design,Duran PLC,medium,2018-09-25,0.72
+892,somebody,Houston LLC,high,2009-04-15,0.288
+893,major,"Hall, Ortiz and Walter",low,2011-12-01,0.976
+894,education,Huff-Hurley,low,2014-02-13,0.561
+895,middle,"Johnson, Baker and Williamson",high,2017-11-21,0.866
+896,usually,Salinas LLC,high,2016-07-13,0.631
+897,home,Saunders Group,medium,2009-05-15,0.024
+898,almost,Perez LLC,low,2018-07-28,0.998
+899,attorney,"Carter, Smith and Murphy",high,2014-10-23,0.307
+900,individual,Stewart Ltd,high,2016-09-17,0.518
+901,even,Rice Group,low,2018-07-14,0.348
+902,brother,"White, Mendez and Nguyen",low,2012-07-13,0.34
+903,move,"Cantu, Flores and Griffin",medium,2016-10-27,0.652
+904,cup,Berry Inc,high,2017-08-20,0.897
+905,success,"Scott, Poole and Lynch",high,2009-08-13,0.665
+906,indeed,"Lane, Francis and Garcia",high,2011-12-26,0.915
+907,institution,Anderson-Gray,high,2016-12-04,0.886
+908,friend,Dixon Group,low,2012-09-14,0.62
+909,culture,Maynard-Moore,low,2012-06-05,0.864
+910,he,"Taylor, Lowe and Sandoval",low,2011-07-26,0.71
+911,position,Livingston Inc,low,2013-01-15,0.242
+912,address,Horton Group,medium,2015-05-22,0.052
+913,interest,Roberts-Young,high,2016-06-16,0.838
+914,reflect,May LLC,low,2015-08-23,0.924
+915,well,Hines-Newton,low,2018-08-04,0.626
+916,may,"Mathews, Maddox and Duncan",high,2013-08-27,0.945
+917,from,Warner Ltd,high,2012-06-24,0.335
+918,move,Brown-Turner,high,2018-02-08,0.076
+919,like,Stone-Brown,medium,2015-07-06,0.518
+920,state,Kelly Inc,medium,2017-02-03,0.37
+921,fall,"Taylor, Porter and Lindsey",low,2017-01-25,0.608
+922,cause,Thomas Ltd,low,2010-09-18,0.136
+923,state,Holland-Fisher,high,2016-11-16,0.702
+924,enough,Graham Ltd,low,2009-06-01,0.149
+925,able,Stewart Inc,medium,2015-03-30,0.188
+926,maintain,Sutton-Olsen,low,2018-01-12,0.052
+927,single,"Miller, Solomon and Lopez",low,2009-03-24,0.461
+928,nation,"Bruce, Hahn and Smith",medium,2011-03-07,0.86
+929,media,Patrick Group,medium,2018-03-28,0.8
+930,pick,"Smith, Dixon and Gonzalez",low,2009-04-05,0.972
+931,low,"Morgan, Stone and Anderson",low,2010-11-17,0.469
+932,green,Mann Inc,low,2013-11-24,0.069
+933,all,Holmes and Sons,medium,2011-07-29,0.017
+934,might,Fisher-Bender,low,2019-03-09,0.096
+935,state,Howard Group,medium,2009-02-16,0.906
+936,economy,"Peck, Perez and Fisher",medium,2014-07-28,0.106
+937,involve,Welch-Smith,low,2009-02-18,0.637
+938,media,"Martinez, Phillips and Villarreal",high,2019-01-16,0.942
+939,teacher,"Escobar, Campbell and Simmons",low,2016-05-08,0.657
+940,sign,Carlson-Stevens,low,2017-12-15,0.8
+941,seem,Acosta Group,medium,2016-05-10,0.82
+942,class,"Winters, Hernandez and Watts",low,2008-12-23,0.019
+943,rest,"Powell, Hayes and Burke",high,2012-12-02,0.827
+944,be,White-Black,medium,2012-05-09,0.393
+945,traditional,"Hatfield, Rodriguez and Cortez",high,2013-05-12,0.554
+946,matter,Sutton-Gardner,low,2019-03-24,0.652
+947,develop,Fields LLC,high,2018-09-06,0.335
+948,answer,Bennett LLC,medium,2011-08-19,0.38
+949,key,Mayer-Charles,low,2012-03-31,0.132
+950,oil,Brown-Gibson,high,2010-08-05,0.211
+951,anyone,Stuart-Carlson,medium,2014-12-29,0.946
+952,suddenly,Martinez Inc,low,2015-07-18,0.949
+953,line,Hernandez Group,high,2016-03-31,0.888
+954,seven,Smith Inc,medium,2011-10-27,0.063
+955,writer,Donovan Group,low,2016-12-05,0.973
+956,defense,"Chase, Austin and Bailey",high,2017-01-23,0.706
+957,speak,"Gonzalez, Dunlap and Robertson",low,2009-02-08,0.022
+958,debate,Wells PLC,low,2009-01-13,0.108
+959,occur,Kelly Ltd,low,2009-02-08,0.831
+960,my,Alexander-Murphy,high,2011-09-15,0.746
+961,line,Jones Inc,low,2019-01-04,0.805
+962,large,Green Ltd,high,2014-06-29,0.039
+963,box,"Smith, Boone and Jenkins",high,2015-10-21,0.937
+964,get,Harvey LLC,medium,2009-03-01,0.353
+965,top,"Martin, Padilla and Rodriguez",high,2011-03-18,0.619
+966,would,Jackson-Martin,high,2016-12-25,0.104
+967,society,Mckay-Gonzales,medium,2016-02-13,0.1
+968,myself,"Gonzalez, Perez and Mercado",medium,2011-11-20,0.714
+969,adult,Schmidt-Rivas,high,2017-06-23,0.519
+970,history,Wright and Sons,high,2015-04-13,0.302
+971,peace,West Group,low,2011-02-24,0.136
+972,consider,Fuller-Martin,low,2012-08-01,0.914
+973,about,Wong-Fry,medium,2014-02-04,0.298
+974,life,Lopez-Thornton,medium,2010-01-03,0.684
+975,someone,"Mcbride, Bentley and Turner",low,2015-04-01,0.356
+976,their,"Kirby, Medina and Mendez",high,2011-05-10,0.452
+977,able,Vaughn-Richardson,high,2015-12-02,0.38
+978,down,"Lewis, Heath and Gibson",high,2017-05-12,0.523
+979,society,Bryant-Jenkins,medium,2011-09-22,0.646
+980,respond,"Vincent, Lee and Gross",high,2009-09-18,0.095
+981,exist,"Mayo, Mason and Garcia",high,2013-06-30,0.303
+982,executive,"Hill, Nguyen and Long",low,2011-02-01,0.984
+983,accept,Blanchard-Walker,medium,2019-01-15,0.229
+984,it,Patton-Espinoza,high,2014-11-29,0.085
+985,we,"Strong, Massey and Guerra",low,2013-09-16,0.173
+986,standard,Hayes and Sons,low,2016-02-13,0.864
+987,whether,Foster-Knapp,low,2016-02-08,0.909
+988,wall,Daniels-Hamilton,medium,2016-02-10,0.037
+989,certain,Smith Group,low,2016-12-10,0.706
+990,ten,Morales and Sons,medium,2019-04-13,0.592
+991,character,"Baker, Underwood and Lara",high,2011-05-27,0.486
+992,no,"Wood, Moore and Mcintyre",low,2019-04-04,0.414
+993,table,"Porter, Glass and Rice",low,2008-11-02,0.523
+994,war,Schroeder-Lin,medium,2012-07-27,0.477
+995,discussion,"Webb, Rodriguez and Taylor",high,2014-04-20,0.099
+996,itself,Combs PLC,high,2011-03-23,0.307
+997,tell,Wright Ltd,low,2019-03-04,0.557
+998,large,Perry LLC,low,2012-09-24,0.396
+999,class,Miller-Martinez,medium,2009-08-02,0.341
+1000,turn,"Hogan, Moore and Gonzalez",low,2014-10-01,0.685
+1001,toward,Johns LLC,low,2012-07-27,0.072
+1002,ahead,"Dennis, Taylor and Moreno",low,2016-05-21,0.176
+1003,rather,"Kim, Thomas and Pena",medium,2015-11-26,0.385
+1004,state,Perez-Willis,low,2015-04-18,0.673
+1005,report,Grant Ltd,low,2018-03-26,0.268
+1006,team,"Perry, Rose and Bishop",low,2008-10-02,0.498
+1007,paper,"Boyd, Herrera and Olsen",medium,2008-11-21,0.977
+1008,floor,"Moran, Brown and Perez",medium,2013-03-14,0.986
+1009,help,Garcia-Lopez,medium,2012-10-21,0.546
+1010,position,"Carey, Davis and Lee",high,2012-08-19,0.477
+1011,son,Johnson-Olson,medium,2016-08-16,0.215
+1012,create,"Blair, Allen and Farrell",low,2010-03-21,0.373
+1013,director,Trujillo-Washington,low,2010-11-23,0.074
+1014,guy,Tucker-Odom,medium,2013-09-01,0.242
+1015,fill,Allen Inc,low,2015-09-04,0.697
+1016,investment,"Cook, Tyler and Torres",low,2011-03-05,0.235
+1017,whether,Robinson Ltd,low,2008-07-18,0.713
+1018,matter,Warren-Rodriguez,low,2008-11-24,0.215
+1019,seat,Rich LLC,medium,2013-05-28,0.251
+1020,turn,Harris PLC,low,2019-04-13,0.662
+1021,write,Logan Ltd,high,2010-11-03,0.147
+1022,win,"Becker, Moreno and Simon",medium,2012-02-03,0.865
+1023,since,"Lin, Wells and Williams",low,2010-04-27,0.107
+1024,street,Bryant-Crawford,medium,2011-06-25,0.133
+1025,little,"Thompson, Lewis and Dalton",medium,2015-11-03,0.406
+1026,number,"Reeves, Perez and Everett",medium,2009-01-30,0.396
+1027,policy,"Brown, Richards and Kim",high,2016-02-26,0.48
+1028,likely,"Buchanan, Young and Hensley",low,2011-11-14,0.148
+1029,argue,Lee Inc,high,2008-09-02,0.193
+1030,case,Butler-Preston,medium,2015-02-03,0.02
+1031,different,"Brady, Jackson and Anderson",high,2010-11-12,0.094
+1032,somebody,"Carter, Blankenship and Patterson",medium,2010-01-18,0.465
+1033,either,Gardner Inc,high,2010-08-09,0.331
+1034,energy,Burns Ltd,low,2008-07-11,0.751
+1035,none,"Mayo, Watson and Flores",medium,2018-04-14,0.7
+1036,measure,Dillon LLC,medium,2009-05-09,0.111
+1037,as,"Carter, Moreno and Harris",high,2013-11-08,0.036
+1038,consumer,Pratt Ltd,medium,2009-03-23,0.925
+1039,behavior,Ferguson LLC,high,2015-07-12,0.591
+1040,since,Townsend Inc,medium,2010-12-04,0.848
+1041,face,"Parker, Perry and Franco",medium,2014-04-10,0.793
+1042,cause,Graham-Thompson,medium,2018-08-23,0.674
+1043,rock,Taylor Ltd,high,2017-09-07,0.753
+1044,possible,"Williams, Allen and Brown",low,2009-12-20,0.707
+1045,type,Fernandez Inc,low,2018-12-20,0.303
+1046,notice,Bennett Group,high,2009-04-18,0.657
+1047,through,"Miller, Caldwell and Walker",medium,2008-10-19,0.744
+1048,as,Hernandez-Haynes,medium,2014-09-26,0.914
+1049,work,"Perez, Reed and Browning",low,2017-10-24,0.629
+1050,surface,Schmidt Group,low,2014-05-12,0.943
+1051,current,Lane PLC,low,2013-08-06,0.669
+1052,as,"Gonzalez, Gomez and Shah",low,2017-08-18,0.88
+1053,better,Fields Inc,high,2015-09-02,0.201
+1054,point,Brown Ltd,high,2014-12-11,0.657
+1055,high,Castillo-Daniels,low,2014-01-30,0.974
+1056,soldier,Huerta-Smith,high,2013-03-13,0.375
+1057,computer,"Hill, Morgan and Johnson",high,2010-03-02,0.867
+1058,indeed,Bradford Inc,medium,2016-05-21,0.446
+1059,new,Myers PLC,medium,2009-03-27,0.988
+1060,race,Cameron-Oconnor,medium,2008-08-12,0.527
+1061,go,Jackson-Mitchell,low,2010-02-19,0.517
+1062,speak,"Faulkner, Hernandez and Wallace",low,2010-09-23,0.979
+1063,somebody,Rice-Hoffman,high,2017-01-31,0.554
+1064,get,Black-Rogers,high,2011-04-10,0.286
+1065,certainly,"Martin, Velasquez and Lutz",medium,2008-09-24,0.769
+1066,subject,"Pierce, Allen and Mitchell",low,2008-12-17,0.35
+1067,attorney,Russell LLC,high,2011-02-17,0.315
+1068,war,Lynn-Bullock,high,2018-10-12,0.972
+1069,any,"Neal, Meza and Durham",medium,2017-03-06,0.355
+1070,rich,Klein-Rodriguez,medium,2014-08-02,0.945
+1071,clear,Cervantes and Sons,low,2012-12-11,0.033
+1072,suggest,"Evans, Reed and Pruitt",low,2013-05-13,0.178
+1073,subject,"Anderson, Macias and Jackson",low,2010-09-20,0.639
+1074,own,Davis Group,low,2013-06-04,0.448
+1075,goal,Reed LLC,medium,2017-10-03,0.745
+1076,note,Kim LLC,low,2015-09-10,0.271
+1077,yeah,Wright-Marshall,high,2014-05-29,0.774
+1078,impact,"Lawson, Smith and Kaiser",low,2008-08-07,0.426
+1079,treat,Ramos Group,medium,2009-09-30,0.138
+1080,hit,"Wilson, Adkins and Baldwin",high,2017-08-14,0.519
+1081,couple,"Norton, Cox and Baird",medium,2015-12-01,0.934
+1082,against,Greene LLC,high,2016-10-04,0.244
+1083,dinner,Brown-Rodriguez,low,2014-06-13,0.171
+1084,score,"Greer, Anderson and Baldwin",high,2009-08-17,0.47
+1085,enough,"Spencer, Richardson and Campbell",high,2019-01-28,0.005
+1086,protect,Howard-Kerr,low,2010-08-16,0.782
+1087,should,Adams-Rodgers,high,2009-09-22,0.7
+1088,task,Nguyen-Roberts,low,2009-09-11,0.377
+1089,seem,"Hudson, Black and Nash",high,2018-10-30,0.217
+1090,course,"Campbell, Fletcher and Strickland",high,2013-08-13,0.08
+1091,attorney,Parker-Brady,low,2017-04-01,0.116
+1092,represent,"Smith, Leblanc and Castillo",medium,2016-08-20,0.167
+1093,moment,"Simmons, Benson and Price",low,2011-10-19,0.326
+1094,decide,"Davis, Cooke and Goodman",medium,2015-06-06,0.725
+1095,prepare,Kirk-Hill,high,2011-04-06,0.252
+1096,director,Holland LLC,medium,2011-09-19,0.366
+1097,job,Parker-Smith,low,2018-10-15,0.573
+1098,purpose,Little PLC,low,2018-10-14,0.325
+1099,while,Cole LLC,medium,2012-08-17,0.513
+1100,behind,"Rich, Gardner and Mitchell",high,2010-02-08,0.348
+1101,third,James-Wallace,low,2014-03-08,0.024
+1102,natural,Galvan-Taylor,high,2013-08-09,0.751
+1103,culture,Horn Ltd,low,2013-09-02,0.739
+1104,black,Peterson-Nunez,medium,2008-12-11,0.837
+1105,TV,Miller-Parsons,high,2012-11-11,0.05
+1106,career,Baldwin-Pierce,low,2017-12-03,0.31
+1107,clear,Lopez and Sons,medium,2018-04-29,0.447
+1108,color,"Lyons, Fields and Ingram",medium,2018-07-17,0.96
+1109,get,Henderson-Richardson,low,2014-01-22,0.723
+1110,smile,Brown Group,high,2010-03-04,0.197
+1111,discussion,"Williams, Brown and Harris",high,2010-08-02,0.445
+1112,ok,"Burnett, Arellano and Cooper",medium,2016-02-29,0.011
+1113,people,"Humphrey, Johnson and Wolf",high,2015-08-23,0.344
+1114,deal,"Krueger, Bowman and Santos",low,2014-08-16,0.697
+1115,success,Patterson Ltd,high,2013-11-01,0.923
+1116,investment,Guzman-Hernandez,low,2015-10-02,0.429
+1117,treatment,"Dixon, Mahoney and Hess",medium,2018-11-17,0.436
+1118,white,"Rose, Robertson and Jacobs",low,2018-09-13,0.505
+1119,guess,"Riley, Woods and Wilson",high,2009-12-07,0.64
+1120,week,Waller PLC,low,2014-01-09,0.471
+1121,new,Mills LLC,medium,2010-09-24,0.503
+1122,explain,Greene LLC,medium,2018-06-07,0.358
+1123,senior,Wallace Ltd,medium,2011-10-27,0.952
+1124,wall,Lee LLC,low,2012-02-28,0.172
+1125,specific,Reyes Group,medium,2012-11-19,0.681
+1126,onto,Welch Ltd,medium,2009-08-06,0.578
+1127,memory,Cooke-Bailey,medium,2009-04-25,0.214
+1128,study,Webb-Hopkins,low,2008-11-22,0.618
+1129,each,"Braun, Huffman and Anderson",low,2018-08-15,0.793
+1130,gas,"Gould, Smith and Morales",low,2014-07-31,0.185
+1131,reveal,Morales-Nelson,medium,2016-02-27,0.194
+1132,inside,"Holmes, Johnson and Rogers",high,2011-12-27,0.842
+1133,cultural,Kerr-Jones,low,2017-11-30,0.661
+1134,consumer,Vaughn-Wilcox,low,2013-02-28,0.636
+1135,big,"Morrow, Alvarez and Miller",high,2011-08-21,0.274
+1136,your,Elliott-Lozano,low,2012-04-13,0.251
+1137,nation,"Dixon, Rivera and Gutierrez",low,2011-12-08,0.34
+1138,finish,Smith-Walker,low,2019-01-09,0.036
+1139,know,"Delgado, Molina and Thompson",low,2015-11-02,0.986
+1140,color,Rivera-Johnson,low,2013-10-26,0.519
+1141,ok,Weaver-Henson,low,2014-06-01,0.246
+1142,Congress,"Padilla, Rose and Lewis",high,2008-11-29,0.115
+1143,edge,Wilkins Ltd,high,2015-08-05,0.519
+1144,task,Powell-Turner,low,2016-11-20,0.489
+1145,government,Richards-Hughes,low,2015-07-30,0.891
+1146,easy,Nelson-Patrick,medium,2015-09-05,0.232
+1147,talk,"Boyer, Martin and Webb",low,2010-07-19,0.758
+1148,story,"Young, James and Fox",medium,2011-03-19,0.507
+1149,responsibility,"Green, Orozco and King",high,2011-12-17,0.185
+1150,write,"Sharp, Medina and Holmes",high,2011-10-14,0.486
+1151,growth,Kirby-Griffith,medium,2017-06-23,0.109
+1152,street,Gonzales and Sons,low,2015-09-10,0.571
+1153,phone,Bradford Inc,high,2014-04-22,0.461
+1154,population,Brown-Turner,medium,2018-06-02,0.239
+1155,small,Turner Inc,high,2011-02-18,0.06
+1156,staff,"George, Hayes and Quinn",high,2015-04-29,0.342
+1157,his,"Bridges, Leonard and Wagner",medium,2011-10-09,0.979
+1158,life,"Silva, Gonzalez and Parrish",low,2012-02-07,0.579
+1159,information,"Cole, Rice and Anthony",high,2013-05-28,0.245
+1160,situation,Kelley-Carter,high,2015-12-08,0.412
+1161,oil,"Smith, Richards and Weeks",high,2010-12-21,0.466
+1162,while,Thompson-Hamilton,high,2016-01-15,0.83
+1163,official,"Murphy, Diaz and Taylor",low,2019-03-10,0.762
+1164,man,Gutierrez-Diaz,high,2015-01-24,0.886
+1165,so,"Nicholson, Reyes and Shepard",medium,2008-12-14,0.26
+1166,claim,Davis Group,high,2014-02-22,0.87
+1167,why,Payne-Powers,low,2018-12-10,0.772
+1168,someone,"Rodriguez, Hill and Perez",high,2018-04-08,0.588
+1169,agent,Cook-Barnett,high,2013-04-09,0.119
+1170,magazine,Walsh and Sons,high,2008-10-25,0.034
+1171,if,Kirby-Moore,medium,2008-06-27,0.001
+1172,someone,Molina Group,high,2019-01-27,0.02
+1173,ball,"Harris, Kim and Pacheco",medium,2011-10-30,0.768
+1174,laugh,Miller-Cooper,high,2015-02-23,0.272
+1175,stock,Villanueva-Rogers,low,2013-04-15,0.793
+1176,say,Yoder PLC,medium,2014-10-26,0.091
+1177,growth,"Park, Perkins and Walters",low,2012-03-23,0.814
+1178,under,Freeman-Cameron,low,2014-10-19,0.925
+1179,tend,Peterson and Sons,medium,2018-04-18,0.577
+1180,before,"Howard, Briggs and Burgess",high,2015-02-06,0.984
+1181,television,"Williams, Summers and Neal",low,2016-11-27,0.139
+1182,model,Robbins Inc,high,2012-04-30,0.491
+1183,goal,Richards-Barnes,high,2014-03-01,0.422
+1184,result,"Taylor, Jenkins and Preston",low,2018-12-30,0.74
+1185,as,Monroe-Gomez,high,2014-03-03,0.097
+1186,government,"Herrera, Arias and Rodriguez",high,2018-08-15,0.348
+1187,understand,Hodges-Ortiz,high,2012-12-24,0.74
+1188,history,Cook PLC,low,2010-03-12,0.837
+1189,serve,Lowe Inc,high,2016-09-11,0.388
+1190,indicate,Rivera and Sons,high,2010-10-11,0.707
+1191,build,Anderson-Cooper,high,2012-01-09,0.89
+1192,movement,Juarez-Lopez,high,2012-05-02,0.661
+1193,music,Bass PLC,low,2015-05-09,0.583
+1194,begin,Perry Ltd,medium,2012-06-29,0.511
+1195,few,Gallagher-Maxwell,medium,2013-10-20,0.829
+1196,interview,Joseph-Jensen,high,2016-06-14,0.273
+1197,pick,Haney-Walters,medium,2014-11-29,0.438
+1198,southern,Duncan LLC,low,2014-01-23,0.718
+1199,enjoy,"Reynolds, Preston and Smith",medium,2019-02-22,0.331
+1200,stop,"Hall, Patterson and Wallace",high,2008-11-16,0.825
+1201,local,Crawford-Kane,high,2014-07-16,0.719
+1202,I,Livingston-Sweeney,medium,2012-01-20,0.775
+1203,each,Medina Group,high,2011-07-16,0.787
+1204,measure,Garcia-Fischer,low,2008-09-30,0.912
+1205,beyond,Pena-Martinez,high,2010-02-01,0.179
+1206,part,"Ferguson, Morris and Ruiz",high,2012-04-20,0.156
+1207,tree,"Owens, Flores and Nelson",medium,2011-07-23,0.178
+1208,growth,Bowers-White,high,2014-09-08,0.316
+1209,exist,Newman Inc,medium,2009-06-11,0.175
+1210,sing,Morales-Kim,high,2008-06-19,0.129
+1211,Mrs,Pineda Group,high,2014-01-07,0.447
+1212,on,Barr-Mckay,medium,2014-04-14,0.221
+1213,page,Johnson-Gill,low,2008-05-10,0.385
+1214,himself,"Johnson, Acevedo and Ortiz",medium,2008-11-02,0.476
+1215,article,Frank-Ramirez,medium,2008-05-01,0.326
+1216,must,"Turner, Simon and Alexander",low,2018-05-14,0.504
+1217,like,Ball PLC,low,2017-01-16,0.63
+1218,each,Alvarez Inc,low,2014-04-01,0.747
+1219,agent,Pierce and Sons,high,2014-11-29,0.64
+1220,federal,Lopez-Blair,high,2011-05-18,0.954
+1221,tax,Reynolds-Greer,medium,2013-11-09,0.737
+1222,federal,Bird Group,low,2015-08-21,0.484
+1223,similar,Hood-Gordon,high,2019-02-26,0.702
+1224,rate,"Garcia, Black and Logan",high,2012-03-03,0.187
+1225,story,Hill-Gates,medium,2016-05-04,0.3
+1226,my,Garcia PLC,high,2011-01-14,0.141
+1227,PM,Phillips and Sons,low,2009-03-22,0.9
+1228,score,"Green, Brown and Powers",high,2015-08-28,0.277
+1229,able,Jones-Moore,medium,2011-12-16,0.029
+1230,idea,Mcdaniel and Sons,low,2017-06-08,0.237
+1231,half,"Yu, Jones and Barrera",medium,2016-05-21,0.759
+1232,best,"Palmer, Dominguez and Cortez",low,2009-12-31,0.118
+1233,tend,Meza Group,medium,2012-08-29,0.404
+1234,data,Fernandez-Lee,low,2013-11-23,0.01
+1235,however,Serrano PLC,medium,2012-07-15,0.706
+1236,partner,Smith-Hernandez,low,2017-09-07,0.246
+1237,nice,"Curry, Johnson and Jacobs",high,2014-06-28,0.387
+1238,glass,Williams-Gomez,medium,2015-04-02,0.38
+1239,reality,Avery-Rogers,low,2018-09-25,0.116
+1240,good,"Sanchez, Jackson and Ortiz",high,2015-05-14,0.705
+1241,moment,"Gilmore, Nelson and Bradley",medium,2015-02-12,0.149
+1242,trip,"Hicks, Camacho and Martinez",high,2012-09-12,0.326
+1243,reality,Savage-Parks,medium,2017-03-20,0.757
+1244,short,Foster Ltd,medium,2016-08-11,0.047
+1245,something,"Sanchez, Allen and Barnes",high,2010-05-23,0.178
+1246,degree,Gaines-Dalton,low,2010-03-23,0.67
+1247,certainly,"Jones, Hall and Guerrero",medium,2012-06-30,0.51
+1248,white,Sullivan Group,low,2012-07-17,0.194
+1249,scientist,"Mathis, Benson and Blair",medium,2013-02-04,0.543
+1250,language,Hensley PLC,high,2015-07-04,0.734
+1251,current,"Schaefer, Carter and Greene",high,2014-07-27,0.264
+1252,reveal,"Cobb, Mclaughlin and Hopkins",high,2014-11-04,0.151
+1253,window,Taylor LLC,high,2016-09-18,0.685
+1254,enter,Abbott-Richardson,high,2018-04-29,0.829
+1255,catch,Moreno-Baker,low,2009-06-08,0.223
+1256,employee,"Frank, Chase and Myers",low,2012-01-23,0.432
+1257,audience,Barron-Olson,high,2008-05-30,0.314
+1258,food,Martin Group,low,2011-03-12,0.375
+1259,recognize,"Parks, Avila and Cox",low,2009-09-16,0.572
+1260,message,Smith-Taylor,high,2019-02-04,0.759
+1261,effect,"Farmer, Washington and Wilson",high,2017-12-22,0.38
+1262,them,White Ltd,high,2009-03-02,0.464
+1263,worker,Molina-Morris,medium,2013-12-07,0.292
+1264,into,Fuller PLC,medium,2014-10-10,0.591
+1265,the,Lopez Group,low,2013-07-10,0.33
+1266,including,"Nash, Page and Rodriguez",high,2015-08-14,0.191
+1267,matter,Lopez-Murphy,high,2012-07-31,0.615
+1268,student,"Weiss, Wilkins and Miller",medium,2010-01-15,0.945
+1269,west,"Clarke, Higgins and Berry",medium,2009-04-16,0.441
+1270,discuss,Wilson-Hayes,low,2015-06-26,0.223
+1271,paper,"Johnson, Burke and Nelson",high,2011-02-15,0.941
+1272,successful,Young-Mccullough,medium,2011-05-19,0.089
+1273,audience,Underwood-Snyder,medium,2017-02-23,0.384
+1274,central,Weaver-Baker,medium,2011-07-12,0.027
+1275,cup,Shields and Sons,low,2018-12-06,0.622
+1276,method,Huber Group,medium,2015-03-23,0.379
+1277,paper,Huang-Martin,medium,2014-08-10,0.184
+1278,with,Martin PLC,low,2011-05-23,0.568
+1279,enjoy,Peterson-Jackson,high,2011-04-13,0.358
+1280,fund,Lopez-York,high,2010-12-14,0.303
+1281,town,Harris PLC,high,2018-02-06,0.775
+1282,direction,"Robinson, Greene and Hensley",high,2018-07-03,0.662
+1283,much,"Stewart, Flores and Hayes",high,2016-12-30,0.303
+1284,structure,Patrick Inc,medium,2011-08-07,0.369
+1285,future,"Ross, Martinez and Sullivan",high,2010-01-10,0.27
+1286,myself,Johnson-Murphy,medium,2014-01-26,0.673
+1287,prepare,Schmidt-Woods,medium,2010-12-21,0.577
+1288,foot,"Miller, Brown and Smith",high,2009-01-29,0.336
+1289,cause,Blackwell Group,low,2015-08-02,0.336
+1290,these,James-Vasquez,medium,2011-12-19,0.413
+1291,indicate,Sullivan-Morris,low,2014-06-02,0.441
+1292,list,Herrera LLC,high,2015-02-24,0.937
+1293,executive,Hogan-Smith,medium,2011-04-16,0.951
+1294,set,Gardner PLC,medium,2013-03-18,0.005
+1295,box,Bennett Ltd,high,2011-09-13,0.271
+1296,step,Hill and Sons,high,2010-11-21,0.395
+1297,physical,Myers and Sons,high,2008-09-26,0.73
+1298,resource,"Burke, Schroeder and Johnson",medium,2011-08-13,0.143
+1299,discover,Oliver and Sons,medium,2014-09-08,0.886
+1300,thus,"Wilson, Willis and Snyder",low,2011-04-04,0.352
+1301,down,Hayes-Miller,medium,2009-06-04,0.534
+1302,receive,Herrera-Olson,medium,2013-10-17,0.087
+1303,discussion,Taylor-Doyle,low,2014-01-22,0.312
+1304,old,"Simpson, Gentry and Grant",low,2008-05-22,0.798
+1305,performance,Walters-Thompson,medium,2019-01-24,0.49
+1306,no,Hill-Garcia,medium,2018-12-02,0.899
+1307,defense,"Smith, Riley and Martin",high,2009-02-08,0.136
+1308,time,Martinez-Willis,low,2009-11-27,0.868
+1309,eye,Wright-Ingram,low,2013-06-07,0.096
+1310,quality,Cameron Group,high,2010-05-12,0.169
+1311,concern,Anderson-Alvarado,medium,2016-01-21,0.811
+1312,myself,"Wilson, Richard and Gonzalez",medium,2011-03-13,0.607
+1313,hundred,Harris-Martin,medium,2011-06-02,0.066
+1314,have,Day LLC,low,2012-05-27,0.116
+1315,production,Gomez Inc,medium,2014-01-13,0.842
+1316,data,"Lee, Green and Gay",low,2009-04-19,0.028
+1317,suffer,Cochran-Hudson,medium,2015-10-11,0.357
+1318,property,Morrison Ltd,high,2018-08-02,0.355
+1319,size,Davis-Martinez,medium,2018-02-06,0.156
+1320,others,"Miller, Taylor and Mclaughlin",medium,2015-12-06,0.354
+1321,name,Turner Inc,medium,2008-07-13,0.963
+1322,last,"Zuniga, Cannon and Barajas",medium,2013-10-19,0.797
+1323,prove,Johnson Inc,low,2008-05-07,0.756
+1324,operation,Thomas-Neal,medium,2016-09-12,0.839
+1325,those,Copeland-Collins,low,2010-04-23,0.934
+1326,save,Roberts-White,medium,2008-06-02,0.203
+1327,air,Wiley Inc,low,2018-07-20,0.933
+1328,upon,"Jackson, Garcia and Phillips",medium,2013-06-27,0.712
+1329,degree,Mccarthy-Townsend,low,2012-09-03,0.355
+1330,finally,Jenkins PLC,low,2012-08-12,0.413
+1331,whole,"Lyons, Peterson and Stevenson",low,2012-11-23,0.5
+1332,knowledge,Ward-Odonnell,high,2014-03-31,0.773
+1333,body,"Walker, Smith and Leon",low,2016-10-03,0.758
+1334,child,Lucas-Hernandez,low,2014-03-27,0.542
+1335,everyone,Lee-Smith,high,2011-11-10,0.123
+1336,term,Morris-Montgomery,low,2017-10-01,0.637
+1337,across,Torres and Sons,low,2011-11-19,0.779
+1338,citizen,Armstrong-Reynolds,high,2010-10-11,0.08
+1339,them,"Moran, Moore and Hall",high,2008-06-15,0.44
+1340,quickly,Anderson-Cummings,high,2016-03-21,0.991
+1341,success,Nelson-Perez,medium,2009-12-30,0.62
+1342,up,Mack-Morgan,medium,2011-11-02,0.018
+1343,news,Adkins Inc,high,2012-03-27,0.746
+1344,away,Roy Group,medium,2015-05-18,0.373
+1345,wrong,Meyers-Hardy,high,2017-12-04,0.792
+1346,yet,Andersen-Knox,high,2019-02-11,0.634
+1347,early,Li-Diaz,high,2017-06-04,0.678
+1348,issue,"Sanchez, Johns and Johnson",high,2016-12-02,0.718
+1349,market,Thomas LLC,high,2011-11-24,0.84
+1350,religious,Hernandez and Sons,high,2014-01-31,0.876
+1351,bill,Perry Group,high,2017-08-24,0.815
+1352,box,Gomez Inc,low,2008-10-19,0.248
+1353,simple,Butler and Sons,high,2017-12-08,0.141
+1354,article,Ramsey LLC,low,2016-01-30,0.308
+1355,alone,Wilson Inc,low,2010-12-28,0.701
+1356,anyone,Fox-Williamson,low,2018-04-02,0.704
+1357,coach,"Barnes, Contreras and Garcia",medium,2018-02-21,0.124
+1358,ahead,Hart-Walker,medium,2013-08-05,0.783
+1359,concern,Schmidt-Hanson,medium,2012-12-18,0.543
+1360,wide,Wells-Richardson,high,2010-10-16,0.421
+1361,media,Anderson Inc,low,2010-07-27,0.271
+1362,time,Thomas-Hart,high,2018-05-29,0.687
+1363,hear,Moore-Hopkins,high,2010-02-11,0.562
+1364,hour,Pollard Group,medium,2011-10-06,0.625
+1365,will,Lawrence Inc,medium,2016-11-21,0.365
+1366,friend,Young-Stewart,low,2014-10-15,0.802
+1367,big,"Cain, Morrison and Wilson",medium,2011-07-30,0.08
+1368,so,Kennedy-Dunlap,medium,2008-09-22,0.015
+1369,call,Mendez-Reese,medium,2010-11-04,0.226
+1370,popular,"Weiss, Owens and Lara",medium,2011-07-20,0.212
+1371,talk,Haynes LLC,medium,2009-08-30,0.016
+1372,baby,"Hernandez, Miller and Hill",high,2011-03-15,0.478
+1373,low,"Ramos, Manning and Carney",low,2008-05-24,0.852
+1374,stock,Johnson-Brown,low,2009-09-03,0.179
+1375,until,Schaefer Inc,low,2008-07-28,0.837
+1376,role,Williams Group,high,2010-01-10,0.334
+1377,pull,"Cruz, Jones and Kane",high,2009-08-05,0.283
+1378,kitchen,"Montes, Rivera and Rodriguez",low,2011-09-29,0.799
+1379,special,Davidson-Kelley,medium,2014-05-24,0.095
+1380,short,"Wilson, Hammond and Summers",medium,2015-11-09,0.294
+1381,him,Owens-Patel,low,2013-09-23,0.786
+1382,more,Swanson LLC,high,2015-12-01,0.1
+1383,coach,"Johnson, Roberson and Grant",medium,2012-03-13,0.969
+1384,what,Robinson PLC,low,2011-07-01,0.121
+1385,story,Lewis and Sons,medium,2009-12-14,0.797
+1386,military,Mayer Ltd,low,2014-07-23,0.914
+1387,walk,Allen-Wood,high,2018-06-30,0.862
+1388,involve,Miller-Brown,high,2010-05-28,0.162
+1389,budget,Williams LLC,low,2010-08-13,0.637
+1390,option,Miller LLC,high,2012-05-24,0.173
+1391,community,Kennedy Group,low,2017-05-06,0.858
+1392,create,Anderson-Warner,low,2010-02-27,0.17
+1393,structure,Byrd-Lopez,high,2009-02-02,0.536
+1394,media,"Stafford, Carpenter and Morris",low,2017-08-12,0.848
+1395,woman,Hughes PLC,medium,2009-05-14,0.17
+1396,company,Lane Group,high,2014-05-14,0.584
+1397,more,Kirk-Holland,low,2015-01-14,0.916
+1398,once,Grimes-Dunlap,medium,2011-07-02,0.448
+1399,teacher,Guzman-Sullivan,medium,2018-10-02,0.899
+1400,newspaper,"Acosta, Johnson and Berry",high,2015-12-27,0.809
+1401,hundred,"Wright, Medina and Tucker",high,2008-09-03,0.535
+1402,over,"Rush, Crosby and Mcdonald",medium,2010-07-03,0.597
+1403,fight,Kelly and Sons,low,2010-05-14,0.035
+1404,suffer,"Melton, Hill and Bentley",high,2017-07-11,0.127
+1405,serious,Miller-Jones,low,2016-06-06,0.443
+1406,many,Reyes Ltd,low,2014-11-15,0.125
+1407,visit,"Evans, Jenkins and Lee",high,2018-06-05,0.367
+1408,upon,Sanders Group,medium,2008-11-24,0.363
+1409,discover,"Jenkins, White and Torres",low,2012-08-11,0.104
+1410,her,Young Ltd,high,2011-03-12,0.327
+1411,campaign,"Barber, Maddox and Boyd",high,2010-05-06,0.732
+1412,reach,Hammond-Duncan,high,2010-03-03,0.087
+1413,lay,Jacobs Group,high,2016-12-21,0.935
+1414,various,Ibarra-Shelton,high,2017-08-22,0.901
+1415,laugh,Wallace-Pope,low,2009-03-26,0.009
+1416,his,Hernandez-Hicks,medium,2017-10-02,0.201
+1417,interesting,Smith Inc,low,2018-09-10,0.31
+1418,back,Nguyen-Myers,high,2010-10-31,0.867
+1419,analysis,Gonzales Inc,low,2012-07-14,0.143
+1420,skill,Parks-Edwards,high,2014-03-25,0.917
+1421,above,Mendoza-Hubbard,high,2013-04-27,0.927
+1422,house,Miller-Schmidt,low,2018-05-21,0.146
+1423,suggest,Cooper Ltd,low,2019-03-21,0.226
+1424,book,"Webb, Nguyen and Frye",low,2014-03-10,0.135
+1425,six,Howard Inc,high,2011-11-22,0.807
+1426,series,"Smith, Castillo and Anderson",low,2015-02-19,0.767
+1427,system,Palmer-Coleman,medium,2011-09-04,0.435
+1428,reveal,Saunders and Sons,high,2014-04-08,0.314
+1429,physical,"Esparza, Savage and Parker",medium,2013-09-05,0.476
+1430,treat,Morales PLC,low,2017-08-26,0.942
+1431,focus,Wilson-Jones,high,2012-07-04,0.425
+1432,teach,"Young, Johnson and Williams",low,2016-12-05,0.21
+1433,decade,Bryant-Carter,medium,2017-04-14,0.739
+1434,commercial,Palmer-Johnson,medium,2011-05-28,0.484
+1435,however,"Neal, Andrade and Estes",low,2011-03-15,0.924
+1436,no,"Branch, Burton and Hill",high,2018-07-25,0.762
+1437,ago,Chen Ltd,low,2016-06-02,0.879
+1438,hand,"Grant, Adams and Adams",high,2015-07-07,0.982
+1439,whole,"Austin, Dominguez and Sanchez",low,2015-10-01,0.306
+1440,physical,"Martin, Thompson and Cherry",medium,2017-03-02,0.698
+1441,future,Perkins-Smith,low,2009-11-15,0.518
+1442,my,Fleming-Brennan,low,2013-05-13,0.136
+1443,public,"Lee, Schmidt and Conley",low,2018-05-02,0.72
+1444,message,Schroeder-Berry,medium,2009-02-08,0.192
+1445,baby,"Williams, Bass and Turner",low,2018-03-22,0.319
+1446,go,"Williams, Montoya and Jones",medium,2013-12-26,0.702
+1447,several,"Alexander, Scott and Davis",high,2016-06-15,0.233
+1448,eat,Hernandez Group,high,2017-02-28,0.96
+1449,pattern,Allen Ltd,high,2016-12-18,0.497
+1450,project,White PLC,medium,2011-04-04,0.393
+1451,mission,Pitts-Spencer,low,2014-06-14,0.996
+1452,herself,Jackson-Harris,low,2013-01-30,0.189
+1453,explain,Rich PLC,low,2013-10-25,0.793
+1454,phone,"Wells, Guerrero and Jarvis",low,2010-08-03,0.017
+1455,five,Mack Ltd,low,2008-12-04,0.206
+1456,capital,James-Foster,medium,2010-05-02,0.164
+1457,treat,"Ruiz, Norman and Sherman",low,2015-11-05,0.932
+1458,you,Harmon-Johnson,low,2013-10-02,0.627
+1459,outside,Sims-Avila,medium,2018-04-15,0.469
+1460,return,"Ford, Porter and Medina",medium,2011-10-17,0.389
+1461,let,Ferguson-Zimmerman,medium,2015-10-01,0.15
+1462,doctor,"Chan, Jacobs and Young",low,2019-01-29,0.249
+1463,seem,Hall PLC,medium,2012-12-21,0.132
+1464,national,"Carter, Scott and Rose",medium,2010-01-08,0.452
+1465,evidence,"Hughes, Pace and Martinez",low,2012-05-01,0.347
+1466,tough,"Romero, Smith and Davis",high,2011-06-30,0.368
+1467,too,"Andersen, Taylor and Williams",low,2012-03-08,0.958
+1468,spring,Jones Group,high,2008-05-25,0.496
+1469,water,Skinner-Harding,low,2009-01-29,0.401
+1470,answer,Mora LLC,high,2008-07-20,0.807
+1471,commercial,Barrera-May,medium,2015-07-05,0.121
+1472,hand,"Baker, Warner and Smith",low,2012-04-04,0.028
+1473,site,Hurst-Williams,low,2010-12-10,0.144
+1474,lay,"Barnes, Miller and Dean",low,2011-02-07,0.606
+1475,information,"Keith, Gutierrez and Travis",high,2011-07-06,0.451
+1476,particular,"Cruz, Harris and Bates",high,2018-03-27,0.18
+1477,catch,"Mcgee, Anderson and Olsen",low,2009-09-05,0.085
+1478,someone,Mayo-Martinez,low,2011-06-18,0.289
+1479,mention,Yates-Mack,high,2015-10-17,0.732
+1480,his,Hodge-Adams,low,2012-06-27,0.224
+1481,shake,Dennis PLC,medium,2018-05-11,0.409
+1482,network,Dominguez-Kim,medium,2018-09-20,0.995
+1483,establish,Osborne-Tucker,medium,2011-02-01,0.346
+1484,less,Roman Group,high,2012-12-08,0.109
+1485,truth,"Smith, Rivera and Martin",high,2016-08-09,0.669
+1486,poor,"Thompson, Edwards and Hunt",medium,2012-12-31,0.792
+1487,certain,"Gonzalez, Reid and Crawford",medium,2015-12-07,0.849
+1488,safe,Murphy-Gill,high,2011-03-23,0.062
+1489,trouble,Smith-Hubbard,low,2016-12-13,0.536
+1490,recent,Chase PLC,low,2014-05-16,0.101
+1491,near,Davis-Martin,medium,2010-05-30,0.672
+1492,billion,Nguyen Ltd,low,2012-12-09,0.449
+1493,late,"Turner, Davis and Olson",high,2016-02-20,0.315
+1494,weight,Smith-Holden,medium,2010-04-09,0.697
+1495,truth,"Williams, Cole and Gilbert",low,2009-03-24,0.538
+1496,term,"Smith, Williams and Baker",medium,2011-07-14,0.315
+1497,maintain,"Sanchez, Combs and Smith",low,2013-05-03,0.011
+1498,back,Smith and Sons,low,2017-08-07,0.331
+1499,what,Montgomery-Gutierrez,high,2012-02-26,0.379
+1500,apply,"Benson, Molina and Holder",low,2017-10-04,0.274
+1501,lose,Johnson-Lara,low,2014-06-19,0.327
+1502,ready,"Hopkins, Richmond and Cunningham",low,2010-03-08,0.366
+1503,knowledge,Lawson-Gilbert,medium,2018-06-29,0.248
+1504,safe,Wood Ltd,low,2013-02-12,0.894
+1505,rather,Hansen-Wilson,high,2016-04-27,0.323
+1506,believe,"Ortiz, Gilmore and Wood",high,2015-03-11,0.721
+1507,traditional,Lopez Ltd,high,2012-09-16,0.947
+1508,quality,Jordan-Murillo,medium,2014-04-18,0.0
+1509,cut,"Smith, Davis and Burgess",low,2014-05-21,0.261
+1510,how,"Butler, Moore and Williams",high,2019-02-13,0.191
+1511,prevent,"Martinez, Mcintyre and Thomas",medium,2012-01-02,0.228
+1512,finally,Rogers-Hernandez,high,2015-11-08,0.482
+1513,someone,"Wiley, Miller and Stewart",high,2015-09-16,0.461
+1514,yet,Stanley-Maldonado,medium,2015-01-22,0.159
+1515,reason,Arroyo-Cohen,high,2017-07-24,0.639
+1516,size,Smith Ltd,medium,2012-11-01,0.937
+1517,Mr,Hicks LLC,low,2014-06-28,0.833
+1518,director,Patterson-Williams,low,2018-11-25,0.549
+1519,leave,Ball and Sons,medium,2009-02-04,0.479
+1520,near,Rojas Inc,high,2016-10-02,0.086
+1521,best,"Aguilar, Andrews and Reid",low,2014-05-07,0.923
+1522,model,"Hester, Mitchell and Chavez",high,2011-01-31,0.954
+1523,pay,"Sanchez, Johnson and Cooper",low,2019-01-11,0.586
+1524,wife,"Collins, Riggs and Grimes",medium,2014-03-07,0.057
+1525,democratic,Cook-Ross,low,2012-05-05,0.976
+1526,author,Ross-Jensen,low,2010-04-20,0.84
+1527,election,Mack-Barnett,low,2009-05-21,0.937
+1528,staff,Rodriguez Ltd,low,2010-10-25,0.054
+1529,government,Moore LLC,low,2011-09-01,0.991
+1530,shake,"Miller, Warren and Scott",low,2018-06-26,0.532
+1531,alone,Fischer-Thompson,low,2011-12-05,0.756
+1532,up,Adams and Sons,medium,2016-09-20,0.115
+1533,lot,"Savage, Hernandez and Johnson",high,2017-01-04,0.949
+1534,customer,Mitchell Ltd,high,2015-04-06,0.744
+1535,story,Wong-Myers,low,2014-01-24,0.461
+1536,still,"Ray, Peterson and Williams",medium,2009-11-09,0.752
+1537,result,"Bentley, Mack and Clark",low,2018-07-18,0.13
+1538,physical,Livingston and Sons,high,2017-11-07,0.955
+1539,available,Howard-Shaw,high,2015-01-07,0.019
+1540,present,Francis LLC,low,2013-02-06,0.29
+1541,house,"Jackson, Lee and Beasley",high,2013-01-19,0.402
+1542,join,Palmer-Brown,medium,2010-02-16,0.659
+1543,business,Willis Group,medium,2014-09-20,0.266
+1544,hair,"Brown, Fletcher and Burns",low,2012-07-29,0.023
+1545,bad,Hernandez-Schroeder,high,2011-02-05,0.158
+1546,bar,"Moore, Smith and Miller",medium,2015-09-16,0.685
+1547,area,Mckinney-Nicholson,high,2012-01-04,0.944
+1548,enjoy,Rose Inc,medium,2015-11-11,0.992
+1549,evening,Scott LLC,high,2017-02-13,0.914
+1550,level,White-Allen,medium,2013-07-30,0.385
+1551,crime,"Lyons, Maldonado and Lam",high,2009-05-03,0.11
+1552,half,Castillo Inc,high,2010-12-11,0.052
+1553,night,Roberts Group,high,2016-01-20,0.337
+1554,home,Crawford-Jenkins,high,2008-08-17,0.288
+1555,television,Hammond-Lewis,medium,2018-06-05,0.2
+1556,color,"Lewis, Brooks and Beasley",medium,2018-12-04,0.216
+1557,else,Blevins Group,low,2008-09-10,0.293
+1558,least,Cole-Weiss,low,2017-09-28,0.51
+1559,hand,Murphy-Rios,high,2011-08-31,0.342
+1560,she,"Sullivan, Warner and Landry",medium,2008-12-10,0.484
+1561,event,"Rojas, Welch and Coleman",high,2013-10-16,0.024
+1562,face,"Wilson, Mcbride and Wilson",high,2017-03-13,0.923
+1563,yeah,"Flores, Acosta and Bryant",high,2015-05-02,0.189
+1564,interesting,Gonzalez LLC,low,2018-06-08,0.505
+1565,let,Cooper Group,high,2011-04-30,0.301
+1566,rest,Lee and Sons,high,2017-11-11,0.94
+1567,list,"Cox, Schultz and Anderson",high,2012-12-18,0.126
+1568,real,Johnson-Parsons,high,2018-05-04,0.88
+1569,allow,Allen PLC,high,2014-06-26,0.687
+1570,case,Farrell LLC,high,2014-06-04,0.521
+1571,indicate,Gardner-Gallegos,low,2015-08-01,0.112
+1572,dream,Schultz Inc,low,2018-11-23,0.139
+1573,provide,Henson-Lewis,low,2008-09-26,0.611
+1574,either,"Savage, Hampton and Solomon",low,2018-11-08,0.126
+1575,maybe,Johnson-Rodriguez,medium,2009-06-08,0.686
+1576,bring,Blevins LLC,high,2008-12-14,0.011
+1577,ready,Padilla-Collier,high,2009-11-29,0.485
+1578,beyond,Berger Ltd,medium,2017-01-31,0.431
+1579,country,Jarvis-Price,medium,2012-12-17,0.732
+1580,remain,Jordan LLC,low,2015-06-01,0.743
+1581,soon,"Henderson, Vargas and Hernandez",low,2013-04-28,0.031
+1582,red,"Parker, Larsen and Cole",low,2015-07-23,0.017
+1583,feel,"Smith, Clark and Jennings",low,2013-10-11,0.971
+1584,leg,"Briggs, Clay and Andrade",medium,2016-07-03,0.754
+1585,mean,Alexander-Caldwell,low,2012-08-16,0.597
+1586,piece,"Marsh, Roberts and Wright",high,2017-10-22,0.428
+1587,expect,"Brown, Edwards and Perez",medium,2013-05-16,0.93
+1588,across,Rivera LLC,medium,2008-09-08,0.976
+1589,man,"Daniel, Gonzalez and Rodriguez",high,2018-05-22,0.649
+1590,those,Robinson-Rios,medium,2011-12-15,0.441
+1591,assume,Anderson Ltd,high,2018-11-04,0.522
+1592,look,"Diaz, Martinez and Greene",high,2010-05-14,0.301
+1593,sure,Fisher-Howell,low,2011-09-10,0.626
+1594,value,Jenkins-Lynch,medium,2008-09-15,0.103
+1595,building,"Harris, Weaver and Jones",medium,2018-09-04,0.477
+1596,article,Snyder-Wilson,high,2011-05-15,0.116
+1597,worry,Evans PLC,high,2015-12-12,0.532
+1598,avoid,Chapman-Schmidt,medium,2013-07-05,0.991
+1599,five,"Powell, Webb and Lee",high,2018-11-05,0.324
+1600,collection,Singleton Inc,low,2014-07-16,0.787
+1601,every,Moran-Robles,low,2009-02-10,0.745
+1602,plan,"Chen, Bernard and Miller",medium,2011-07-12,0.32
+1603,down,Hall-Sanders,medium,2012-11-19,0.608
+1604,carry,Peterson-Powell,high,2015-12-26,0.178
+1605,pretty,Hawkins-Clark,low,2016-03-21,0.339
+1606,sort,Hernandez Group,high,2009-07-24,0.006
+1607,section,"Williams, Miller and Frank",high,2012-09-05,0.456
+1608,for,"Nguyen, Lewis and Copeland",low,2008-05-24,0.844
+1609,yourself,Knight-Lee,medium,2016-05-03,0.212
+1610,somebody,"Williamson, Bell and Edwards",low,2011-01-25,0.352
+1611,sound,"Foster, Kennedy and Romero",low,2018-11-08,0.614
+1612,expect,Wilson-Schmidt,medium,2009-08-06,0.132
+1613,good,"Joyce, Anderson and Johnson",low,2013-07-06,0.638
+1614,marriage,"Smith, Jarvis and Fernandez",high,2017-04-25,0.469
+1615,record,Jimenez-Allen,high,2013-03-25,0.694
+1616,person,Ross LLC,low,2017-07-31,0.374
+1617,data,"Khan, Davis and Skinner",medium,2012-01-07,0.702
+1618,memory,"Roberts, Garcia and Roberts",high,2010-08-05,0.226
+1619,medical,"Wong, Young and Becker",high,2013-09-18,0.127
+1620,fish,"Jones, Bishop and Ray",medium,2017-02-22,0.852
+1621,same,Green Inc,low,2018-01-08,0.022
+1622,exactly,Marshall-Brown,high,2012-07-15,0.453
+1623,follow,Kent-Ellis,low,2012-08-09,0.137
+1624,establish,Molina Inc,low,2017-01-18,0.594
+1625,all,Hoffman and Sons,high,2010-03-22,0.286
+1626,news,Russell PLC,high,2011-06-17,0.404
+1627,skill,Garcia Inc,low,2009-09-14,0.567
+1628,fish,Moon-Bryant,high,2014-12-30,0.676
+1629,key,Moore LLC,medium,2015-08-04,0.969
+1630,bed,Reid-Rhodes,high,2010-10-14,0.443
+1631,environment,"Miles, Robinson and Gilbert",low,2014-08-13,0.044
+1632,most,"Johnson, Taylor and Cobb",medium,2014-08-15,0.661
+1633,democratic,Cardenas PLC,medium,2016-08-22,0.105
+1634,successful,King Ltd,medium,2011-09-10,0.731
+1635,coach,Branch-Larsen,high,2013-05-12,0.619
+1636,start,"Hall, Bonilla and Johnson",low,2012-02-10,0.73
+1637,scene,White LLC,low,2010-04-01,0.787
+1638,detail,Diaz-Zimmerman,medium,2016-09-08,0.769
+1639,if,"Harrison, Rodriguez and Hudson",low,2011-02-18,0.375
+1640,shoulder,Thompson-Thompson,medium,2013-03-07,0.27
+1641,recognize,Lane Inc,low,2016-09-21,0.577
+1642,establish,Collins-Randolph,high,2010-01-13,0.04
+1643,source,Ellis PLC,low,2011-09-22,0.118
+1644,career,"Brooks, Francis and Smith",low,2009-10-05,0.754
+1645,conference,"Jimenez, Allen and Perkins",medium,2014-07-14,0.491
+1646,my,Foster-Lambert,low,2016-01-13,0.039
+1647,method,Howard-Crosby,low,2018-02-21,0.513
+1648,painting,Rodriguez-Giles,high,2018-10-23,0.018
+1649,interest,"Smith, Glover and Hill",low,2014-04-15,0.974
+1650,give,"Barnett, Black and Garcia",low,2016-07-30,0.885
+1651,management,Jones Group,medium,2013-06-13,0.598
+1652,old,"Tucker, Stone and Anderson",low,2016-10-10,0.25
+1653,heavy,Smith-Pearson,medium,2015-12-18,0.096
+1654,fact,Carlson-Reyes,medium,2012-06-22,0.263
+1655,any,"Hood, Green and Garrett",medium,2012-08-27,0.054
+1656,investment,Baxter-Mclaughlin,medium,2009-10-15,0.103
+1657,tonight,Carpenter Group,medium,2016-02-09,0.479
+1658,me,"Wall, Lewis and Aguilar",high,2014-03-10,0.261
+1659,environment,Hicks-Mason,high,2018-06-27,0.157
+1660,fly,"Campbell, Mercado and Payne",high,2013-04-13,0.517
+1661,particular,Lee-Baker,high,2009-10-31,0.65
+1662,she,"Green, Young and Leon",low,2008-10-06,0.419
+1663,perform,Wright-Vasquez,medium,2009-05-28,0.613
+1664,loss,Evans-Adams,high,2013-06-02,0.136
+1665,recently,Wheeler and Sons,high,2016-09-10,0.123
+1666,level,"Hernandez, Sullivan and Moore",low,2013-11-13,0.34
+1667,summer,Rogers-Drake,medium,2010-10-05,0.695
+1668,throw,Mendoza and Sons,low,2011-01-26,0.879
+1669,across,"Beck, Parker and Moreno",high,2013-08-31,0.655
+1670,level,Rodriguez-Dorsey,medium,2015-12-09,0.291
+1671,stock,"Daniels, Jones and Hancock",low,2015-11-25,0.444
+1672,strong,Cook-Guerrero,high,2017-06-19,0.636
+1673,general,Shields PLC,high,2009-07-09,0.867
+1674,television,Fitzpatrick-Johnson,low,2018-08-10,0.942
+1675,do,Hodge Inc,medium,2018-06-16,0.631
+1676,woman,"Marshall, Griffin and Garcia",high,2008-11-22,0.757
+1677,available,"Woodard, Henderson and Terrell",low,2012-11-15,0.162
+1678,probably,"Martinez, Gordon and Hale",low,2018-08-04,0.941
+1679,would,Duffy Inc,medium,2012-05-10,0.418
+1680,information,Allen PLC,medium,2018-03-02,0.744
+1681,think,Gilbert and Sons,low,2010-06-08,0.518
+1682,five,"Santiago, Anderson and Robbins",medium,2014-11-23,0.56
+1683,inside,Rose Group,low,2013-12-16,0.111
+1684,official,Robles-Allen,low,2011-12-22,0.044
+1685,level,Cobb Group,medium,2008-07-09,0.619
+1686,movement,"Martinez, Collins and Wiley",low,2010-03-27,0.982
+1687,tell,"Blackwell, Higgins and Smith",medium,2015-07-11,0.039
+1688,natural,"Snyder, Todd and Jenkins",medium,2009-05-02,0.791
+1689,company,Harrison Ltd,low,2012-02-09,0.705
+1690,feel,Mathews PLC,low,2016-05-18,0.054
+1691,which,"Reeves, Ellis and Combs",medium,2019-03-30,0.422
+1692,role,Delgado Ltd,low,2017-06-07,0.882
+1693,only,"Mitchell, Jenkins and Schaefer",high,2012-10-07,0.138
+1694,condition,Douglas and Sons,low,2010-04-19,0.477
+1695,maintain,Moyer Ltd,high,2018-05-05,0.979
+1696,fast,Davies-Shaw,low,2010-07-16,0.177
+1697,before,Warner-Bartlett,high,2013-07-13,0.057
+1698,growth,Horne-Harris,high,2011-11-29,0.572
+1699,boy,Moreno-Anderson,low,2013-05-26,0.559
+1700,about,"Donaldson, Schaefer and Brady",high,2017-08-23,0.581
+1701,yet,"Lewis, Levy and Hall",medium,2013-01-31,0.971
+1702,strong,Johnston-Oconnell,medium,2009-06-26,0.33
+1703,probably,"Dean, Kim and Watson",low,2018-09-07,0.202
+1704,admit,Jones-Kelly,low,2015-05-05,0.118
+1705,standard,Ellis and Sons,medium,2014-09-27,0.724
+1706,vote,"Smith, Armstrong and Campbell",medium,2015-06-14,0.663
+1707,time,Mccarty-Dennis,high,2015-01-16,0.333
+1708,degree,Green-Morgan,low,2008-09-06,0.979
+1709,threat,Davis-Hall,high,2012-01-20,0.677
+1710,century,Lucero-Wright,low,2009-07-25,0.048
+1711,region,Torres-Moore,high,2013-05-17,0.761
+1712,method,Johnson-Ellison,high,2014-11-29,0.12
+1713,indicate,Fisher Ltd,low,2014-07-13,0.638
+1714,maybe,Jones-Graves,high,2015-08-14,0.863
+1715,mean,Nguyen PLC,medium,2012-08-08,0.636
+1716,note,Banks-West,high,2009-08-12,0.035
+1717,bit,Peters-Wilson,low,2016-03-14,0.609
+1718,society,Pham-Aguilar,high,2008-09-11,0.623
+1719,same,"Hart, Gomez and Jones",high,2011-03-10,0.187
+1720,five,White Inc,high,2009-07-02,0.553
+1721,education,"Harper, French and Cole",medium,2011-03-17,0.244
+1722,pattern,Stuart-Mullen,high,2017-10-23,0.188
+1723,baby,"Gomez, Johnson and Pineda",high,2015-11-13,0.677
+1724,great,Jackson-Thompson,high,2017-11-17,0.181
+1725,quality,Miller Ltd,medium,2013-06-03,0.28
+1726,ask,Huffman-Vega,low,2012-11-27,0.08
+1727,hair,Clayton PLC,low,2012-11-05,0.538
+1728,stop,Nguyen-Stevens,low,2018-06-15,0.971
+1729,among,"Romero, Gibson and Williams",medium,2013-08-17,0.694
+1730,choice,Glover Ltd,high,2015-07-17,0.932
+1731,just,Gonzalez-Bullock,high,2016-09-29,0.696
+1732,ready,Jackson and Sons,low,2016-10-19,0.959
+1733,note,Bond and Sons,medium,2018-03-26,0.159
+1734,high,"Haynes, Livingston and Foley",high,2015-09-27,0.379
+1735,seek,Barrera Ltd,low,2014-05-05,0.316
+1736,whether,Johnson-Camacho,medium,2013-11-14,0.857
+1737,down,Maxwell-Joyce,medium,2014-07-01,0.525
+1738,receive,Lucas LLC,high,2011-03-15,0.208
+1739,possible,Johnston-Juarez,medium,2013-07-08,0.324
+1740,best,"Herrera, Moon and Miller",medium,2012-07-17,0.727
+1741,show,Barry-Jackson,medium,2016-05-02,0.02
+1742,painting,Hampton and Sons,medium,2015-06-18,0.695
+1743,everything,"Thomas, Golden and Owens",medium,2015-04-07,0.644
+1744,gun,"Scott, Murphy and Mejia",low,2018-05-18,0.189
+1745,southern,Medina PLC,medium,2018-06-30,0.614
+1746,hear,Hatfield LLC,medium,2017-07-09,0.264
+1747,yeah,Scott-Abbott,high,2012-10-04,0.186
+1748,professional,Bradley-Sullivan,medium,2018-07-09,0.906
+1749,brother,Harding Group,medium,2017-05-18,0.871
+1750,must,Howell-Spencer,high,2013-05-08,0.898
+1751,result,Vargas PLC,high,2010-05-25,0.393
+1752,year,Boyd Group,high,2010-01-26,0.576
+1753,watch,"Burton, Holmes and Torres",high,2016-12-14,0.231
+1754,black,Gomez Ltd,low,2016-04-07,0.194
+1755,pattern,"Erickson, Johnston and Boyd",low,2011-12-20,0.907
+1756,dog,Miller Ltd,low,2016-08-27,0.422
+1757,Mr,Wallace and Sons,medium,2012-10-04,0.182
+1758,simply,"Williams, Warren and Chavez",low,2013-02-14,0.106
+1759,both,Ford-Avila,high,2015-09-27,0.108
+1760,short,Davis and Sons,high,2015-06-04,0.822
+1761,kitchen,Howard-Smith,high,2018-05-25,0.048
+1762,Democrat,Stanley and Sons,medium,2014-09-26,0.721
+1763,appear,Underwood PLC,low,2018-07-18,0.803
+1764,entire,Byrd PLC,low,2008-09-12,0.349
+1765,require,"Johnson, Johnston and Cunningham",medium,2010-05-06,0.599
+1766,civil,"Crawford, Craig and Brooks",low,2017-06-27,0.884
+1767,our,"Beard, Owen and Kelley",high,2018-08-11,0.327
+1768,sure,Walker-Wood,low,2016-03-21,0.369
+1769,if,"Allen, Buck and Martinez",medium,2010-05-29,0.719
+1770,fill,Freeman-Campbell,high,2017-02-14,0.466
+1771,across,Ramos-Allison,medium,2009-09-23,0.613
+1772,anything,Bowen Inc,low,2014-05-03,0.828
+1773,student,Garcia-Davis,medium,2010-05-26,0.156
+1774,threat,"Neal, Solomon and Ortiz",medium,2011-06-10,0.481
+1775,sport,Brown Group,low,2017-05-31,0.189
+1776,need,Carr-Li,low,2018-07-06,0.628
+1777,man,Haney-Anderson,low,2018-08-17,0.893
+1778,question,Martinez-Harris,high,2012-09-26,0.569
+1779,thus,Orozco-Wheeler,low,2009-09-06,0.685
+1780,read,Barrera and Sons,medium,2012-05-13,0.768
+1781,together,Franco-Anderson,low,2008-10-18,0.764
+1782,today,Lambert-Patterson,high,2013-01-10,0.369
+1783,kitchen,Wolfe-Coleman,low,2008-10-16,0.76
+1784,situation,Martin Ltd,low,2016-01-21,0.356
+1785,owner,Wiley PLC,medium,2011-02-12,0.19
+1786,look,Black-Roth,medium,2016-03-06,0.007
+1787,often,Winters Inc,low,2014-04-22,0.467
+1788,thus,"Mullins, Villarreal and Thompson",high,2018-06-21,0.653
+1789,anything,Ray LLC,high,2012-01-28,0.412
+1790,specific,Carr LLC,medium,2012-03-20,0.445
+1791,employee,"Fernandez, Guerra and Zamora",low,2018-03-22,0.713
+1792,executive,"Spencer, Wilson and Johnson",medium,2012-10-19,0.35
+1793,general,Watson-Flores,medium,2015-07-03,0.741
+1794,power,"Huber, Matthews and Rivas",high,2018-11-05,0.581
+1795,site,"Lopez, Smith and Hines",low,2013-01-26,0.97
+1796,final,"Green, Hopkins and Allen",high,2015-07-22,0.626
+1797,on,Nelson-Young,medium,2014-07-25,0.488
+1798,drug,"Gill, Morales and Carter",low,2017-07-07,0.702
+1799,room,Mendoza-Davis,medium,2009-12-09,0.321
+1800,account,Bishop-Davis,high,2012-03-03,0.119
+1801,sometimes,Fields PLC,medium,2010-04-03,0.272
+1802,choice,Wells Ltd,medium,2017-12-11,0.26
+1803,have,Walker and Sons,medium,2019-04-02,0.259
+1804,traditional,"Torres, Ward and Rodriguez",medium,2012-02-12,0.513
+1805,well,Brown-Rogers,medium,2016-05-27,0.773
+1806,own,Lewis PLC,medium,2016-09-08,0.558
+1807,production,Reynolds-Mitchell,high,2016-04-05,0.194
+1808,child,Brown Group,medium,2008-08-16,0.74
+1809,cause,Blake PLC,low,2017-01-30,0.209
+1810,prove,"Barron, Drake and Jones",low,2015-05-11,0.851
+1811,dream,Gutierrez LLC,medium,2014-04-29,0.381
+1812,close,Rice-Mclean,low,2016-06-10,0.707
+1813,they,Lewis and Sons,low,2010-02-14,0.265
+1814,newspaper,Roman-Moody,high,2018-06-26,0.802
+1815,team,"Kelly, Phelps and Anderson",high,2011-05-29,0.16
+1816,spring,Garcia-Edwards,low,2015-07-26,0.947
+1817,along,"Heath, Mcneil and Perry",low,2015-01-27,0.644
+1818,could,"Contreras, Strong and Lee",medium,2008-08-07,0.731
+1819,after,Gonzalez-Holmes,medium,2016-11-27,0.483
+1820,community,"Gordon, Kerr and Jones",low,2015-08-03,0.132
+1821,director,Vargas PLC,high,2014-07-28,0.782
+1822,some,"Martinez, Erickson and Hawkins",high,2014-08-15,0.606
+1823,woman,Conway-Allen,medium,2015-01-01,0.657
+1824,back,Williams Inc,high,2012-12-09,0.618
+1825,financial,Allen-Kent,low,2018-10-28,0.117
+1826,company,"Camacho, Gilmore and Cruz",medium,2010-05-14,0.764
+1827,include,Sampson PLC,low,2013-05-08,0.677
+1828,action,"Schwartz, Yu and Oneal",medium,2010-10-18,0.73
+1829,seat,"Brock, Doyle and Baker",medium,2011-11-03,0.601
+1830,yet,"Jones, Allen and Acevedo",high,2015-09-04,0.884
+1831,anyone,"White, Wong and Garcia",medium,2013-02-20,0.213
+1832,operation,Byrd PLC,medium,2017-12-26,0.067
+1833,out,"Alvarez, Walker and Jones",medium,2014-05-06,0.242
+1834,practice,"Rodriguez, Williams and Stephens",medium,2017-04-19,0.26
+1835,traditional,Watson and Sons,high,2008-10-25,0.927
+1836,whole,Jacobs Group,medium,2010-05-18,0.429
+1837,establish,Newman-Adams,medium,2018-08-13,0.053
+1838,information,Chavez Inc,medium,2018-03-03,0.52
+1839,any,Lee-Pierce,medium,2011-03-30,0.465
+1840,if,Lopez-Gross,low,2013-07-21,0.066
+1841,economic,Page LLC,high,2008-05-21,0.462
+1842,should,"Brown, Hernandez and Knapp",medium,2016-10-16,0.786
+1843,easy,Brown-Fowler,high,2013-03-18,0.172
+1844,man,"Flores, Knight and Graham",medium,2017-07-08,0.304
+1845,change,Henderson-Green,medium,2014-08-13,0.955
+1846,hundred,Padilla-Mejia,high,2018-09-13,0.563
+1847,sell,Pruitt LLC,low,2011-07-13,0.363
+1848,one,Jones-Rosario,low,2013-10-15,0.551
+1849,while,Miller LLC,medium,2018-06-26,0.647
+1850,security,Hernandez-Davis,high,2011-11-16,0.275
+1851,maybe,Hernandez Inc,high,2017-01-20,0.262
+1852,benefit,Allen-Choi,high,2009-09-20,0.549
+1853,side,"Martinez, Horn and Cook",low,2013-09-22,0.318
+1854,also,"Gonzales, Jones and Hansen",low,2008-08-17,0.172
+1855,data,"Johnson, Frazier and Fletcher",low,2008-05-23,0.663
+1856,ask,Kim-Johnson,high,2013-10-12,0.354
+1857,book,"Mitchell, Branch and Roth",low,2012-08-07,0.046
+1858,behavior,"King, Howell and Cobb",high,2010-01-02,0.492
+1859,place,Juarez-Andrews,low,2014-10-13,0.62
+1860,color,"Anderson, Hunter and Jensen",high,2011-05-30,0.974
+1861,talk,Perez-Bartlett,medium,2008-10-28,0.96
+1862,reduce,"James, Huber and Adkins",high,2011-08-12,0.809
+1863,some,"Smith, Sparks and Flores",low,2011-10-26,0.106
+1864,anything,Ramos and Sons,high,2011-08-20,0.866
+1865,turn,"Phillips, Schmidt and Anderson",high,2014-07-10,0.52
+1866,alone,Dean-Chase,low,2014-02-16,0.751
+1867,present,"Schmitt, Cline and Aguilar",high,2011-12-16,0.31
+1868,seek,"Sanchez, Carson and Martin",medium,2011-06-02,0.679
+1869,sense,"Henderson, Hansen and Howard",low,2012-11-20,0.798
+1870,reveal,Harris and Sons,high,2010-10-07,0.311
+1871,hit,Orr-Robertson,medium,2018-10-15,0.605
+1872,couple,Smith Group,high,2014-09-07,0.247
+1873,several,Wilson-Burke,low,2013-05-29,0.393
+1874,model,Huffman Ltd,medium,2019-01-06,0.1
+1875,tax,"Cannon, Pollard and Hooper",high,2009-04-27,0.089
+1876,mission,Hurst-Lee,high,2015-12-15,0.795
+1877,air,"Garcia, Nelson and Carlson",low,2015-05-28,0.02
+1878,know,Wilson-Hunter,high,2009-05-08,0.453
+1879,door,Barnes-Reilly,low,2011-02-13,0.684
+1880,perhaps,Murray Ltd,high,2008-06-06,0.754
+1881,however,"Bell, Barrett and Ritter",low,2012-11-05,0.437
+1882,natural,Oneill LLC,low,2012-03-28,0.275
+1883,win,Martin Ltd,high,2018-12-08,0.048
+1884,wide,Gutierrez-Perez,high,2009-05-24,0.245
+1885,also,"Nelson, Johnson and Newman",high,2016-09-08,0.584
+1886,war,Daugherty and Sons,medium,2008-09-04,0.978
+1887,democratic,"Ross, Herman and Lambert",high,2010-11-25,0.925
+1888,leave,Willis and Sons,high,2012-06-23,0.208
+1889,show,"Daniels, Barajas and Ross",high,2018-12-04,0.814
+1890,list,Ramirez-Allen,medium,2016-04-03,0.116
+1891,expect,"Mann, Johnson and Casey",low,2014-11-10,0.586
+1892,type,Sanders LLC,medium,2008-08-11,0.979
+1893,world,"Henderson, Lloyd and Young",low,2008-05-07,0.107
+1894,leave,Miller LLC,high,2008-05-20,0.696
+1895,use,Ortiz LLC,medium,2015-05-18,0.998
+1896,instead,Chavez Inc,high,2014-01-23,0.2
+1897,day,Reese-Harding,high,2008-10-01,0.906
+1898,fast,Green-Simmons,low,2008-10-24,0.359
+1899,hand,Henry-Allen,low,2015-01-12,0.939
+1900,dark,"Montes, Garrett and Brown",medium,2008-07-09,0.747
+1901,statement,Jacobs LLC,high,2016-11-21,0.114
+1902,represent,Thornton-Wilson,low,2014-05-19,0.437
+1903,also,Swanson-Peters,high,2010-05-07,0.433
+1904,suggest,Montgomery PLC,low,2013-11-18,0.242
+1905,site,Smith-Houston,high,2015-03-12,0.379
+1906,stuff,"Osborn, Roman and Humphrey",low,2009-07-26,0.5
+1907,air,"Chen, Moreno and White",medium,2009-02-12,0.626
+1908,language,"Hill, Harding and Watkins",high,2011-03-31,0.706
+1909,science,Shaw-Ramirez,low,2014-02-12,0.6
+1910,somebody,"Robinson, Castro and Vasquez",medium,2012-02-07,0.843
+1911,position,"Benson, Villa and Cooper",high,2010-02-12,0.162
+1912,fly,Young-White,medium,2017-06-06,0.277
+1913,campaign,Hernandez LLC,high,2014-03-20,0.507
+1914,fly,Lawson LLC,low,2014-03-24,0.105
+1915,improve,Vaughn PLC,low,2018-06-30,0.68
+1916,customer,"Benitez, Collins and Walker",high,2018-03-15,0.278
+1917,wish,Davis Group,high,2012-06-15,0.567
+1918,machine,Scott Ltd,high,2013-12-14,0.944
+1919,knowledge,Rose-Newton,medium,2010-11-18,0.566
+1920,various,Cox-Hall,low,2018-03-05,0.76
+1921,behavior,Schmitt and Sons,medium,2010-06-02,0.653
+1922,couple,Sheppard-Hendricks,low,2017-08-12,0.228
+1923,officer,Melendez-Osborne,high,2008-12-17,0.946
+1924,car,"Willis, Parrish and Mendoza",medium,2009-07-06,0.822
+1925,term,Hunt LLC,medium,2012-08-22,0.503
+1926,work,Trevino-Pierce,medium,2018-02-10,0.798
+1927,discussion,Yates Ltd,high,2018-04-18,0.52
+1928,herself,Williams Inc,low,2013-06-02,0.009
+1929,think,Vasquez Inc,medium,2009-06-23,0.363
+1930,until,Cruz-Brown,high,2017-06-28,0.939
+1931,according,Cantrell-Turner,low,2012-06-26,0.794
+1932,student,Turner-Davis,low,2018-12-08,0.239
+1933,suffer,"White, Bean and Bennett",low,2016-07-05,0.398
+1934,respond,"Cox, Garcia and Benson",low,2015-06-22,0.656
+1935,knowledge,"Jones, Hill and Anderson",high,2017-03-23,0.285
+1936,such,Jackson and Sons,high,2011-05-30,0.127
+1937,room,Johnson PLC,low,2008-06-11,0.8
+1938,his,Matthews Inc,high,2018-01-20,0.849
+1939,available,"Garrett, Haley and Short",low,2012-08-21,0.907
+1940,state,Glover-Cherry,medium,2011-12-30,0.141
+1941,century,"Cunningham, Ryan and Schroeder",high,2018-12-03,0.398
+1942,everything,Avery and Sons,high,2010-10-01,0.251
+1943,somebody,"Christensen, Lopez and Rose",high,2019-02-12,0.353
+1944,listen,Goodwin-Smith,medium,2015-03-12,0.97
+1945,discover,"Mcmahon, Carroll and Stanley",high,2014-06-30,0.075
+1946,type,Briggs-Schneider,low,2011-07-21,0.926
+1947,around,Price PLC,low,2009-10-21,0.84
+1948,challenge,Craig-Weeks,medium,2015-03-08,0.042
+1949,control,Smith-Johnson,medium,2015-04-12,0.618
+1950,people,"Leblanc, Taylor and Jordan",high,2009-05-20,0.162
+1951,wall,Wells Ltd,low,2018-03-16,0.13
+1952,back,Johnson PLC,high,2018-05-19,0.75
+1953,others,Mcmahon-Williams,medium,2014-05-18,0.336
+1954,current,"Pope, Solis and Wright",low,2018-01-16,0.575
+1955,behavior,"Saunders, Freeman and Bradley",medium,2014-05-15,0.202
+1956,return,"Powell, Dunn and Welch",medium,2017-11-11,0.494
+1957,smile,Steele LLC,low,2013-08-11,0.314
+1958,standard,Robinson-Horton,high,2015-12-23,0.094
+1959,a,Duncan Ltd,high,2012-02-03,0.532
+1960,nearly,Smith LLC,low,2012-04-27,0.49
+1961,traditional,"Morgan, Allen and Mccann",low,2017-01-25,0.118
+1962,letter,"Lynch, Brown and Solis",medium,2017-10-17,0.987
+1963,vote,Perry LLC,high,2011-08-27,0.614
+1964,personal,Wolf-Jackson,high,2008-07-14,0.39
+1965,image,Leblanc-Figueroa,low,2017-10-31,0.004
+1966,hand,Diaz-Padilla,medium,2012-03-14,0.814
+1967,truth,Vasquez-Leon,high,2014-04-04,0.53
+1968,five,Rojas-Munoz,medium,2013-10-12,0.086
+1969,each,Braun Ltd,medium,2013-02-24,0.963
+1970,result,"Bowers, Baird and Jones",high,2014-11-01,0.133
+1971,industry,Gomez-Dennis,low,2011-09-17,0.228
+1972,eight,Thomas-Young,medium,2008-08-18,0.365
+1973,player,Goodman Inc,low,2014-05-22,0.956
+1974,system,Riddle and Sons,high,2015-12-17,0.392
+1975,something,"Guzman, Benitez and Adams",medium,2016-06-11,0.714
+1976,player,"Martin, Taylor and Archer",low,2010-10-07,0.807
+1977,little,Johnson-Hogan,low,2013-09-20,0.317
+1978,environment,Ruiz-Garcia,medium,2017-09-16,0.929
+1979,shake,Richardson-Jefferson,high,2011-01-03,0.944
+1980,drug,Rodriguez LLC,low,2014-01-21,0.407
+1981,national,"Turner, Bishop and Beck",medium,2010-08-04,0.531
+1982,discuss,Rice-Miller,low,2012-03-13,0.871
+1983,throughout,Russell-Kerr,high,2017-06-08,0.276
+1984,care,Cross-Clark,low,2008-09-10,0.575
+1985,check,Woods-Davis,high,2018-07-17,0.722
+1986,Democrat,"Harris, Wilson and Ballard",high,2017-07-30,0.139
+1987,no,"Brown, Branch and Shepard",medium,2015-12-28,0.95
+1988,something,Johnson-Mcpherson,medium,2014-07-14,0.912
+1989,seem,Clay-Henderson,medium,2016-04-20,0.3
+1990,medical,Obrien and Sons,low,2016-09-24,0.867
+1991,seven,Ponce-Lee,high,2012-11-17,0.448
+1992,become,Calderon-Randall,low,2016-12-23,0.997
+1993,hand,Brewer-Morales,medium,2018-10-21,0.015
+1994,organization,Flowers-Lewis,low,2016-10-18,0.536
+1995,friend,Ho-Larson,low,2010-04-28,0.131
+1996,responsibility,Phillips-Carter,low,2011-10-20,0.947
+1997,fill,"Smith, Adams and Flores",medium,2016-12-09,0.624
+1998,central,Chandler and Sons,medium,2016-12-18,0.234
+1999,probably,Hart-Green,low,2019-03-08,0.828
+2000,collection,"Davis, Jensen and Burns",low,2013-11-14,0.779

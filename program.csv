@@ -1,0 +1,2001 @@
+program_id,name,organization,budget,start_date,end_date,success_rate
+1,"Fox, Mcintosh and Barrett","Flores, Hammond and Richardson",8600353.13,2012-12-10,2022-10-30,0.456
+2,Steele-Davis,Wagner-Love,9124434.44,2014-06-15,2022-06-09,0.684
+3,Heath and Sons,Cohen-Sanchez,2432876.3,2014-01-31,2020-07-28,0.803
+4,"Jackson, Shaw and Calderon",Alexander Ltd,4647781.3,2012-01-09,2022-07-26,0.295
+5,Griffin-Bowman,"Oconnor, Cook and Lambert",135067.37,2017-01-29,2021-07-09,0.138
+6,Vasquez Ltd,Callahan-Warren,857289.7,2013-10-25,2024-01-14,0.716
+7,Wolfe Ltd,Spencer-Myers,9302200.6,2012-08-21,2022-01-20,0.668
+8,Cobb and Sons,Walton and Sons,4242186.77,2014-07-21,2021-04-13,0.874
+9,"Rivas, Robertson and Haas",Thompson and Sons,4630969.52,2017-05-05,2022-09-21,0.077
+10,"Wall, Hayes and Wright",Smith-Cox,5487947.01,2016-06-22,2021-09-14,0.305
+11,Jones PLC,"Mason, Briggs and Rowe",7447109.87,2012-03-22,2020-08-14,0.244
+12,Owen Ltd,Davis-Brooks,2844635.14,2016-03-04,2022-06-04,0.246
+13,"Hall, Austin and Marshall",Smith Ltd,388886.14,2016-05-18,2022-07-20,0.831
+14,Fowler-Bowen,"Garcia, Dunn and Gallagher",1313262.49,2011-11-16,2021-08-10,0.486
+15,Ferguson Inc,"Houston, Tucker and Jackson",3798992.18,2018-04-29,2022-11-25,0.658
+16,Callahan-Chen,"Landry, Henderson and Hall",7514123.39,2012-09-14,2024-02-01,0.239
+17,Brown-Moran,Lloyd PLC,9449099.14,2015-11-01,2019-11-24,0.792
+18,"Griffith, Schultz and Jordan",Benson Inc,3729891.29,2013-05-18,2021-01-31,0.776
+19,Howard-Davis,Parker-Allen,7733501.22,2016-12-03,2020-06-05,0.531
+20,"Moyer, Rodriguez and Palmer","Hooper, Thornton and Jarvis",406310.01,2012-12-21,2023-09-15,0.541
+21,Raymond Inc,Ball-Franklin,987728.94,2016-12-13,2021-05-15,0.708
+22,Lawrence Group,Willis-Baker,7164230.66,2012-02-15,2019-05-14,0.932
+23,Wheeler-Estrada,"Schmidt, Hernandez and Walker",7474501.96,2018-05-06,2023-05-02,0.423
+24,Burton LLC,"Webb, Harris and Johnson",512374.02,2015-08-30,2024-07-07,0.284
+25,"Mason, Santos and Bishop",Baker-Fuller,9413649.57,2018-07-26,2022-08-18,0.754
+26,"Lara, Miller and Riley",Williams and Sons,5317798.44,2012-08-12,2024-03-25,0.336
+27,Mcintyre and Sons,Oneill-Phillips,9340078.1,2011-08-22,2020-07-15,0.242
+28,Fitzgerald LLC,Perez LLC,4538266.03,2012-07-24,2019-10-31,0.525
+29,Hebert and Sons,Ruiz-Cochran,7624171.36,2013-05-25,2020-08-26,0.337
+30,Olson-Rojas,"Martin, Olson and Jordan",2784250.34,2015-08-15,2021-05-15,0.56
+31,"Tanner, Stephens and Baker",Bryan and Sons,8894289.9,2018-09-20,2024-01-16,0.461
+32,Jordan Group,Berry Inc,5967392.51,2011-07-11,2020-06-05,0.313
+33,"Schroeder, Pham and Lewis",Hill-Ritter,1011481.45,2015-11-04,2022-11-03,0.361
+34,Davis Inc,Henderson-Morris,7189554.35,2012-02-01,2024-08-01,0.108
+35,Hodge-Robertson,"Craig, Obrien and Aguirre",1774065.06,2018-05-05,2022-10-19,0.79
+36,"Harper, Jackson and Williams",Cruz-Woods,1913731.81,2014-01-17,2020-10-14,0.028
+37,Ruiz PLC,Rubio Ltd,3889777.31,2016-07-07,2024-06-28,0.305
+38,"Shelton, Mcdonald and Lopez",Hansen-Hall,6217817.02,2017-11-05,2022-09-25,0.677
+39,Lopez-Wagner,Sanchez-Brock,6302176.66,2018-04-20,2020-10-02,0.664
+40,"Martin, Armstrong and Kane",Hoffman-Gardner,9144146.74,2017-07-25,2023-04-13,0.84
+41,Allison-Stewart,Roberson-Carter,5258909.69,2018-03-29,2020-09-24,0.826
+42,Mitchell LLC,Flowers-Chen,7051532.31,2016-03-31,2020-08-27,0.979
+43,"Guerra, Rodriguez and Rodriguez",Beltran-Baker,7851047.67,2016-08-08,2022-03-11,0.527
+44,Clark PLC,Nguyen-Thomas,9542081.32,2017-08-17,2019-10-01,0.95
+45,Grant-Johnston,Wang PLC,9452670.4,2012-04-13,2023-08-18,0.258
+46,Davis and Sons,Johnson Inc,496383.57,2015-05-15,2020-01-06,0.699
+47,"Diaz, Norris and Serrano","Klein, King and Chase",2089798.34,2016-11-20,2021-06-19,0.578
+48,Campbell PLC,"Saunders, Mathis and West",565890.88,2017-08-26,2021-10-31,0.094
+49,"Robinson, Cortez and Parks","Spencer, Montoya and Jimenez",4693113.75,2014-05-29,2024-01-26,0.381
+50,Campbell-Howard,Harper-Watson,6409806.56,2018-08-23,2021-03-15,0.444
+51,"Caldwell, Martin and Johnston",Jimenez-Brown,9622910.64,2012-02-08,2024-07-28,0.15
+52,"Simpson, Jenkins and Bishop","Frederick, Mccarty and Martinez",8021642.84,2011-11-02,2019-05-03,0.632
+53,Barnes PLC,Hernandez Group,2549236.21,2019-02-06,2022-07-29,0.466
+54,"Fox, Simpson and Ford",Rowland Ltd,5030998.02,2012-12-18,2024-08-08,0.624
+55,Jacobs-Harrison,"Underwood, Hughes and Cook",8710147.91,2016-11-17,2023-01-24,0.395
+56,Nolan-Barr,"Brown, Thompson and Kramer",9509760.8,2018-09-02,2023-01-18,0.089
+57,Pierce and Sons,Green-Morgan,7879211.64,2011-05-14,2023-02-01,0.444
+58,Schwartz and Sons,Norman and Sons,4750695.02,2015-08-11,2021-10-07,0.556
+59,Alvarez LLC,"Evans, Dixon and Roberson",3154915.99,2016-12-25,2022-09-03,0.678
+60,Wade-Chandler,"Johnson, Mclean and Taylor",4126600.93,2012-12-09,2023-05-25,0.854
+61,Hernandez-Byrd,Mckenzie-Erickson,9952115.15,2017-07-13,2022-06-17,0.197
+62,"Gonzales, Anderson and Allen",Henry-Garrett,4437776.36,2016-04-15,2023-01-26,0.27
+63,"Santiago, Vance and Butler",Medina Group,7835575.36,2011-03-28,2019-12-31,0.467
+64,Reyes LLC,"Waters, Oliver and Miller",1312535.54,2018-02-20,2022-06-05,0.184
+65,"Quinn, Long and Richardson",Krueger PLC,6484183.67,2014-09-02,2022-04-07,0.067
+66,"Carter, Martin and Wilson",Mathews-Cain,2229850.36,2011-05-07,2023-01-18,0.065
+67,Cunningham PLC,Tucker LLC,5549156.99,2012-09-01,2020-11-01,0.077
+68,Moreno-Wright,Stone-Leon,7089205.76,2011-05-12,2022-11-11,0.434
+69,Adkins-Duncan,Moses Group,3017493.99,2013-11-29,2023-12-30,0.574
+70,"Vasquez, Alexander and Banks",Sweeney-Hicks,4732600.48,2011-06-22,2019-12-14,0.112
+71,"Velazquez, Chan and Figueroa",Norton and Sons,6386121.71,2018-10-23,2019-12-19,0.535
+72,"Duncan, Pearson and Wiggins",Chapman-Smith,6681452.01,2016-12-18,2023-01-28,0.039
+73,Mcconnell-Kelly,"Anderson, Schaefer and Singh",1012813.09,2014-12-27,2023-11-06,0.724
+74,Shah and Sons,Stewart-Castillo,6244702.51,2018-04-21,2020-01-11,0.738
+75,Schultz-Fernandez,Kennedy-Nelson,9647149.41,2015-05-20,2021-08-10,0.594
+76,"Schroeder, Miller and Leonard","Hawkins, Thomas and Horton",2805731.2,2012-12-04,2023-03-24,0.77
+77,"Kaiser, Hayes and Mathews","Gray, Gutierrez and Fitzpatrick",8219120.05,2017-08-20,2020-10-26,0.618
+78,Carter-Smith,Willis Group,8417551.72,2018-10-12,2023-04-10,0.358
+79,"Baird, Nash and Martin",Rodriguez Inc,9207705.79,2017-08-19,2023-07-03,0.148
+80,Parker-Irwin,"Williams, Arnold and Parsons",1450606.62,2011-08-28,2024-01-06,0.589
+81,Patrick Group,"Valdez, Robinson and Mitchell",6887426.67,2013-06-23,2023-07-16,0.059
+82,Dominguez Ltd,"Phillips, Robinson and Barnes",891630.42,2011-08-15,2022-02-15,0.186
+83,Dyer Group,West-Martinez,3520001.97,2017-12-04,2022-07-11,0.551
+84,"Whitney, Jarvis and Walker",Green-Mcdaniel,2325046.39,2014-03-19,2020-11-10,0.155
+85,"Robinson, Lee and Becker",Bates-Thomas,9324237.68,2014-04-09,2021-04-18,0.081
+86,Jacobson-Durham,Tanner-Hernandez,5124729.68,2014-01-19,2022-10-14,0.353
+87,Santos Inc,"Bradley, Williams and Shannon",1721326.3,2017-01-13,2020-09-27,0.671
+88,King Group,Hansen-Hurst,7483598.98,2014-04-13,2024-07-09,0.692
+89,"Johnson, Mills and Maldonado",Terry PLC,4891134.0,2014-05-14,2020-10-26,0.012
+90,"Velazquez, Brown and Torres","Moss, Salinas and Johns",2541632.86,2013-11-21,2022-04-29,0.493
+91,"Wilson, Barnett and Buchanan",Campbell-West,6637295.14,2011-12-15,2022-08-24,0.789
+92,Church Ltd,Ross-Drake,6115447.7,2017-07-06,2023-07-31,0.018
+93,Solis-Robinson,"Mora, Herring and Garcia",2206495.28,2014-04-27,2019-08-21,0.428
+94,"Morton, Wolfe and Mann","Solomon, Hicks and Callahan",7649579.24,2012-08-31,2021-05-30,0.83
+95,Manning Ltd,Pena-King,7036173.35,2014-09-05,2023-03-20,0.339
+96,"Diaz, Woodard and Luna",Miller Group,9844576.45,2014-07-27,2024-08-23,0.882
+97,Bailey-Crawford,Cooper LLC,7728387.99,2011-10-31,2022-09-27,0.389
+98,Ruiz PLC,Evans-Romero,4666919.44,2016-06-11,2023-06-27,0.753
+99,Smith Ltd,"Vazquez, Mcbride and Bailey",7375312.7,2011-06-04,2022-11-13,0.671
+100,Kelly Group,Luna and Sons,1406865.96,2013-11-12,2019-09-15,0.245
+101,Moyer Inc,Wilson Ltd,7055558.21,2018-05-30,2021-07-13,0.832
+102,"Bryant, Moore and Moore",Miles LLC,6769699.4,2015-11-08,2022-01-15,0.806
+103,"Miller, Garcia and Nichols","Brennan, Buchanan and Lucas",1314278.77,2019-02-24,2024-03-18,0.773
+104,Thompson-Carter,"Carter, Henry and Riley",1861021.34,2013-07-02,2021-02-19,0.231
+105,Robinson-Clark,"Smith, Jimenez and Colon",9373463.12,2015-08-05,2023-10-30,0.908
+106,Simmons LLC,Campbell-Singh,4402741.98,2013-07-09,2019-08-14,0.183
+107,"Hickman, White and Douglas",Powers-Stevenson,5842756.59,2011-04-21,2024-05-14,0.451
+108,Avila and Sons,Rivas PLC,2165960.17,2017-09-27,2021-12-04,0.207
+109,Lyons-Moore,Rogers Group,6468997.19,2011-07-16,2021-07-29,0.677
+110,Harris-Shields,Rivera Ltd,1068788.88,2011-12-21,2024-09-03,0.04
+111,Ho-Soto,Davis-Wells,2984440.18,2016-11-18,2024-08-19,0.09
+112,Williamson-Sanchez,Lambert-Nguyen,9645403.1,2018-02-19,2019-11-14,0.828
+113,Fisher Ltd,Bird Ltd,7751428.11,2014-02-02,2022-02-15,0.136
+114,Parsons-Foster,Sims Group,9133489.73,2016-07-02,2023-08-04,0.138
+115,Kaufman-Collins,Castaneda-Nelson,5032341.7,2017-08-11,2021-02-02,0.579
+116,Perez-Cook,"Mccoy, Nelson and Brooks",9503357.07,2018-08-08,2024-09-13,0.081
+117,Sloan-Martin,"Edwards, Barnes and Moore",5467929.59,2016-07-01,2019-05-18,0.834
+118,Mayer-Jimenez,Wilson-Walls,792941.0,2012-09-09,2023-10-04,0.923
+119,"Oneal, Wilson and Kline","Cline, Castro and Lawson",2601799.49,2017-03-29,2023-06-22,0.757
+120,Jones PLC,Lewis Group,5417079.24,2013-04-10,2021-07-02,0.329
+121,"Mueller, Warner and Simon","Sanders, Phillips and Walls",459984.18,2018-09-07,2023-10-19,0.915
+122,Davenport PLC,Livingston-Ryan,6514910.14,2015-10-28,2022-07-01,0.953
+123,Nguyen LLC,"Johnson, Mitchell and Sanders",751458.22,2014-07-15,2020-05-23,0.228
+124,Campbell and Sons,Lowe-Mann,1828821.19,2016-08-04,2021-11-24,0.134
+125,Mendoza-Jones,Nixon-Flores,6085536.29,2016-09-02,2023-11-01,0.837
+126,Young PLC,"Morgan, Maxwell and Levine",5378554.32,2012-08-28,2019-08-06,0.14
+127,Villanueva LLC,Rivas-Morris,6028410.08,2014-03-17,2020-03-07,0.628
+128,Thomas LLC,Schaefer-Levy,7928666.64,2011-04-23,2021-05-07,0.307
+129,"Daniel, Thomas and Hess",Ray-Sanders,938605.33,2017-04-05,2021-01-12,0.116
+130,Brewer-Johnson,"West, Jefferson and Patterson",4066560.67,2012-02-03,2019-06-15,0.199
+131,Barnes-Williams,"Lee, Adams and Smith",1820837.4,2011-08-23,2024-02-25,0.482
+132,Smith Group,Kane-Chambers,3574460.01,2014-06-14,2022-11-19,0.861
+133,Trevino and Sons,Howard-Finley,2608677.85,2011-10-26,2023-05-19,0.459
+134,"Hall, Sanchez and Anderson","Rice, Austin and Lewis",6758780.82,2012-08-02,2022-08-10,0.88
+135,Walker-Williams,Hughes LLC,8136874.28,2012-07-19,2023-06-01,0.127
+136,Donovan-Conner,Williams-Meyers,2947385.94,2011-10-15,2019-04-28,0.811
+137,Peters and Sons,"Smith, Macdonald and Palmer",4412661.39,2011-05-20,2021-02-24,0.09
+138,Cruz Inc,"Phillips, Bryant and Bradley",5319823.0,2015-05-04,2023-10-01,0.666
+139,Sanchez LLC,Harrison-Donaldson,1947328.25,2011-09-23,2022-05-04,0.291
+140,Kelley Inc,Ashley-Baxter,7270764.29,2019-03-11,2022-12-05,0.425
+141,"Soto, Jones and Ali","Lynch, Lee and Wallace",3087123.68,2011-07-13,2022-10-19,0.335
+142,Evans Ltd,Williamson and Sons,7052882.8,2017-10-09,2021-02-03,0.493
+143,Bishop-Durham,Hughes Inc,4399960.46,2011-03-24,2023-07-10,0.092
+144,Sloan-Duarte,Avery-Park,1796647.95,2017-01-23,2021-11-14,0.458
+145,Scott LLC,Blankenship-Banks,322180.16,2017-04-14,2023-10-04,0.488
+146,Gentry-Bennett,"Morales, Davis and Edwards",9042449.43,2012-03-16,2023-02-28,0.943
+147,Mcgee and Sons,"Bowman, Valdez and Nicholson",9569505.12,2012-05-26,2024-08-15,0.038
+148,Conway Ltd,"Sparks, Reid and Rice",1878614.88,2017-05-18,2022-10-12,0.559
+149,Hill and Sons,"Dunn, Wong and Munoz",9671876.99,2017-01-12,2021-10-19,0.74
+150,"Walsh, Chapman and Perry","Jensen, Williams and Nash",1209016.09,2018-02-28,2023-04-15,0.434
+151,"Lewis, Stewart and Rodriguez",Poole-Avila,811613.45,2017-11-21,2023-07-23,0.156
+152,Hughes LLC,"Shaw, Long and Daniel",5228907.92,2011-08-06,2024-08-20,0.337
+153,Newman-Miller,"Miller, Hall and Wilson",427543.15,2017-03-04,2022-06-21,0.398
+154,Griffith-Moore,"Day, Jackson and Lewis",3828865.61,2014-03-04,2020-02-12,0.22
+155,Chan and Sons,Robertson-Henry,1084793.97,2012-02-26,2023-04-25,0.385
+156,"Zhang, Campbell and Andrade",Edwards-Phillips,3822805.45,2019-02-18,2019-09-18,0.162
+157,"Jordan, Wood and King",Leon and Sons,8797220.38,2015-05-08,2019-10-01,0.884
+158,"Jacobs, Cruz and Duran","Baldwin, Reyes and Patel",8887017.34,2016-04-01,2021-03-21,0.746
+159,King-Parsons,Klein-Myers,5150421.28,2017-07-29,2020-06-20,0.559
+160,"Brady, Gonzalez and Hatfield",Pearson LLC,8211826.77,2018-02-14,2023-03-10,0.823
+161,"Martinez, Rivera and Cannon",Ortiz and Sons,6472649.91,2011-06-09,2021-10-22,0.307
+162,Keith and Sons,"Murphy, Morton and Patterson",4423594.55,2011-08-05,2023-12-08,0.558
+163,Wilkerson-Garcia,Smith Inc,7629723.25,2012-09-13,2023-08-09,0.938
+164,Lane-Brown,Gray-Oneal,2204963.25,2016-09-01,2022-12-06,0.642
+165,Miles PLC,Barnes LLC,3994708.6,2015-02-26,2021-11-12,0.482
+166,Mcclain Group,"Young, Wyatt and Bryant",2865555.03,2017-06-28,2021-11-20,0.465
+167,Huang-Shaw,Jackson-George,6140277.72,2014-03-16,2021-01-22,0.459
+168,Mcdonald and Sons,Bailey-Bass,9916259.03,2017-11-06,2023-09-20,0.123
+169,Joyce-Walker,Ramirez Inc,7339481.94,2018-10-05,2019-08-09,0.899
+170,"Roman, Roberts and Perkins",Williams LLC,9542041.47,2016-01-05,2019-12-08,0.337
+171,Bell-Alvarez,"White, Reynolds and Roberts",9969079.54,2013-07-26,2024-08-01,0.752
+172,"White, Fisher and James","Ingram, Luna and Ford",3697921.43,2015-08-15,2021-01-18,0.413
+173,Thompson and Sons,"Casey, Diaz and Weeks",4645913.97,2016-09-20,2023-04-27,0.262
+174,Anderson Ltd,Calderon PLC,1964845.84,2017-06-02,2023-02-04,0.989
+175,Klein PLC,Hayes Ltd,6083752.62,2017-07-22,2023-04-20,0.887
+176,Wise-Freeman,"Hernandez, Fisher and Pitts",8607832.38,2018-03-31,2019-06-19,0.949
+177,"Warner, Bryant and Cruz",Thomas Inc,5683661.05,2017-06-04,2022-11-27,0.346
+178,Long Inc,Duncan-Spence,9906687.58,2014-10-16,2021-01-03,0.939
+179,Rodriguez-Chavez,Baldwin and Sons,6454284.7,2014-07-29,2020-01-03,0.201
+180,Garcia-Robinson,"Gibson, Thornton and Gibson",3027677.96,2014-07-09,2020-05-07,0.007
+181,Washington Group,"Ballard, Hill and Steele",5971699.4,2011-05-25,2023-11-02,0.851
+182,Adams-Ballard,Rose-Robbins,6554674.16,2012-02-29,2020-06-19,0.707
+183,"Clarke, Davis and Mayer","Hunter, Johnson and Dalton",425116.2,2018-08-22,2019-08-11,0.928
+184,Velez Inc,"Charles, Shannon and Marshall",9858397.9,2017-03-05,2019-07-28,0.935
+185,Shelton Group,"Valentine, Owen and Fields",405586.49,2011-05-23,2020-06-05,0.714
+186,Arnold Group,Bauer-Crawford,5998525.07,2014-10-14,2024-04-25,0.689
+187,Chung PLC,Gonzalez Ltd,3515983.9,2015-08-24,2021-06-15,0.998
+188,"King, Brown and Curry","Robinson, Swanson and Fernandez",6632882.33,2011-06-29,2019-05-13,0.897
+189,Wood-Gordon,Lawrence PLC,4653897.04,2013-11-06,2022-12-24,0.875
+190,Dennis-Sweeney,Henderson-Kelley,7825173.27,2014-12-14,2021-06-22,0.129
+191,Perez PLC,"White, Miller and Mckenzie",3562750.03,2014-09-02,2022-10-11,0.08
+192,"Perry, Long and Morgan",Kent Ltd,1851223.06,2017-12-09,2019-11-04,0.809
+193,King and Sons,Lee-Martinez,263168.47,2012-07-26,2022-04-30,0.992
+194,"Swanson, Ruiz and Campbell",Vance PLC,2754542.9,2017-10-27,2019-09-29,0.536
+195,"Hall, Ramirez and Novak",Vega-Campbell,9892459.17,2018-08-26,2020-11-01,0.323
+196,Peterson-Watson,"Delacruz, Miller and Bates",7814358.25,2016-07-22,2024-08-04,0.487
+197,"Powell, Duncan and Thompson",Thomas PLC,9044024.5,2018-07-10,2024-09-07,0.909
+198,Santana Inc,Thomas-Chavez,3493099.34,2014-04-21,2023-02-11,0.706
+199,"Anderson, Cook and Wallace",Thompson-Barton,9768944.0,2015-02-02,2022-12-25,0.264
+200,"Porter, Wagner and Sanchez",Haynes-Wong,9470698.61,2015-02-16,2022-11-22,0.887
+201,"Pacheco, Lewis and Jackson","Baker, Nelson and White",6313887.08,2017-04-13,2024-01-25,0.039
+202,Barber-White,Boyd-Brown,9235120.72,2011-07-17,2024-06-16,0.287
+203,Gonzalez-Wang,Freeman-Ferguson,7549708.34,2012-07-30,2021-04-22,0.908
+204,Huang LLC,"Nunez, Simpson and Young",9972070.5,2012-06-15,2019-08-06,0.387
+205,Crawford PLC,Anderson-Fitzpatrick,2829583.8,2011-08-21,2019-10-30,0.282
+206,Schneider Ltd,"Rose, Morrow and Hickman",1266665.97,2018-02-18,2024-10-02,0.712
+207,"Jacobs, Thomas and Pacheco",Harrington-Nelson,8490613.67,2018-09-10,2020-10-18,0.235
+208,Lewis-Ortiz,Brown-Oneill,2873969.23,2017-10-14,2021-01-17,0.239
+209,"Wang, Cisneros and Fox",Hall-Hardy,6780779.71,2018-04-15,2024-08-18,0.117
+210,Martinez-Silva,Pruitt PLC,9097561.22,2017-09-04,2023-11-19,0.285
+211,"Horton, Dougherty and Anderson",Smith Group,6236834.57,2018-04-14,2022-08-22,0.528
+212,"Hahn, Ewing and Davis","Kim, Fisher and Saunders",1159693.17,2018-01-24,2024-01-29,0.655
+213,Smith and Sons,Powell LLC,6457499.84,2015-11-03,2019-12-16,0.171
+214,Knight Ltd,Carey-Martin,6890049.96,2018-02-09,2024-06-06,0.345
+215,Gonzales Inc,"Johnson, Green and Vaughn",8709186.19,2013-08-08,2023-01-18,0.2
+216,Fisher LLC,Cunningham Group,855580.37,2012-06-08,2020-11-04,0.153
+217,Bowman Inc,Lewis-Zimmerman,1679296.6,2014-08-20,2021-05-03,0.791
+218,Copeland PLC,"Henson, Garcia and Mooney",422012.17,2018-02-06,2023-08-01,0.409
+219,"Murray, Armstrong and Schroeder","Garcia, Welch and Estrada",2531652.08,2018-02-25,2023-07-11,0.618
+220,Lee-Dean,Price-Johnson,8710817.42,2018-08-26,2021-01-07,0.026
+221,Kirby Ltd,Williams LLC,4978981.82,2011-12-01,2021-05-19,0.902
+222,"Shelton, James and Ochoa",Patel Inc,6862448.09,2017-06-26,2021-10-12,0.385
+223,Jones-Franklin,"Mitchell, Johnson and Edwards",3155071.15,2017-02-10,2021-12-04,0.123
+224,"Reyes, Curry and Wheeler","Lewis, Mccarthy and Rhodes",5968804.97,2018-01-22,2022-07-19,0.006
+225,"Manning, Green and Williams",Harris Group,1577852.54,2013-01-12,2022-04-03,0.331
+226,"Wells, Edwards and Snyder",Shepard and Sons,1735016.43,2017-03-19,2023-06-18,0.144
+227,Rogers-Ashley,Morris Ltd,9239716.26,2013-07-23,2024-04-29,0.698
+228,Smith and Sons,"Burton, Durham and Carrillo",945947.77,2011-06-02,2020-11-06,0.635
+229,Collins Ltd,Ellis-Jacobson,4696263.88,2015-12-23,2020-09-14,0.353
+230,Alexander-Collins,Kemp Inc,1758643.51,2014-10-18,2021-11-16,0.54
+231,"Morris, Douglas and Arellano",Young-Owen,8133012.82,2014-05-31,2021-11-22,0.569
+232,"Freeman, Stevens and Villegas","Avila, Potts and Dorsey",2187111.12,2015-04-17,2022-05-26,0.599
+233,Martinez-Price,Lopez Group,952606.96,2014-05-01,2019-05-20,0.904
+234,"Thompson, Davis and Ramirez",Frye-Wyatt,5409436.32,2014-10-06,2019-12-16,0.777
+235,"Hendrix, Brown and Rivera",Moody Group,9746924.83,2019-02-28,2019-05-18,0.541
+236,Forbes PLC,Reyes-Davidson,1252346.36,2015-03-20,2020-09-21,0.936
+237,Richards-Robinson,Johnson-Cooke,7006012.26,2018-06-27,2023-09-29,0.038
+238,White LLC,"Austin, Lopez and Dickerson",8932005.3,2016-08-15,2023-09-05,0.639
+239,Peterson Inc,Alvarado-Kim,5813455.22,2012-03-23,2021-10-02,0.561
+240,Cain PLC,Powers PLC,9197327.43,2015-12-01,2023-01-16,0.275
+241,Atkinson-Kelly,"Ramirez, Harmon and Travis",7828211.98,2011-09-13,2023-09-15,0.108
+242,Fox-Lowery,"Harvey, Clark and Thompson",2773114.36,2018-04-28,2019-06-25,0.807
+243,Gonzalez-Delacruz,Olson Ltd,9923925.4,2013-12-25,2024-05-29,0.3
+244,Estes Inc,Lawson LLC,3741396.62,2012-07-19,2021-10-03,0.075
+245,Patel-Wright,"Brooks, Reynolds and Ashley",7402267.01,2011-05-17,2022-01-24,0.106
+246,Taylor Ltd,"Hernandez, Welch and Shepard",3617953.18,2012-07-22,2023-08-05,0.409
+247,Diaz-Hines,Rodriguez and Sons,9488287.56,2016-08-02,2022-04-17,0.072
+248,Gonzalez Inc,Brown Ltd,7544128.21,2014-10-22,2021-03-31,0.074
+249,Flowers and Sons,"Wolfe, Finley and Davis",9521046.93,2016-04-11,2023-09-02,0.046
+250,Torres Group,Dougherty-Valdez,5415199.51,2015-01-27,2022-06-02,0.416
+251,"Boyer, Hudson and Parker",Woods-Hoffman,2206257.67,2015-08-23,2022-08-05,0.51
+252,Stein PLC,Schwartz Group,7664639.84,2018-05-23,2022-03-05,0.161
+253,Crawford-Nielsen,Brown-Hutchinson,5833948.3,2014-12-25,2024-08-16,0.377
+254,"Johnson, Bush and Olson",Hernandez PLC,1598126.48,2016-02-28,2022-04-09,0.216
+255,Clark-Carroll,"Perez, Mercer and Murphy",5495730.44,2016-04-05,2019-05-15,0.133
+256,"Robertson, Jackson and Wilson","Graves, Harvey and Sharp",5403002.85,2016-10-10,2022-06-12,0.465
+257,"Stephens, Church and Thompson","Robinson, Mccoy and Johnson",5784397.98,2013-03-19,2021-01-15,0.549
+258,"Singh, Johnson and Walter",Johnson LLC,7899297.44,2017-01-17,2024-02-29,0.152
+259,Barry Inc,Pitts-Lee,1361825.04,2016-09-17,2020-03-31,0.403
+260,"Carter, Lee and George",Patel-Palmer,3737018.14,2012-05-19,2021-06-22,0.281
+261,Williams PLC,"Gutierrez, Brandt and Gross",3784735.0,2014-02-13,2024-07-02,0.069
+262,Webster-Freeman,Anderson-Howard,6510524.34,2018-06-18,2022-07-19,0.393
+263,Stewart PLC,"Fisher, Ferguson and Freeman",1892498.85,2014-07-25,2019-09-28,0.382
+264,Guerrero-Mann,Tyler-Barnes,6482020.64,2013-07-02,2021-12-11,0.533
+265,Wilson-Bonilla,"Monroe, Roth and Hooper",8736307.51,2013-11-22,2022-05-11,0.138
+266,Schultz-Martin,Hunter-Thomas,2228401.86,2014-09-02,2021-12-05,0.523
+267,Hodge-Mcgrath,Park Group,394048.95,2016-12-08,2022-01-07,0.794
+268,Bird-King,Taylor-Daniels,1100031.32,2017-04-06,2023-12-05,0.914
+269,Hamilton-Mann,Ewing LLC,7197361.56,2018-06-04,2024-06-16,0.862
+270,Anderson PLC,"Villa, Hayes and Brown",838338.77,2017-11-14,2021-01-06,0.522
+271,Stephens PLC,Collins-Wallace,1063703.98,2012-10-20,2020-05-15,0.929
+272,"Salas, Diaz and Mckinney",Browning-Schwartz,7856669.04,2012-04-12,2023-12-23,0.293
+273,Kramer-Young,Mccoy PLC,5547778.47,2011-03-15,2024-08-26,0.08
+274,"Perkins, Moore and Sims",Johnson-Brooks,9257021.91,2015-09-03,2023-11-20,0.776
+275,Miller LLC,Chambers-Kennedy,3436773.01,2017-05-24,2019-11-28,0.795
+276,Porter LLC,Murillo-Jacobson,5620666.53,2012-04-16,2021-04-15,0.594
+277,Valdez-Ferguson,"Walsh, Fuller and Wilcox",4100055.02,2016-10-02,2024-01-03,0.2
+278,Richardson-Waters,Smith-Williams,5311592.98,2011-03-16,2021-11-04,0.403
+279,Hunter-Ayers,Hunt Inc,5083628.78,2014-08-09,2023-08-30,0.387
+280,"Williams, Graves and Chan",Hunter and Sons,4052671.13,2011-09-05,2023-06-15,0.031
+281,Ochoa Group,Pollard-Murphy,3863982.87,2018-04-22,2022-05-13,0.37
+282,Boyer-Moore,Robinson LLC,2724345.54,2011-02-07,2023-03-15,0.351
+283,"Johnston, Green and Davis","Smith, Webb and Torres",7135422.22,2016-07-16,2021-06-08,0.693
+284,Cervantes PLC,Schroeder-Bauer,9643739.52,2014-08-15,2023-06-26,0.295
+285,Lopez-Conway,"Bradley, Morrison and Stout",4035480.28,2012-10-04,2023-07-02,0.391
+286,"Hartman, Andrews and Miller",Ballard-Drake,5100723.29,2019-01-31,2023-10-24,0.215
+287,"Hensley, Middleton and Davis",Underwood and Sons,9566831.9,2012-10-11,2024-06-18,0.705
+288,Mills PLC,Washington-Davis,6502768.69,2013-04-05,2019-08-23,0.673
+289,Walker LLC,Stanton-Riggs,4746749.76,2011-02-13,2023-04-03,0.329
+290,Morgan-Marsh,Strickland and Sons,2660271.76,2014-03-20,2019-12-03,0.664
+291,Garcia-Hanson,Davis-Holland,8883551.65,2016-07-01,2021-03-27,0.076
+292,Padilla-Griffith,Mccormick-Williams,9726681.59,2013-02-27,2021-05-12,0.855
+293,"Woods, Riley and Mcpherson",Arias-Riddle,4473977.25,2013-10-06,2019-05-02,0.299
+294,Meyers-Lewis,"Johnson, Jones and Jenkins",6286521.03,2012-12-10,2022-02-03,0.355
+295,Allen Inc,Little Ltd,3703844.22,2018-09-29,2020-08-20,0.713
+296,Mcclure Group,Mercado Group,2728823.57,2015-04-01,2020-02-15,0.241
+297,"Carr, Pineda and Barnes",Ward-Young,2468671.14,2012-04-01,2022-12-28,0.818
+298,Garcia and Sons,Martin LLC,4303422.01,2012-12-27,2021-10-24,0.919
+299,"Mitchell, Howard and Lee","Rivera, Horne and Willis",7350475.93,2014-05-18,2022-02-26,0.575
+300,"Johnson, Mcbride and Hernandez","Stevens, Lawrence and Walker",7945762.87,2012-01-01,2024-05-06,0.137
+301,Brown-Bruce,Lindsey LLC,7527995.01,2013-08-26,2023-10-15,0.559
+302,"Taylor, Bennett and Mcdaniel","Gonzalez, Cruz and Hernandez",6324134.42,2011-11-07,2022-12-15,0.288
+303,Davis Ltd,Silva-Ashley,5927331.27,2011-02-04,2024-07-21,0.303
+304,"Stewart, Lutz and Estes",Ray-Burton,4438009.58,2018-02-27,2019-12-28,0.684
+305,Scott-Lewis,"Fitzgerald, Snyder and Allen",6009683.66,2019-03-16,2021-08-17,0.013
+306,Smith-Hernandez,"Miller, Yang and Williamson",7925400.23,2018-07-09,2021-04-16,0.037
+307,Ray PLC,"Rivera, Mathews and Brown",1891858.12,2012-05-25,2019-12-25,0.044
+308,"Morales, Garcia and Martinez",Marshall Group,318932.13,2017-06-13,2021-12-12,0.954
+309,"Mcfarland, Hernandez and Reed","Taylor, Silva and Hurst",4872982.76,2013-05-23,2022-04-10,0.164
+310,Miranda-Howard,"Martin, Moreno and Pearson",5084535.6,2015-05-31,2023-04-07,0.942
+311,Thompson PLC,Baker Ltd,1344172.26,2014-01-20,2020-03-13,0.26
+312,"Mitchell, Walls and Valencia",Vazquez-Crawford,4389727.95,2016-02-05,2021-05-26,0.561
+313,"Key, Parker and Jackson",Parker Group,5892990.63,2017-01-28,2019-04-25,0.446
+314,Knight Group,Serrano-Howard,364401.86,2012-02-07,2021-12-09,0.789
+315,Williams Ltd,"Garrison, Hanna and Johnson",6965875.04,2014-04-23,2024-09-20,0.363
+316,Owens-Nguyen,Kelley-Garcia,6130439.04,2012-08-23,2023-04-23,0.839
+317,"Lawson, Herring and Martinez","Bowman, Johnson and Graham",6563202.79,2016-01-21,2024-09-08,0.704
+318,Rodriguez Ltd,Carter LLC,954261.7,2015-06-23,2024-06-06,0.083
+319,"Morgan, Gonzalez and Nielsen","Hunter, Allen and Valenzuela",2232451.23,2012-01-08,2024-09-12,0.422
+320,Burns Inc,Lawrence-Owens,2869384.68,2013-09-05,2020-03-27,0.071
+321,Rivera-Richardson,"Mcdonald, Skinner and Townsend",6184508.78,2016-03-27,2022-01-26,0.821
+322,Park-Leon,Romero-Wilson,2896964.7,2014-02-07,2019-06-09,0.911
+323,Rogers-Williams,"Johnson, Lewis and Walker",4087132.95,2012-02-22,2020-06-30,0.347
+324,Miller-Walter,"Roberts, Ramsey and Baker",1934462.26,2017-06-21,2022-11-17,0.709
+325,Thompson Ltd,Gomez LLC,719429.14,2014-08-19,2020-10-16,0.138
+326,Evans Inc,"Grant, Singh and Davis",2224260.61,2018-05-18,2021-08-29,0.24
+327,Navarro-Glenn,Schultz Inc,6153045.69,2017-03-25,2024-05-21,0.72
+328,Drake-Nunez,"Williams, Cruz and Conner",8073773.01,2012-07-05,2020-10-26,0.883
+329,Rodgers-Harrison,Brewer-Larsen,8603952.82,2017-02-27,2021-06-12,0.432
+330,Ferguson-Garcia,Noble and Sons,1793152.87,2018-09-25,2024-05-20,0.578
+331,Butler-Trujillo,Rodriguez-Martinez,1479638.83,2015-11-16,2023-06-08,0.624
+332,Murphy-Smith,Morris and Sons,517964.77,2012-07-21,2021-12-11,0.353
+333,"Pugh, Tucker and Salas","Scott, Davidson and Lester",9183994.32,2015-05-26,2023-08-02,0.444
+334,Jackson and Sons,"Ball, Armstrong and Webb",4808155.68,2012-04-29,2023-09-19,0.525
+335,"Crane, Savage and Brewer",Johnson-Hall,8228086.11,2012-11-30,2024-03-28,0.522
+336,Thomas-Peterson,Walker-Bennett,9728756.29,2016-02-28,2022-02-19,0.224
+337,"Hamilton, Lopez and Freeman","Marshall, Ramirez and Kent",5727840.43,2015-09-04,2023-08-01,0.486
+338,Ward-Evans,"Meza, Patterson and Campbell",2216846.36,2016-07-15,2020-10-08,0.965
+339,Howard and Sons,Kim Group,3351656.94,2011-04-24,2021-08-20,0.257
+340,"Larson, Maddox and Leach",Brooks-Anderson,1187855.53,2017-11-22,2022-11-30,0.693
+341,"Wells, Krueger and Smith","Pena, Colon and Gonzalez",7072363.11,2016-12-23,2021-12-16,0.243
+342,"Nguyen, Smith and Clayton",Riddle-Scott,9252301.39,2017-09-27,2022-09-27,0.309
+343,"Parks, Bennett and Vincent",Moore-Levine,866439.84,2018-09-09,2024-04-18,0.551
+344,Kelly-Galvan,Owen and Sons,8386375.8,2016-06-09,2019-05-16,0.65
+345,"Jackson, Richards and Kelly",Todd Ltd,4786114.95,2012-07-26,2024-09-25,0.325
+346,Hall Group,"Cummings, Friedman and Gomez",9459567.09,2015-01-15,2019-04-23,0.247
+347,Kemp Group,"Baker, Odom and Wallace",7303153.89,2013-04-04,2024-03-30,0.606
+348,Gibbs LLC,Forbes PLC,8966789.52,2017-07-21,2019-12-11,0.923
+349,"Cole, Greene and Sharp",Phillips-Becker,9208250.85,2018-05-24,2021-03-11,0.607
+350,Hernandez Group,"Thompson, Duncan and Johnson",7584474.99,2012-10-19,2023-08-02,0.532
+351,Carpenter-Hamilton,"Davis, Lang and Arnold",9394657.54,2013-02-02,2022-01-30,0.794
+352,"Clark, Martinez and Anderson","Williams, Alexander and Avila",1749937.1,2017-05-30,2021-06-03,0.608
+353,"Davis, Walton and Schmitt","Chandler, Gordon and Diaz",1246793.6,2018-04-17,2019-04-29,0.655
+354,Horton PLC,Livingston LLC,664999.2,2014-08-12,2024-09-03,0.966
+355,Snyder-Martinez,"Leonard, Sparks and Ramirez",225819.38,2014-06-01,2024-07-21,0.711
+356,Rodriguez-Brown,Ortiz-Villanueva,9576798.28,2018-10-18,2021-08-24,0.528
+357,"Brooks, Valdez and Smith",Molina LLC,6923522.15,2013-02-13,2021-03-07,0.109
+358,"Hawkins, Stewart and Chan",Martinez-Morris,2272505.62,2011-06-07,2024-03-20,0.527
+359,"Hogan, Miles and Soto",Becker Inc,9943492.96,2014-08-13,2022-07-31,0.206
+360,Proctor-Berry,Wang LLC,2294887.32,2015-01-23,2024-02-03,0.254
+361,"Reese, Price and Cruz",Golden Ltd,9097991.36,2014-07-02,2023-09-10,0.549
+362,"Diaz, Brown and Goodman",Buckley Ltd,920775.51,2014-09-30,2019-07-29,0.603
+363,"Frey, Mercado and White",Shaw LLC,9395890.31,2019-02-01,2024-04-09,0.384
+364,Porter LLC,Murphy-Allen,8198495.13,2011-02-21,2022-07-19,0.59
+365,Roberts-Murray,"Walker, Powers and Griffith",7434925.18,2018-03-07,2024-04-29,0.005
+366,Davidson-Flores,"Brown, Livingston and Aguilar",8400820.07,2015-04-13,2022-04-03,0.484
+367,Robles-Grant,"Escobar, Gibson and Poole",2240920.57,2016-02-15,2022-08-11,0.481
+368,Ruiz-Edwards,"Heath, Horne and White",1570948.39,2018-06-05,2021-10-21,0.764
+369,Knight Inc,Evans-Lynch,8166988.31,2015-12-21,2021-07-02,0.274
+370,"Chen, Martin and Patterson",Bush PLC,1257691.25,2012-07-15,2019-11-02,0.683
+371,Gardner-Johnson,"Howard, Thomas and Lutz",9603278.19,2017-03-07,2024-01-19,0.743
+372,Rodriguez-Phillips,"Jacobs, Williams and Gamble",7277841.83,2016-09-19,2022-01-23,0.69
+373,Young and Sons,"Brown, Mccoy and Robinson",4039002.92,2018-12-04,2023-05-10,0.896
+374,Jones-Branch,"Ramsey, Fisher and Jimenez",4457266.71,2012-11-09,2023-07-12,0.92
+375,"Lawson, Barber and Barrett",Hernandez-Galvan,4363312.94,2013-06-22,2021-02-17,0.609
+376,Garza Ltd,Hampton Inc,9722696.76,2016-05-11,2020-06-30,0.456
+377,"Reynolds, Miller and Mayo",Crawford Ltd,8483575.76,2018-06-13,2023-01-30,0.609
+378,Ware Inc,Whitehead-Wilkins,7515166.99,2015-12-17,2020-10-12,0.708
+379,"Salas, Yates and Trevino",Vargas Ltd,6551178.97,2011-08-28,2019-06-04,0.743
+380,Calderon PLC,Miller Ltd,9462924.13,2011-10-08,2022-02-14,0.042
+381,Noble-Scott,Carroll Ltd,2831716.95,2012-10-03,2020-04-22,0.641
+382,Alexander-Cochran,Scott and Sons,1973880.22,2019-02-01,2024-08-20,0.08
+383,Burns-Lewis,Hall and Sons,9045957.35,2013-04-11,2019-08-03,1.0
+384,Bryant LLC,Morgan PLC,184314.55,2015-11-21,2023-10-09,0.279
+385,"Garcia, Byrd and Salinas",Miles PLC,9833067.31,2017-02-01,2022-09-23,0.692
+386,Ferguson Group,Ruiz Ltd,182805.42,2018-05-26,2019-11-21,0.409
+387,"Key, Morris and Davis",Ashley LLC,7411234.87,2015-03-11,2020-01-26,0.108
+388,Walker-Clark,Rosales-Myers,2931634.23,2014-11-25,2019-05-27,0.544
+389,Walters and Sons,Rose-Fritz,6616802.15,2014-03-28,2021-09-27,0.953
+390,"Gonzalez, Jenkins and Williams",Cordova Ltd,3819748.15,2017-12-23,2023-01-05,0.015
+391,Moore and Sons,Stevens PLC,6374085.26,2014-07-04,2021-05-31,0.099
+392,Miller and Sons,"Kaiser, Hines and Johnston",8573435.49,2015-10-31,2019-12-19,0.436
+393,Pratt-Harris,"Fowler, Castillo and Weber",3593493.82,2013-11-02,2022-09-10,0.315
+394,Camacho-Gonzales,"Haynes, Hall and Turner",1236297.8,2018-11-04,2019-11-02,0.374
+395,Byrd-Escobar,"Moore, Smith and Brooks",3884006.12,2012-09-19,2021-05-22,0.623
+396,"Phillips, Torres and Woods",Anderson Group,5053706.1,2014-03-03,2020-02-12,0.651
+397,Chapman-Brock,Garrison Inc,4023783.77,2013-11-01,2020-05-05,0.28
+398,"Johnson, Johnston and Copeland","Fields, Gonzalez and Curtis",154346.53,2016-10-20,2019-09-18,0.568
+399,Fox Group,Rivera Inc,2870201.84,2016-01-13,2021-09-15,0.798
+400,George-Wilson,"Shaffer, Vaughn and Washington",9990422.98,2013-07-27,2024-04-03,0.388
+401,Perez-Watson,Burke-Blair,558859.56,2018-03-21,2020-04-24,0.342
+402,"Montgomery, Bonilla and Owens",Hill Ltd,4769649.23,2012-12-24,2020-05-18,0.624
+403,Romero Inc,Reid PLC,4736820.79,2014-08-21,2024-01-31,0.309
+404,Paul Inc,"Terry, Cole and Rogers",9624778.93,2013-01-18,2023-09-01,0.921
+405,"Massey, Sosa and Williams","Jones, Wilkins and Shelton",5717412.38,2011-10-24,2022-02-18,0.595
+406,Allen and Sons,Wood Group,6830425.39,2012-11-22,2024-05-19,0.239
+407,Mays and Sons,Li-Glass,9142244.76,2018-01-01,2023-11-05,0.989
+408,Cox Group,Perkins Ltd,8253624.19,2018-03-21,2023-02-01,0.824
+409,Williams LLC,Harper-Davis,4954828.7,2017-10-06,2019-09-26,0.665
+410,"Thomas, Rodgers and Smith",Bradshaw-Powell,3055816.24,2015-04-28,2023-11-06,0.008
+411,"Bates, Collins and Walton",Hernandez and Sons,5542419.37,2014-03-11,2022-06-09,0.89
+412,"Johnson, Smith and Myers","Wheeler, Garcia and Carroll",6953738.79,2014-01-03,2021-03-20,0.37
+413,Jackson-Marshall,Smith-Lutz,6832774.31,2011-11-16,2023-09-05,0.743
+414,Robertson LLC,Fuentes-Schmitt,8066758.73,2018-08-26,2022-11-20,0.469
+415,Hawkins and Sons,Weiss-Shah,781562.0,2018-12-29,2021-01-05,0.529
+416,Gomez-Howe,Day-Morris,4079476.23,2016-05-26,2020-08-28,0.127
+417,Booker-Yang,Miller-Tate,8228694.48,2013-04-04,2021-01-17,0.258
+418,"Sullivan, Turner and Fox",Kane and Sons,7553484.92,2012-03-14,2019-10-23,0.966
+419,"Sanchez, Fisher and Tran","Oconnor, Joseph and Waters",2236582.0,2017-10-11,2019-08-24,0.24
+420,Spencer-Simon,"Townsend, Davila and Barnes",5784560.05,2019-01-30,2023-03-12,0.634
+421,Campbell-Anderson,Prince and Sons,2498300.14,2015-10-30,2021-04-29,0.421
+422,Lopez Group,Roberts LLC,6979041.99,2014-12-27,2023-12-11,0.86
+423,"Rodriguez, Marks and Love","Taylor, Salazar and Stevens",5850375.03,2017-02-02,2021-09-21,0.982
+424,Jones and Sons,Lewis Inc,3356597.28,2014-09-20,2020-04-30,0.405
+425,Guerrero-Anderson,Long-Bowers,3387162.46,2011-11-13,2021-02-11,0.432
+426,Brown-Allison,Hall-Maldonado,4335080.7,2019-03-18,2021-06-18,0.71
+427,Jackson-Jimenez,Taylor-Kelley,5227434.46,2016-12-06,2023-11-09,0.038
+428,Miller-Martinez,Butler PLC,7918386.52,2013-12-18,2023-12-19,0.175
+429,Hale-Henderson,"Bailey, Cain and Clements",830166.69,2018-03-01,2021-09-12,0.553
+430,Cox Group,Lewis-Olson,651765.39,2016-05-04,2020-01-09,0.293
+431,Miller-Patel,Wolf PLC,6258526.75,2018-12-04,2021-05-04,0.658
+432,"Barrera, Ellis and Bush",Lopez-Delacruz,3242802.27,2016-12-19,2021-10-29,0.213
+433,"Webb, Norris and Goodman",Gray-Acosta,5030545.39,2012-12-30,2020-07-16,0.064
+434,"Rodriguez, Carroll and Stephenson",Santos-James,4962411.78,2014-09-20,2019-05-27,0.254
+435,Nichols Group,"Mejia, Nguyen and Anthony",9139736.59,2013-01-16,2019-08-24,0.494
+436,Davis and Sons,Duncan PLC,8954990.3,2013-09-22,2020-04-09,0.29
+437,Washington-Jones,Roman PLC,3933917.99,2012-12-30,2024-03-10,0.768
+438,"Rodriguez, Johnson and Livingston",Bennett Group,9694927.98,2016-03-20,2024-03-16,0.057
+439,"Perez, Parsons and Fletcher",Woods-Carroll,4684919.15,2013-03-24,2022-10-24,0.603
+440,Johnson and Sons,Cervantes PLC,8442202.39,2014-05-12,2022-12-21,0.744
+441,Myers-Logan,"Petersen, Raymond and Page",439293.45,2018-09-22,2022-09-11,0.935
+442,Irwin Inc,"Howard, Cook and Marsh",241776.29,2019-01-21,2020-12-15,0.399
+443,Wright Inc,Clark Group,9387806.56,2011-06-29,2019-08-06,0.929
+444,Hinton Ltd,Hamilton-Williams,9178972.53,2011-04-02,2020-03-25,0.135
+445,"Monroe, Vasquez and Wilson",Cross-Thornton,3602394.23,2018-09-12,2023-11-01,0.435
+446,Scott-Williams,Gibson Ltd,7244779.94,2011-10-09,2021-08-20,0.874
+447,Hicks and Sons,Marsh Inc,6711794.74,2018-08-06,2022-11-11,0.434
+448,Davidson and Sons,Hill LLC,6532401.78,2012-04-23,2020-01-18,0.874
+449,Orozco PLC,Cherry LLC,2049352.02,2018-09-06,2022-02-05,0.127
+450,Baldwin-Gray,Reed Ltd,6636554.79,2013-01-08,2022-03-05,0.367
+451,Wagner-Flores,Espinoza PLC,577811.75,2016-06-18,2022-08-03,0.831
+452,Blake-Miller,"Clark, Williams and Hicks",1929199.45,2018-11-11,2021-11-11,0.888
+453,"Williams, Daniel and Singh",Newton-Austin,3238668.36,2011-07-28,2023-05-15,0.642
+454,"Fisher, Taylor and Rice",Ware Inc,4760990.95,2013-06-30,2022-11-15,0.585
+455,Gutierrez-West,Jenkins-Morales,3111487.28,2016-01-06,2022-03-14,0.276
+456,Smith and Sons,"Bird, Cox and Thomas",2235759.49,2012-03-02,2023-03-26,0.753
+457,"Simpson, Chang and Morrison","Jenkins, Mendoza and Kent",9021036.88,2017-12-20,2024-04-05,0.24
+458,"Vargas, Villanueva and Matthews","Herrera, Davis and Hanson",5331782.04,2017-02-08,2020-12-13,0.751
+459,Davidson PLC,Cole-Hodge,1553688.22,2017-10-30,2022-10-21,0.172
+460,Young-Blake,Lynch-Williams,6991792.86,2012-03-26,2021-10-18,0.646
+461,Williams Ltd,Bauer-Brown,3796307.17,2012-10-20,2021-12-03,0.162
+462,"Nicholson, Kane and Jones",Flores-Figueroa,9127837.76,2014-01-21,2020-05-13,0.52
+463,"Brooks, Ballard and Calderon","Woods, Stewart and Callahan",5609196.14,2016-09-09,2021-04-20,0.359
+464,"Bell, Crosby and Cook","Figueroa, Brown and Velez",4946592.5,2013-10-01,2020-01-07,0.576
+465,Peters Group,"Gray, Olsen and Clark",8519056.24,2015-02-01,2021-08-19,0.725
+466,Boyd-Bell,Patterson and Sons,4845368.5,2019-01-26,2024-05-22,0.966
+467,Bell-Garcia,Fowler and Sons,6426028.29,2017-11-30,2020-03-31,0.589
+468,"White, Farmer and Smith",Guzman Inc,1486074.94,2011-12-08,2019-07-08,0.862
+469,Wood-Goodman,"Tran, Taylor and Martinez",9630555.68,2017-06-18,2019-09-08,0.101
+470,"Evans, Shah and Walters",Johnson LLC,8629193.35,2016-12-30,2022-08-06,0.421
+471,Benitez-Stokes,"Brown, Dunn and Barnes",5747830.22,2015-11-09,2022-02-21,0.966
+472,"Johns, Cooper and Gonzalez",Hernandez-Marshall,2215778.92,2018-11-30,2024-07-31,0.581
+473,Mcbride PLC,Rodriguez-Arnold,6083028.48,2012-02-25,2024-09-07,0.626
+474,Smith Ltd,Powell-Robinson,4197683.29,2017-08-16,2020-09-15,0.413
+475,"Greene, Hart and Short",Grant Ltd,5124790.28,2016-07-10,2022-10-07,0.062
+476,Sosa Inc,Bird-Serrano,9150320.42,2013-10-07,2024-02-19,0.676
+477,Rice PLC,Beck-Wood,1887440.1,2016-01-06,2022-05-15,0.873
+478,"French, Schmitt and Ramos","Brewer, Carter and Young",6627716.83,2014-03-24,2022-12-16,0.002
+479,Flores Inc,Moreno PLC,5912056.41,2016-07-10,2023-04-30,0.572
+480,Dickerson LLC,Robinson-Winters,5139439.93,2012-08-24,2019-12-20,0.675
+481,Stone LLC,"Khan, Parker and Flores",4833405.74,2016-03-15,2020-06-20,0.116
+482,Johnson Inc,"Stone, Harrison and Campbell",531776.36,2012-08-02,2021-03-16,0.711
+483,"Miller, Graves and Thompson",Swanson LLC,5413643.87,2018-01-02,2024-09-15,0.912
+484,"Brown, Johnson and Wiggins",Pratt LLC,8024409.32,2015-05-12,2023-07-10,0.457
+485,Smith PLC,"Nguyen, Brown and Johnson",4228982.2,2015-09-22,2022-07-26,0.576
+486,"Reynolds, Hernandez and Brown","Wilson, Cole and Grant",3510850.4,2012-10-14,2024-06-25,0.891
+487,"Williams, Stewart and Henderson","Osborn, Mckenzie and Greene",7232248.32,2016-01-03,2023-09-24,0.087
+488,"Stewart, Nielsen and Phillips",Torres-Wilson,6961019.95,2011-07-16,2021-12-09,0.33
+489,Edwards Ltd,Garcia Inc,9784780.69,2016-01-03,2021-09-10,0.313
+490,Patrick Group,Potter Inc,8716343.54,2013-09-05,2020-05-07,0.424
+491,Williams LLC,"Shelton, Lynch and West",8081970.57,2016-02-18,2021-04-28,0.785
+492,"Mcgrath, Cortez and Mejia","Logan, Castro and Garrett",4546558.63,2016-11-18,2024-05-27,0.811
+493,"Reed, Owens and Moore",Schroeder-Lopez,7925782.13,2014-02-20,2021-01-06,0.224
+494,Ingram Inc,"Bennett, Hines and Chandler",4882720.37,2017-02-06,2020-07-20,0.606
+495,Dodson-Blevins,Burke PLC,1568085.03,2014-12-16,2024-07-07,0.672
+496,Mora-Hamilton,"Sandoval, Duncan and Gonzalez",4292099.05,2016-09-22,2020-02-23,0.448
+497,Sanders LLC,"Santos, Gonzales and Lowe",3176415.45,2018-07-24,2020-05-17,0.645
+498,"Cantu, Montoya and Smith",Mcgee LLC,3698692.73,2013-10-15,2024-07-27,0.756
+499,Cannon PLC,Schwartz-Bruce,3208413.57,2012-09-04,2022-07-27,0.837
+500,Wilson-Daniels,Byrd-Morgan,883965.26,2019-01-24,2020-02-15,0.642
+501,Gillespie-Morris,"Simmons, Ryan and Tyler",461532.71,2016-02-08,2020-05-21,0.695
+502,"Chavez, Martinez and Ferguson",Scott-Daugherty,8222225.65,2015-06-05,2020-03-12,0.219
+503,Fischer Ltd,Mcgrath-Dyer,3340657.72,2017-11-14,2019-08-08,0.175
+504,"Coleman, Nichols and Smith",Davis-Wright,8415010.44,2014-04-25,2023-09-28,0.096
+505,"Austin, Harris and Carrillo","Wells, Anderson and Holland",8599742.46,2012-06-27,2023-02-25,0.553
+506,Jenkins-Smith,"Jones, Davis and Thomas",6983098.63,2012-10-24,2019-05-06,0.255
+507,"Russell, Harmon and Rhodes","Jones, Scott and Kennedy",9809219.11,2016-08-10,2021-06-06,0.861
+508,Arroyo Ltd,Gardner-Mendez,528145.92,2014-08-01,2023-09-12,0.661
+509,Fry-Rodriguez,"Valdez, Castillo and Fox",9150137.19,2018-04-05,2021-10-06,0.284
+510,Gibson and Sons,Evans PLC,3756892.73,2016-02-06,2019-09-26,0.39
+511,"Brown, Torres and Moss","Lang, Clark and Pierce",7185897.84,2017-01-19,2019-06-21,0.247
+512,"Wagner, Hamilton and Robinson","Lambert, Rollins and Edwards",5498061.49,2013-05-30,2024-06-29,0.647
+513,Smith and Sons,"Moran, Lee and Williams",1892096.74,2013-08-27,2022-12-28,0.208
+514,Hoffman-Schaefer,Anderson-Hill,9438335.27,2012-02-25,2023-06-11,0.962
+515,"Harris, Richards and Grant",Mckenzie-Morris,8394965.17,2012-01-31,2023-05-04,0.771
+516,Morton-Smith,Davis Group,8921772.46,2018-03-13,2019-11-20,0.031
+517,"Becker, Powell and Charles","Austin, Brennan and Burnett",1174450.42,2015-02-15,2023-06-21,0.565
+518,Carpenter and Sons,Boyle Ltd,4687956.85,2013-03-25,2021-04-06,0.38
+519,Washington and Sons,Perez-Andrade,366370.73,2011-04-06,2023-09-12,0.579
+520,Campbell Ltd,"Kirk, Hall and Hanson",1196336.51,2014-01-26,2023-11-16,0.63
+521,Mcdaniel Ltd,Davis-Cunningham,3504813.89,2013-04-27,2022-06-22,0.629
+522,Khan Ltd,"Gibson, Hensley and Harrison",3455135.12,2013-02-19,2022-09-26,0.918
+523,Rogers-Cook,Thompson LLC,7020793.15,2016-10-28,2023-03-07,0.478
+524,"Neal, Scott and Gallagher","Moyer, Bridges and Michael",3263990.64,2018-10-21,2023-12-25,0.889
+525,"Armstrong, Wright and Barnes",Morrison-Luna,9189737.41,2018-02-28,2020-02-21,0.074
+526,Harvey-Brewer,Burns PLC,3561385.12,2011-08-24,2023-05-17,0.784
+527,Skinner-Cohen,"Kelly, Ryan and Walker",6615031.19,2014-02-21,2024-06-19,0.865
+528,Thomas Inc,Palmer PLC,3122350.09,2012-01-05,2022-02-20,0.229
+529,Evans LLC,"Gonzalez, Stewart and Harper",6061927.79,2016-01-11,2021-04-23,0.203
+530,"Thomas, Cabrera and Tran","Harvey, Tucker and Osborne",5006732.05,2014-06-02,2021-07-17,0.118
+531,Bauer-Hunt,"Willis, Carr and Cowan",9185460.49,2014-08-01,2020-03-02,0.031
+532,"Johnson, Bruce and Hood","Allen, May and Coleman",2599169.82,2019-03-15,2024-05-28,0.239
+533,Vasquez PLC,Jackson-Barry,6576353.79,2016-05-07,2019-06-24,0.159
+534,"Thompson, Hawkins and Mccann",Miller and Sons,2283362.37,2016-09-18,2019-06-17,0.807
+535,"Moore, Reed and Miller","Burton, Alexander and Norman",2303129.7,2013-04-14,2024-01-21,0.525
+536,Bell-Brown,Lynch and Sons,9680310.68,2011-03-28,2021-06-25,0.058
+537,Garza-Espinoza,Ruiz Ltd,9556253.74,2011-09-01,2021-08-30,0.145
+538,Lambert Ltd,Reese LLC,5146185.05,2013-06-28,2024-07-04,0.528
+539,Gould Ltd,Smith Ltd,8030016.29,2011-03-29,2022-10-26,0.853
+540,Young-Smith,Tate-Garcia,5084319.54,2016-09-11,2021-03-04,0.565
+541,Reyes-Smith,Rowe-Alexander,2322303.0,2014-06-16,2019-04-24,0.798
+542,"Wilcox, Simmons and Patel",Jordan and Sons,1553822.62,2017-07-23,2021-02-11,0.402
+543,Perez Inc,Richard Inc,6537150.73,2011-07-21,2022-09-09,0.187
+544,"Anderson, Curtis and Miller",Murphy Ltd,3982605.52,2014-07-21,2019-07-13,0.411
+545,"Sampson, Norris and Ferguson",Fox PLC,682258.06,2012-02-24,2024-05-07,0.878
+546,"Garza, Blake and Ibarra",Wilson Group,8028791.37,2016-12-27,2024-04-27,0.353
+547,"Savage, Coleman and Benitez","Jones, Keller and Wilson",3335461.22,2012-05-19,2020-01-30,0.255
+548,Peters-Flynn,"Kelly, Ferguson and Kaiser",6546735.21,2014-02-22,2022-04-12,0.088
+549,Wheeler-Green,Lucas Ltd,1376190.66,2015-08-16,2021-11-03,0.096
+550,Bryan-Kelly,Brewer-Miller,8676416.8,2018-08-10,2021-04-16,0.874
+551,Meyers-Frank,"Haynes, Livingston and Fernandez",7480156.57,2014-08-02,2022-02-28,0.134
+552,Nichols-Summers,Garcia-Hansen,5850460.47,2011-12-03,2022-04-06,0.972
+553,Gardner Ltd,Roberts-Ortiz,3006447.66,2011-12-14,2022-09-02,0.545
+554,"Lang, Lambert and Potts","Brown, Gibson and Stevens",6349583.18,2015-05-14,2022-07-19,0.848
+555,"Rivera, Jackson and Richards",Bates Inc,218480.55,2011-09-01,2022-06-29,0.003
+556,Phillips PLC,"Underwood, Woods and Flores",1029343.72,2016-07-21,2020-06-29,0.936
+557,Patterson LLC,Daniels-Gonzalez,2255034.49,2013-08-26,2022-01-05,0.718
+558,Sherman-Vaughan,Benton PLC,6119865.16,2013-10-17,2021-02-09,0.161
+559,Foster-Fuller,Erickson PLC,8900500.29,2019-01-05,2019-11-03,0.028
+560,Estes Inc,Murray-Daniel,3704884.43,2017-08-23,2024-07-02,0.749
+561,"Strong, Larson and Nguyen","Fernandez, Soto and Mcconnell",130793.25,2018-03-15,2021-09-11,0.067
+562,Jones PLC,Mcdowell and Sons,5143286.06,2011-09-11,2024-02-15,0.807
+563,"Flores, Howe and Turner",Medina-Adams,6147004.33,2012-03-24,2020-10-16,0.74
+564,Nelson Group,"Moody, Martin and Jones",2379560.87,2012-09-15,2021-04-19,0.412
+565,Nguyen LLC,"Ramirez, Brooks and Floyd",1030809.83,2014-04-09,2022-03-21,0.876
+566,Palmer-Boyd,"Romero, Price and Torres",9030377.01,2015-06-21,2019-11-16,0.695
+567,Kirk LLC,"Paul, Patel and Schmidt",8814367.16,2015-01-09,2019-08-08,0.573
+568,"Weaver, Thompson and Merritt",Lee-Jones,2813862.46,2013-06-12,2021-10-03,0.427
+569,"Rocha, Tran and Wheeler",Jimenez PLC,1647373.38,2011-11-03,2024-03-14,0.586
+570,"Lawson, Jones and Hudson","Farrell, Shannon and Gutierrez",7718521.77,2017-08-16,2019-11-16,0.321
+571,King-Macias,Mendoza-Robinson,3963603.44,2011-06-10,2024-07-04,0.867
+572,Harris Group,Hogan-Gill,6831134.52,2018-07-18,2020-05-04,0.428
+573,Mcguire-Lozano,"Griffin, Jones and Chang",3653553.96,2015-03-03,2022-08-14,0.03
+574,Smith-Huff,Weber Group,8904025.96,2011-12-02,2024-05-17,0.814
+575,Sexton-Li,Stone-Woods,9469097.87,2014-05-18,2023-05-17,0.741
+576,"Brown, Patterson and Jordan","Gonzales, Collins and Hardin",4285368.7,2017-09-10,2019-11-08,0.134
+577,Diaz-Coleman,Ross-Hinton,3756954.8,2013-07-15,2020-11-15,0.825
+578,"Mitchell, Watts and Reyes","White, Kirk and Rogers",3711743.74,2019-01-16,2021-09-16,0.485
+579,"Turner, Ray and Dorsey","Dominguez, Pierce and Davis",1141684.43,2017-09-29,2019-10-22,0.297
+580,Wood PLC,Love Group,7688250.85,2016-04-09,2023-02-15,0.156
+581,"Harrington, Cantrell and Washington","Gray, Bautista and Watts",7095590.44,2016-10-28,2019-09-10,0.18
+582,Henderson PLC,"Hawkins, Garrison and Proctor",9161711.92,2018-08-16,2022-09-29,0.876
+583,Stout-Tran,Robinson PLC,6082660.33,2013-07-05,2020-06-29,0.378
+584,Costa-Rodgers,Lewis Group,6109364.28,2017-02-22,2023-07-03,0.393
+585,Ward PLC,Salazar-Rodriguez,7482122.94,2014-08-13,2022-11-11,0.48
+586,Horne-Miller,"Scott, Williams and Vasquez",4383755.39,2011-05-20,2021-06-12,0.035
+587,Whitaker Inc,Taylor PLC,6307282.15,2019-01-03,2020-05-03,0.418
+588,"Miller, Stark and Jennings","Young, Phillips and Frey",1408804.73,2018-10-20,2020-04-16,0.271
+589,Lam-Rice,Moran-Ferguson,3722301.07,2016-03-02,2022-08-16,0.34
+590,Holmes LLC,Roberts Ltd,9476647.82,2015-03-26,2023-10-15,0.754
+591,"Brooks, Taylor and Velasquez",Howard Group,7602260.75,2013-06-25,2022-04-09,0.382
+592,"Powell, Mccall and Ferguson","Cooper, Huynh and Novak",3464194.4,2012-12-22,2023-01-25,0.424
+593,"Griffith, Turner and Fitzgerald","Harris, Gordon and Russell",626767.73,2011-07-28,2020-12-28,0.102
+594,Vance and Sons,"Diaz, Harper and Elliott",6906411.51,2011-02-21,2021-06-02,0.59
+595,Galloway Ltd,Hawkins-Porter,4398314.64,2011-05-14,2021-12-09,0.714
+596,"Adams, Harding and Morales",Tapia-Merritt,6881195.91,2011-08-07,2024-03-02,0.073
+597,"Gray, Turner and Garza",Johnson-Stevens,5836442.5,2017-03-24,2023-12-18,0.553
+598,Mccormick Group,"Thompson, Richardson and Trevino",7549519.86,2015-12-27,2021-11-08,0.829
+599,"Sanchez, Hampton and Rodgers",Smith-Schneider,5229078.61,2014-01-14,2023-05-26,0.132
+600,"Jones, Cooper and Carter",Stewart Group,8139115.5,2012-11-29,2021-04-25,0.48
+601,"Harper, Griffith and Parker","Randolph, Taylor and Hardy",2720143.96,2012-06-03,2023-11-15,0.903
+602,Patrick and Sons,Mullen-Garcia,709592.11,2013-02-09,2023-04-23,0.085
+603,Boone-Cook,Fields Ltd,9798046.59,2016-09-06,2020-12-09,0.157
+604,"Bridges, Everett and Drake","Cruz, Ferguson and Hill",4977280.73,2014-07-18,2019-06-11,0.398
+605,Daniel-Mathews,"Diaz, Haney and Williams",4759471.74,2012-11-22,2021-12-02,0.585
+606,"Phillips, Reese and Wolf","Blankenship, Anderson and Harris",2621783.66,2019-04-06,2024-06-28,0.984
+607,"Blevins, Robertson and Paul","Hill, Mercado and Taylor",1333471.19,2016-07-03,2020-10-07,0.945
+608,Glass Ltd,Avila-Dominguez,4884071.32,2018-08-04,2020-11-22,0.378
+609,"Boyle, Howard and Mcdonald",Hawkins-Roberts,1127780.32,2012-07-26,2020-03-15,0.629
+610,"Cox, Contreras and Castro",Matthews PLC,9882268.9,2015-10-26,2019-10-08,0.319
+611,Martin Inc,"Lopez, Cummings and Graham",7925282.95,2012-05-10,2024-03-18,0.325
+612,Williams Inc,Elliott LLC,8722774.33,2018-07-26,2023-11-20,0.447
+613,"Smith, Smith and Rogers",Perry Inc,4273981.5,2013-10-22,2020-02-04,0.575
+614,Johnson Inc,"Pennington, Johnson and Smith",7951337.84,2013-07-05,2023-02-27,0.231
+615,Crawford LLC,Day Ltd,478256.03,2014-01-30,2023-12-26,0.963
+616,Allen LLC,King-Smith,7365746.13,2012-01-08,2021-02-19,0.446
+617,Spencer PLC,Green-Knight,462832.99,2018-12-11,2022-11-13,0.8
+618,Garcia Group,Barnes and Sons,1791341.49,2017-06-03,2021-05-11,0.279
+619,Walker and Sons,Robinson-Davis,8612578.8,2015-10-29,2024-03-19,0.241
+620,"Finley, Jones and Brown",Cobb-Mclaughlin,3886412.08,2012-11-30,2022-11-27,0.044
+621,"Perkins, Ortiz and Morgan",Stephens-Mccullough,5680995.66,2017-09-11,2023-07-14,0.098
+622,"Martinez, Anthony and Gonzalez",Fields-White,1586961.79,2017-09-04,2024-06-05,0.966
+623,Garcia and Sons,Burke Inc,5643531.09,2015-06-13,2023-03-06,0.535
+624,Williams-Rodriguez,"Dawson, Brown and Alexander",146730.33,2016-10-19,2023-10-18,0.772
+625,Lewis-Shannon,Haas and Sons,7170125.14,2012-12-12,2024-01-16,0.706
+626,Lewis PLC,"Parker, Fernandez and Reyes",9744594.95,2017-11-17,2019-11-18,0.734
+627,"Hill, Martin and Mccoy",Powers and Sons,4577124.44,2017-02-23,2024-09-10,0.909
+628,"Moore, Bell and York",Scott-Young,6678173.0,2015-10-09,2020-05-30,0.15
+629,Miller Group,"Morgan, Hunt and Noble",4502126.92,2012-05-21,2022-12-28,0.056
+630,"Williams, Lambert and Dennis",Rodriguez-Meyer,5980143.13,2015-01-29,2020-11-04,0.801
+631,"Glenn, Young and Green",Kramer Ltd,5890934.78,2013-04-22,2022-11-07,0.679
+632,"Barker, Jackson and Chaney",Wang-Howard,9856888.7,2017-08-31,2019-08-22,0.412
+633,Wilson-Rice,Jones and Sons,5204239.07,2017-05-15,2021-12-10,0.372
+634,Brock PLC,"Torres, Cole and Carrillo",4175424.57,2018-03-13,2021-10-11,0.76
+635,"Livingston, Ortiz and Myers","Bruce, Adams and Hobbs",2027115.98,2014-10-19,2021-03-29,0.94
+636,"Stuart, Moore and Shaw","Phillips, Murray and Callahan",6849304.34,2015-11-07,2023-01-22,0.049
+637,Turner Ltd,Rios Inc,9046754.49,2012-05-04,2023-08-30,0.655
+638,Mercer Ltd,"Hodges, Rogers and Gomez",6833138.86,2015-06-01,2022-05-13,0.115
+639,Bauer-Clark,"Obrien, Pope and Roy",4759712.5,2011-05-23,2021-10-29,0.295
+640,Lin-King,"Farmer, Moreno and Smith",9630924.4,2011-04-19,2024-09-23,0.496
+641,"Cruz, Garza and Crosby","Nelson, Martin and Gray",5828173.05,2011-10-31,2019-10-06,0.336
+642,Anderson-Wright,"George, Bass and Crane",1472260.19,2017-02-28,2019-12-25,0.371
+643,Williams PLC,Baker LLC,879737.19,2011-08-17,2019-06-25,0.813
+644,Vasquez-Walker,"Farmer, Henry and Rogers",7516145.59,2011-03-30,2023-09-24,0.605
+645,"Thompson, Moran and Fuentes",Garcia PLC,7876021.76,2018-08-29,2023-11-06,0.224
+646,"Cross, Bryant and Porter",Carter PLC,8357383.14,2017-08-24,2023-12-19,0.324
+647,Hancock Ltd,"Meza, Stone and Ramirez",439541.34,2017-12-06,2020-02-22,0.591
+648,Peters Ltd,Fletcher Ltd,4485256.63,2016-09-02,2020-08-21,0.394
+649,Medina-Preston,Simmons Ltd,7800644.11,2012-07-14,2020-10-06,0.76
+650,"Stewart, Jimenez and Lee","Horn, Vance and Merritt",1373071.81,2014-06-19,2022-01-17,0.356
+651,"Compton, Ford and Arellano",Huerta Group,7071342.53,2018-04-06,2019-11-16,0.072
+652,Campos PLC,"Floyd, Anderson and Avery",2935774.9,2013-12-04,2022-04-26,0.532
+653,"Leonard, Harvey and Cline",Jackson LLC,2703505.34,2016-08-05,2021-10-12,0.796
+654,"Richardson, Johnson and Brooks",Crane LLC,9722895.45,2012-01-07,2022-04-07,0.424
+655,"Brown, Butler and Wilson","Taylor, Olson and Torres",7040358.19,2014-08-18,2022-01-17,0.326
+656,Ryan-Thompson,Sutton PLC,3753873.27,2016-11-21,2023-03-12,0.606
+657,Cole Ltd,Manning Ltd,8995616.97,2011-05-03,2022-05-12,0.528
+658,King-Dunn,"Rodriguez, Scott and Moreno",3062685.1,2011-02-01,2024-02-19,0.613
+659,"Lee, Allen and Brooks",Mcdonald-Peters,414901.08,2012-11-04,2019-05-30,0.97
+660,Martinez-Kaufman,"Gates, Sandoval and Henderson",3926567.69,2017-06-16,2023-08-11,0.093
+661,Serrano-Wilson,"Pierce, Stokes and Morrison",6837206.51,2013-08-16,2021-08-19,0.27
+662,Faulkner and Sons,"Bishop, Dudley and Matthews",4704078.6,2016-06-18,2019-08-29,0.575
+663,Koch-Carter,Chandler Group,965638.84,2012-12-01,2020-11-19,0.79
+664,Kelly PLC,"Burch, Martin and Santana",5355421.85,2015-09-07,2024-06-21,0.676
+665,Dickerson-Thomas,"Price, Schneider and Rivas",9827236.49,2018-07-29,2020-08-04,0.396
+666,Wilson-Perry,Flores Group,6093092.94,2016-10-29,2020-01-20,0.113
+667,Wheeler and Sons,Wade-Shaw,7162722.64,2016-05-20,2021-07-14,0.633
+668,Smith-Moore,Barber Inc,8472050.27,2014-07-07,2019-06-08,0.208
+669,Johnson-Butler,"Carlson, Fry and Haney",6775320.18,2011-12-18,2020-03-16,0.064
+670,Mullins and Sons,Hill-Holland,3769491.93,2014-06-18,2021-04-18,0.943
+671,"Martinez, Davis and Hicks",Underwood and Sons,5338414.27,2013-12-24,2022-09-17,0.843
+672,"Peterson, Edwards and Terry",Walker-Malone,9755204.91,2011-04-30,2023-12-14,0.2
+673,"Rodgers, Grant and Gibson","Leonard, Wood and Castaneda",6427999.95,2015-06-17,2019-05-24,0.427
+674,Duffy LLC,"Santiago, Davis and Hardy",5673477.42,2017-01-17,2019-06-04,0.134
+675,Scott Ltd,Kim Group,3703356.57,2011-06-27,2019-09-03,0.587
+676,"Hull, Hunt and Wilson",Anderson Group,7420371.3,2016-08-12,2022-07-27,0.946
+677,Campbell-Stanley,Flowers PLC,1487583.67,2018-05-29,2024-07-28,0.911
+678,Carpenter Group,Valenzuela-Ortiz,1349216.87,2016-11-09,2021-05-24,0.771
+679,"Oneal, Cook and Lee",Williams LLC,9594495.22,2018-11-10,2023-03-05,0.835
+680,Cohen Inc,Jones Inc,1594589.79,2019-01-12,2020-08-11,0.252
+681,Campbell and Sons,Evans-Lewis,1780892.72,2016-05-03,2024-03-26,0.233
+682,"Simpson, Wilson and Thompson","Lopez, Taylor and Snyder",4943292.55,2014-02-10,2020-02-21,0.784
+683,Aguilar-Reyes,Hughes PLC,6438053.73,2013-01-30,2024-01-07,0.122
+684,Baker-Johnson,Leach-Jackson,4671520.74,2016-05-23,2019-05-20,0.998
+685,Beasley-Holland,Wood-Armstrong,5012382.57,2015-04-24,2022-12-17,0.364
+686,Thompson-Morgan,Bishop-Massey,2294690.0,2011-02-22,2022-12-22,0.543
+687,"Johnson, Hurley and White",Hall PLC,2986127.34,2019-01-26,2022-01-16,0.95
+688,"Edwards, Nguyen and Saunders","Johnson, Gould and Payne",200687.35,2015-01-07,2019-08-15,0.084
+689,Juarez Inc,Howe and Sons,3692272.77,2016-10-30,2021-06-08,0.97
+690,Wallace LLC,"Williams, Cook and Mclean",3689333.06,2015-07-11,2022-01-02,0.241
+691,Bates LLC,"White, Lewis and Graham",6022539.14,2012-12-02,2023-01-09,0.893
+692,"Waller, Jimenez and Rojas",Sutton-Mcgee,3832829.83,2013-02-28,2021-03-15,0.471
+693,David-Castro,Garcia-Austin,1034512.84,2012-04-13,2020-11-29,0.113
+694,Cruz-Thompson,Duncan-Woods,5940429.46,2017-03-22,2023-12-14,0.016
+695,Foster-Sullivan,"Sanders, Rogers and Green",1862323.27,2017-08-24,2020-08-24,0.239
+696,Lawson and Sons,"Fisher, Rogers and Adams",3941093.87,2016-08-18,2023-08-21,0.998
+697,Myers PLC,Kelly Ltd,9443668.41,2016-02-21,2022-01-07,0.924
+698,"Russell, Carlson and Williams",Reynolds Ltd,8589755.01,2015-03-07,2021-08-21,0.809
+699,"White, Trujillo and Morgan",Walker-Williams,8771066.56,2015-08-24,2021-09-21,0.915
+700,Pope Inc,Riley Inc,8300371.31,2011-07-11,2023-07-05,0.031
+701,Lewis Group,"Dunn, Rodriguez and Andersen",8663782.75,2017-01-19,2023-12-06,0.048
+702,Garcia-Ward,Gamble-Ramsey,7401146.23,2013-12-23,2020-11-11,0.622
+703,"Shannon, Valdez and Ford",Foley Inc,5332433.34,2013-05-22,2024-07-15,0.271
+704,Torres-Carroll,"Vasquez, Dominguez and Russell",9799058.33,2011-04-25,2019-06-24,0.478
+705,Howard-Griffin,Dean Ltd,1173903.08,2013-04-11,2019-12-22,0.153
+706,Smith-Perez,Phillips PLC,3268069.44,2017-06-06,2021-03-23,0.912
+707,"Rodriguez, Werner and Hill",Roberts Group,7752436.06,2015-04-20,2024-05-09,0.034
+708,Payne Group,Gray LLC,6668846.21,2012-05-29,2022-01-14,0.457
+709,Gonzalez Group,"Davis, Maldonado and Hodges",9750790.71,2018-01-10,2020-03-24,0.888
+710,Green-Case,Lewis-Gonzales,8197877.47,2017-12-05,2023-07-10,0.169
+711,Evans PLC,Lee and Sons,9989591.65,2018-09-25,2024-07-13,0.037
+712,Klein-Allison,Johnson Ltd,4668987.58,2014-05-04,2024-04-29,0.156
+713,Moore Ltd,Myers-Griffin,974303.77,2016-07-01,2023-01-19,0.013
+714,Woods LLC,Mack-Ashley,6980030.71,2015-08-31,2021-03-23,0.353
+715,"Tucker, Butler and Mcdonald",Huang-Miller,4485593.97,2017-04-21,2021-02-24,0.167
+716,Nelson-Jones,Miller-Ray,6054324.13,2012-04-17,2020-12-04,0.386
+717,Jacobson-Williams,Brown LLC,7111777.51,2017-05-02,2019-07-14,0.982
+718,Velazquez-Hull,"Gonzalez, Hoffman and Green",5545718.39,2013-10-12,2020-07-20,0.345
+719,James PLC,Bailey Inc,578000.63,2011-02-02,2022-07-09,0.472
+720,Hamilton Group,Ferrell-Ali,9132725.72,2016-03-13,2020-03-12,0.459
+721,"Bailey, Burton and Brown",Smith-Davis,144370.98,2014-06-19,2023-11-20,0.312
+722,"Ross, Rivas and Chan",Burns Ltd,3661048.27,2014-01-02,2019-08-14,0.05
+723,Reilly Group,"Williams, Thompson and Richardson",4967563.79,2015-07-01,2022-10-03,0.525
+724,Combs-Smith,"Booth, Burton and Logan",2205198.78,2018-03-20,2021-10-03,0.721
+725,Dunn-Anderson,Robinson-Farley,630647.51,2017-03-03,2024-06-14,0.818
+726,Crawford Ltd,"Jennings, Nelson and Allen",2625308.97,2012-01-12,2022-09-15,0.959
+727,Allen-Sullivan,Tapia-Harmon,7547692.02,2011-11-29,2020-12-16,0.428
+728,Byrd-Jordan,"Martinez, Martinez and Jones",3141372.77,2017-06-06,2020-12-25,0.473
+729,Freeman PLC,"Small, Sexton and Morgan",1625515.72,2018-06-04,2022-08-31,0.644
+730,Hodge-Bell,"Wood, Ortega and Kane",9458958.77,2015-10-17,2023-08-05,0.219
+731,Davenport Inc,Fisher PLC,5924562.44,2016-06-19,2023-10-14,0.52
+732,Gonzales-Arellano,"Thomas, Carlson and Gonzalez",2261161.26,2011-07-19,2020-03-04,0.434
+733,Jordan Ltd,Cole Inc,2002932.86,2015-02-03,2022-08-14,0.176
+734,"Ball, Scott and Bruce",Davis-Dodson,2726926.31,2013-10-19,2023-08-25,0.103
+735,Parker and Sons,Wheeler PLC,7290356.09,2018-09-16,2020-01-01,0.641
+736,Johnson-Bright,Nguyen-Mccoy,4546176.67,2011-10-02,2023-11-02,0.848
+737,"King, Boyd and Guzman",Gutierrez Inc,2969280.88,2018-09-11,2023-07-03,0.47
+738,Vasquez-Guzman,Brown-Carrillo,4226573.07,2015-08-07,2023-05-06,0.352
+739,Herrera Ltd,"Medina, Olsen and Jackson",6650320.89,2017-02-13,2020-03-31,0.495
+740,"Huerta, Short and Harris","Evans, Johnson and Velasquez",4535103.73,2017-04-06,2024-07-01,0.305
+741,Ray-Arroyo,"Morris, Hopkins and Campbell",2824488.16,2012-10-05,2023-12-23,0.697
+742,"Hamilton, Tran and Buchanan",Thomas LLC,740810.41,2014-10-11,2024-04-16,0.912
+743,"Bender, Walsh and Small",Gross PLC,2391695.53,2018-08-27,2023-06-27,0.918
+744,Griffin Ltd,Chambers-Patterson,430203.97,2015-08-29,2023-08-17,0.579
+745,"Gonzalez, Davis and Baker",Wood LLC,4018072.48,2013-03-20,2023-05-07,0.521
+746,Schultz-Smith,Washington-Torres,5637673.31,2017-04-21,2020-04-10,0.948
+747,Wallace Ltd,"Johnson, Lambert and Davis",5491280.78,2015-05-20,2021-12-27,0.03
+748,"Munoz, Lane and Berry",Gallagher Ltd,5739900.94,2017-01-20,2020-05-27,0.109
+749,"Craig, Smith and Washington","Carpenter, Mejia and Myers",6011625.34,2016-03-24,2024-08-21,0.818
+750,Greer-Duke,Craig Ltd,8720692.61,2014-09-27,2021-05-06,0.037
+751,Sanders LLC,"West, Henderson and Wilson",4594161.58,2011-12-11,2021-07-05,0.344
+752,Tucker-Brown,"Clark, Smith and Phillips",6637533.98,2015-08-31,2022-06-04,0.814
+753,Fisher Group,Malone Inc,4130939.19,2016-02-16,2023-06-20,0.382
+754,"Perkins, Ayala and Beltran",Nelson and Sons,9808309.99,2017-06-06,2020-04-26,0.054
+755,Simon-Delgado,Mendoza-Rivera,8000353.27,2017-07-16,2023-11-15,0.312
+756,Dominguez-Cross,"Harris, Berg and Hernandez",2884911.57,2014-11-21,2019-06-11,0.875
+757,Black-Turner,Miller and Sons,1599811.19,2018-03-19,2023-09-07,0.541
+758,"Hoffman, Lucas and Thompson",Scott Inc,7827644.46,2015-06-13,2024-07-01,0.908
+759,Russell Inc,Frye-Higgins,5840510.61,2011-11-03,2020-11-11,0.945
+760,Schultz and Sons,Chaney-Olson,9945999.32,2012-01-24,2023-11-09,0.204
+761,Patterson-Hughes,Harvey Group,319371.88,2015-02-07,2022-02-23,0.425
+762,Nelson PLC,"Harper, Dyer and Garcia",732117.46,2012-05-14,2022-10-18,0.414
+763,Cruz and Sons,"Turner, Duran and Baldwin",2691437.98,2015-10-19,2022-06-04,0.238
+764,"Fuentes, Brown and Roberts",Sandoval-Cameron,3451966.47,2011-03-25,2022-09-26,0.301
+765,"Boyle, Miller and Hogan",Poole-Lee,1862967.93,2016-07-05,2020-08-12,0.609
+766,Collier-Thornton,"Hernandez, Fleming and Barnes",932280.71,2017-06-14,2020-03-08,0.637
+767,Williams-Martinez,Perez-Brooks,954689.13,2011-05-07,2020-12-02,0.733
+768,Jones Ltd,"Moore, Anderson and Bryan",4153636.65,2014-01-04,2024-09-28,0.032
+769,Hernandez-Kelly,Rios-Hernandez,3081976.86,2011-03-23,2023-06-06,0.675
+770,Watson PLC,"Gonzalez, Holmes and Zimmerman",5542680.11,2015-05-30,2021-03-27,0.195
+771,Welch and Sons,"Williams, Faulkner and Anthony",6353272.35,2014-03-30,2022-08-02,0.763
+772,Cook and Sons,"Clark, Rich and Taylor",3399005.63,2012-03-05,2022-04-10,0.948
+773,"Schroeder, Perry and Fitzgerald",Collins-Gibson,4503572.53,2018-08-24,2021-06-21,0.518
+774,Powell PLC,"Carpenter, Sharp and Downs",8309027.18,2016-10-04,2024-01-31,0.757
+775,Miller Inc,"Phillips, Miles and Hester",5262589.56,2018-02-11,2022-01-22,0.989
+776,"Johnson, Obrien and Larson","Martin, Woods and Miller",303711.5,2014-10-23,2022-01-25,0.394
+777,Li-Sims,Bell-Harper,4328732.71,2013-11-24,2022-05-11,0.836
+778,Pacheco-Gates,"Miller, Summers and Houston",1209480.34,2017-09-18,2019-06-20,0.904
+779,"Moore, Velasquez and Tucker",Spencer-Webster,4855699.47,2013-11-18,2022-04-13,0.464
+780,Carter Group,Warren-Fleming,5192494.88,2016-04-12,2023-08-28,0.684
+781,Castaneda LLC,Mcguire-Garcia,8344009.2,2012-04-05,2019-04-15,0.194
+782,Cohen PLC,"Ramirez, Spencer and Perez",9773634.25,2018-05-29,2019-09-18,0.574
+783,"Cole, Powers and Kane","Moses, George and Johnston",3698131.28,2013-11-10,2023-07-18,0.542
+784,"Foster, Gonzalez and Hall",Jennings-Middleton,8808294.2,2017-09-04,2019-06-20,0.489
+785,"Mcgee, Anderson and Mckenzie","Harrington, Smith and Sullivan",3500050.25,2016-02-15,2022-01-07,0.521
+786,Hall Ltd,Porter Ltd,229308.45,2016-03-07,2019-05-10,0.674
+787,"Luna, Thomas and Chaney","Phillips, Frank and Roach",6334314.14,2016-04-01,2024-03-23,0.211
+788,Rose-Rivas,Knight-Brewer,1997880.08,2016-02-19,2023-06-25,0.518
+789,Martin-Martin,Liu-Griffith,8596724.58,2016-12-17,2020-12-22,0.438
+790,"Moore, Roth and King","Russell, Welch and Rivera",9921707.5,2018-05-26,2021-07-13,0.449
+791,Carey-Thomas,Gordon LLC,4307132.52,2016-03-20,2022-10-15,0.838
+792,"Silva, Scott and Page",Campbell-Vega,2899878.57,2016-09-06,2023-11-08,0.868
+793,Scott and Sons,Rosario-Richardson,890798.87,2014-06-14,2021-08-14,0.821
+794,Davis-Thomas,"Gonzales, Edwards and Baker",274964.75,2015-12-27,2024-06-08,0.494
+795,Dawson-Perry,"Ramos, Price and Fernandez",8779296.18,2014-02-21,2019-07-15,0.24
+796,Morgan Ltd,Krueger-Fleming,6867577.63,2017-10-22,2024-08-26,0.826
+797,Hess PLC,Sherman Inc,4214400.49,2013-06-19,2021-07-23,0.535
+798,Howe-Collins,"Lee, Mitchell and Gates",1632793.51,2012-02-14,2024-07-28,0.543
+799,Stewart-Turner,"Dean, Jarvis and Mcmillan",1890795.28,2011-08-17,2023-11-12,0.328
+800,"Briggs, Strickland and Miller","Cardenas, Ferguson and Peterson",4286901.93,2014-05-22,2019-11-03,0.224
+801,Maldonado-Williams,Bass-Mathews,3611279.07,2019-02-02,2021-12-01,0.841
+802,Anderson-Peterson,Peterson-Bailey,9486021.45,2015-10-01,2022-03-26,0.777
+803,Murray and Sons,"Wright, Garcia and Salinas",4919125.82,2012-07-12,2024-07-30,0.111
+804,"Russell, Shaw and Green",Parker-Morgan,5441422.39,2012-01-27,2023-07-03,0.655
+805,Howell-Becker,"Mercado, Perez and Castro",6438685.46,2017-01-23,2020-02-01,0.82
+806,Mason-Colon,Jackson LLC,8067695.91,2013-01-18,2020-09-28,0.023
+807,Holmes-Lopez,Anderson-Silva,1337761.4,2011-04-05,2024-04-16,0.658
+808,Gonzalez-Peterson,Aguilar LLC,236356.57,2017-03-02,2023-04-03,0.352
+809,Cooper PLC,Hayden-Gardner,5528107.11,2016-09-26,2021-12-10,0.79
+810,Bullock-Clark,Hernandez PLC,7311933.98,2016-02-05,2023-10-03,0.6
+811,"Marshall, Kim and Vaughn","Gordon, Fisher and Montoya",4281267.5,2017-09-27,2020-10-29,0.796
+812,"Nichols, Griffin and Grant",Frank Ltd,3499191.08,2015-07-04,2021-12-12,0.531
+813,"Kirk, Jones and Brown","Pearson, Gonzalez and Schneider",8550507.09,2013-03-27,2022-10-16,0.206
+814,Velasquez PLC,"Wood, Campos and Hicks",5066164.69,2017-11-07,2022-02-24,0.9
+815,Rodriguez-Alexander,Briggs-Jennings,1595840.52,2017-08-29,2021-09-16,0.724
+816,Lewis-Johnson,Campos-Moore,8135900.31,2013-11-19,2023-02-05,0.575
+817,Montgomery Group,"Anderson, Davis and Bartlett",7094229.85,2011-03-02,2023-07-30,0.524
+818,Mckinney and Sons,Herrera-Giles,1940472.74,2017-06-13,2020-02-05,0.89
+819,Krause Ltd,"Brewer, Gonzalez and Williams",526524.0,2012-05-02,2022-07-10,0.398
+820,Taylor PLC,"Franco, Grant and Foley",7273717.96,2011-11-13,2021-03-23,0.319
+821,Stafford Ltd,"Joseph, Le and Serrano",8665506.08,2015-12-26,2021-06-22,0.77
+822,Greene-Thompson,Banks and Sons,2131731.51,2011-07-05,2020-10-21,0.678
+823,Nolan-Daniels,Bradley LLC,2197658.86,2012-06-15,2022-03-30,0.54
+824,Williams LLC,"Brown, Smith and Walker",7904525.64,2015-06-19,2022-01-14,0.104
+825,Arroyo-Elliott,"Watts, Wade and Brown",1677970.14,2014-12-06,2021-04-04,0.164
+826,"Porter, Miller and Greene",Robbins-Johnson,655634.99,2016-03-30,2022-01-07,0.382
+827,Wood LLC,"Barber, Williams and Wolfe",9620343.9,2014-08-26,2019-05-31,0.353
+828,Bauer Inc,"Rodriguez, Shaffer and Hancock",9143165.64,2018-05-07,2023-07-13,0.776
+829,Beltran PLC,Smith Group,1682287.67,2014-05-06,2023-04-12,0.48
+830,White Inc,Taylor-Wilson,1557482.52,2016-04-22,2022-07-03,0.885
+831,Myers Ltd,Martinez Ltd,6174565.87,2018-02-24,2019-07-04,0.915
+832,"Hicks, Cole and Dougherty","Newman, Ross and Duncan",3230769.19,2015-08-26,2023-04-26,0.526
+833,Howard and Sons,Burnett-Cohen,9229448.49,2012-06-02,2020-07-05,0.489
+834,Wilson Inc,Shah-Reilly,530335.67,2014-08-01,2023-07-13,0.389
+835,Tucker-Dougherty,Fox Inc,6644666.02,2018-11-08,2019-09-20,0.667
+836,Hester Group,Jackson and Sons,157401.29,2012-06-11,2023-05-22,0.522
+837,Gutierrez Ltd,"Mendez, Fields and Young",2052133.82,2016-05-27,2021-10-01,0.88
+838,Greene PLC,"Mosley, Campbell and Carlson",9844226.72,2017-11-11,2019-05-12,0.956
+839,Powell-George,"Knapp, Dorsey and Kidd",4573719.1,2013-07-14,2022-11-29,0.677
+840,"Massey, Velazquez and Perkins",Carter-Williams,1820035.6,2014-07-05,2020-12-04,0.394
+841,Ramos-Nelson,"Flores, Mcmillan and Ruiz",5645017.09,2019-01-20,2021-08-01,0.077
+842,Gibson Group,Wilson-Smith,5034349.25,2019-02-18,2020-02-28,0.567
+843,"Perez, Kirk and Allen",Murray LLC,2637405.07,2014-11-16,2024-06-21,0.695
+844,Parker-Adams,Moore Ltd,401151.69,2015-03-27,2021-02-20,0.492
+845,"Williams, Murphy and Butler",Davis Ltd,2821172.14,2015-07-03,2020-04-10,0.653
+846,"Jackson, Navarro and Jones",Phillips PLC,2836128.13,2013-02-02,2022-12-17,0.883
+847,"Brown, Porter and Luna",Keith Ltd,3565834.3,2012-07-09,2021-10-25,0.456
+848,Gonzales-Blanchard,Valentine LLC,3832952.87,2016-06-29,2020-10-15,0.706
+849,Bennett Group,Wilson-Bailey,6775522.64,2017-12-05,2019-08-09,0.243
+850,Church-Garcia,Lopez-Ramos,8969993.88,2011-08-30,2019-11-26,0.75
+851,"Lawrence, Blair and Andrews",Taylor-Lambert,8794257.08,2014-05-06,2021-03-29,0.83
+852,Williams and Sons,Perez-Sanchez,6502326.58,2018-08-16,2023-06-10,0.705
+853,Stevens-Hudson,Bennett-Hicks,4001411.36,2017-09-26,2021-02-14,0.689
+854,Stevens LLC,Moreno and Sons,7714997.33,2012-02-11,2019-09-26,0.756
+855,Pitts-Foster,Nielsen PLC,7280730.28,2016-10-03,2024-01-19,0.45
+856,"Bush, Dawson and Mclaughlin",Mccall LLC,1797283.66,2016-07-31,2019-10-30,0.985
+857,Wright-Roberts,Lawrence LLC,7391471.56,2018-08-24,2022-09-21,0.554
+858,"Fowler, Smith and Mosley","Clark, Thompson and Mccarty",6760799.72,2018-09-07,2019-07-17,0.852
+859,"Cook, Smith and Jordan",Mcclure PLC,9808596.62,2019-03-07,2020-10-18,0.18
+860,Johnson-Willis,Thornton-Salinas,8439582.92,2013-10-07,2020-12-24,0.059
+861,"James, Daniel and Floyd",Kelly Inc,351386.16,2015-02-23,2023-07-13,0.766
+862,Bell-Brewer,Hickman Inc,3216822.02,2018-07-25,2022-03-28,0.918
+863,Miller-Jackson,Moore and Sons,3843912.45,2011-11-20,2019-12-07,0.138
+864,"Simpson, Taylor and Hoffman",Lewis-Smith,1686116.43,2013-08-22,2020-02-08,0.821
+865,Gould Inc,"Harvey, Mccarty and Estrada",4528155.28,2016-02-26,2019-08-30,0.63
+866,Underwood LLC,"Bell, Nguyen and Beltran",1806712.25,2014-08-12,2023-10-12,0.05
+867,Reid-Petersen,Wilson Inc,7152232.17,2016-10-07,2020-03-07,0.926
+868,"Williams, West and Moore","Nguyen, Booth and Tucker",9940365.96,2016-08-14,2022-08-04,0.731
+869,Edwards-Kelly,Moore-Hanson,8739712.43,2016-09-26,2020-08-16,0.777
+870,"Sparks, Figueroa and Cisneros",Rowland-Davis,3894381.31,2015-08-09,2022-04-30,0.605
+871,"Mclean, Rodriguez and Walter",Rice-Rodriguez,3332613.71,2014-12-30,2023-06-04,0.124
+872,Smith Inc,Costa-Leonard,137161.85,2012-03-11,2023-02-05,0.403
+873,"Smith, Castillo and Jones",Holt LLC,3466333.71,2019-04-02,2019-04-18,0.229
+874,Smith-Allen,Robinson-Martin,4140477.51,2018-10-05,2020-11-14,0.234
+875,"Benson, Greene and Lowe","Moore, Joyce and Clark",5738636.39,2011-03-11,2021-04-23,0.254
+876,Mitchell PLC,Ray Inc,529272.18,2015-05-01,2022-06-02,0.786
+877,"Evans, Cooley and Daniel",Conley PLC,2217235.86,2015-02-14,2021-10-04,0.61
+878,"Compton, Henderson and Parker","Walters, Green and Barry",3214170.34,2016-03-16,2024-09-08,0.057
+879,Elliott PLC,Smith and Sons,1025550.76,2011-09-13,2021-06-18,0.777
+880,Choi Inc,Ingram Inc,1003351.18,2013-01-24,2020-08-05,0.034
+881,Hubbard-Lopez,Cummings-Stevens,528089.29,2011-10-16,2024-04-04,0.051
+882,"Rivera, Woods and Hill",Cox and Sons,395351.89,2013-08-03,2024-04-29,0.405
+883,Barrett-Anthony,"Swanson, Lewis and Anderson",5238942.29,2018-09-13,2020-06-21,0.8
+884,"Martinez, Baker and Cisneros","Kelly, Lynch and Swanson",9030432.93,2017-05-29,2023-04-11,0.949
+885,Bowen-Gonzalez,Garcia LLC,9645690.48,2017-12-15,2019-05-20,0.584
+886,Carey PLC,"Barker, Johnson and Johnson",868751.18,2018-02-08,2023-12-05,0.668
+887,Gardner-Palmer,Petty-Hill,9297002.83,2019-01-23,2024-04-30,0.325
+888,"Walsh, Nichols and Cooke",Benson-Franco,8712252.42,2013-06-29,2021-09-13,0.022
+889,Simpson Group,Mayer-Riddle,9041483.41,2015-02-25,2024-05-26,0.393
+890,Stevenson PLC,Henry Group,9005456.85,2013-05-13,2019-04-22,0.341
+891,Hendricks Ltd,Anderson-Morgan,7110460.7,2019-03-08,2022-08-21,0.916
+892,Cervantes Group,Cunningham Group,7762137.02,2018-02-21,2022-10-24,0.186
+893,"Horn, Mitchell and Ruiz",Thomas Ltd,4625530.19,2013-04-22,2024-04-03,0.898
+894,"Jones, Jones and Alexander",Graham Group,7090161.74,2019-03-27,2023-05-22,0.88
+895,White-Bailey,Cooper PLC,6161009.28,2015-02-19,2020-10-25,0.516
+896,"Ayala, Lowe and Alexander","Hall, Estrada and George",9566578.2,2011-05-29,2022-02-26,0.146
+897,Robbins and Sons,Mclaughlin-Harris,8183903.67,2014-12-06,2020-04-04,0.896
+898,"Walters, Ford and Rosario",Ryan Ltd,5305570.14,2017-07-06,2020-07-18,0.924
+899,Colon and Sons,"Johnston, Gaines and Evans",4453920.51,2014-11-24,2022-02-08,0.645
+900,Davis-May,Haley Ltd,3765079.91,2015-12-22,2019-11-19,0.158
+901,"Martinez, Hernandez and Payne",Pierce-Palmer,8162012.89,2012-06-08,2023-01-22,0.794
+902,Stewart-Miller,"Wyatt, Bruce and Wiley",9338498.67,2012-08-09,2019-12-16,0.507
+903,"Marshall, Colon and Barnes",Flores Ltd,4476891.02,2018-11-30,2023-02-25,0.41
+904,"Vega, Davila and Cortez","Williams, Velez and Martin",3735365.34,2015-08-12,2023-10-10,0.087
+905,Jones Ltd,Vance-Gregory,8481873.64,2017-03-14,2020-05-15,0.929
+906,Smith-Myers,Webb LLC,4907221.93,2014-10-07,2020-06-02,0.8
+907,Johnson and Sons,Adams-Pena,3964930.5,2015-12-30,2019-12-03,0.337
+908,Delgado-Mcdonald,Walters-Ellis,4111962.39,2014-04-14,2022-08-15,0.646
+909,Travis and Sons,Miller-Poole,674860.5,2017-03-18,2024-02-15,0.788
+910,Hayes Group,Gonzalez-Moore,6217309.64,2012-05-05,2021-04-16,0.959
+911,Myers PLC,Sims Group,8056311.52,2014-01-27,2019-12-01,0.411
+912,Richardson PLC,Anderson-Wood,2564592.53,2014-12-24,2022-08-13,0.487
+913,Lawson-Wilson,Rivera and Sons,4301221.75,2016-11-15,2021-03-03,0.793
+914,Johnson Inc,"Black, Smith and Bishop",8764417.31,2015-07-14,2024-01-18,0.041
+915,Jackson-Dunn,"Silva, Davis and Thompson",4514100.13,2018-02-05,2019-06-09,0.908
+916,"Herrera, Payne and Butler",Johnson Group,7752555.88,2017-05-02,2019-08-10,0.435
+917,Huff Ltd,"Blackburn, Mercer and Rogers",1343030.98,2016-04-15,2022-02-27,0.313
+918,"Moore, Bradley and Davis",Meyers-Macdonald,9236450.91,2018-01-24,2022-10-02,0.273
+919,Murphy PLC,Knight LLC,3738525.65,2013-09-18,2020-02-14,0.135
+920,Pruitt-Watson,Lee-Golden,7911669.34,2014-09-29,2020-08-22,0.903
+921,James Group,Humphrey-Savage,398988.26,2011-09-01,2024-08-27,0.273
+922,Kirk-Jones,Malone Ltd,9690470.96,2011-08-09,2020-05-12,0.796
+923,"Horne, Hensley and Walker",Walker LLC,4263315.29,2016-08-27,2020-10-31,0.069
+924,Hernandez LLC,Thompson PLC,6737818.87,2016-04-26,2022-07-30,0.746
+925,Campbell Inc,Matthews Ltd,6827372.08,2018-11-20,2023-03-09,0.691
+926,Ryan-Moore,Miller Group,8388290.72,2017-10-28,2021-06-01,0.14
+927,"Alvarado, Baker and Davis",Morrison PLC,8296730.55,2018-11-01,2019-10-11,0.74
+928,Charles-Faulkner,Dougherty and Sons,3762162.95,2015-08-19,2022-05-09,0.416
+929,Whitehead LLC,"Lopez, Jimenez and Jensen",3624293.09,2015-04-12,2020-09-15,0.279
+930,"Moore, Mcconnell and Rodriguez","Cameron, Fields and Nguyen",2537423.11,2016-07-30,2022-03-15,0.667
+931,"Tran, Lopez and Gregory",Taylor-Mora,6728157.38,2014-12-03,2022-10-20,0.845
+932,Freeman-Jones,Wright-Walker,308252.69,2018-06-06,2022-02-25,0.468
+933,"Hammond, Henry and Church",Gutierrez-Simmons,4966253.98,2016-03-17,2020-09-12,0.473
+934,Ross Inc,Barnes-Hebert,7634678.06,2018-05-08,2020-09-28,0.275
+935,"Henderson, Oneal and White",Mendoza Ltd,5880974.08,2014-11-11,2023-11-16,0.277
+936,"White, Garcia and Daniel",Turner Ltd,8532148.44,2013-09-21,2021-05-08,0.779
+937,"Bishop, Carter and Schroeder","Arroyo, Santos and Shaffer",2269428.15,2014-10-13,2022-11-15,0.48
+938,Horton Ltd,Roman Ltd,7600076.27,2016-05-06,2020-08-27,0.461
+939,Stephens PLC,Davidson-Oconnell,2506615.26,2014-01-18,2019-07-11,0.452
+940,Owens Inc,Brennan-Roberts,4406157.75,2011-09-23,2022-08-28,0.865
+941,Martinez-Sanders,"Bell, Morris and Watts",922162.39,2013-11-18,2022-02-26,0.63
+942,Martinez Inc,"Anderson, Wright and King",497439.1,2016-04-19,2022-04-21,0.763
+943,Roman and Sons,"Patterson, Scott and Sparks",2941096.07,2016-11-02,2020-05-31,0.99
+944,Osborne-Castro,"Williams, Clark and Sanchez",1647322.07,2017-10-23,2019-09-07,0.052
+945,Anderson Group,Russell-Smith,3972662.15,2018-07-30,2019-12-22,0.808
+946,Pearson-Tucker,Diaz-Abbott,8433626.71,2018-05-07,2023-02-06,0.303
+947,Johnson Ltd,Johnson-Moore,4704690.03,2015-05-13,2019-11-09,0.957
+948,Gray-Leach,Gonzalez-Gordon,5406170.41,2018-09-01,2021-08-03,0.377
+949,Lopez PLC,Lara PLC,9928375.63,2013-04-17,2020-09-01,0.484
+950,Hill-Anderson,"Hall, Evans and Lawrence",8611452.66,2015-06-24,2023-06-03,0.899
+951,Brooks-Jackson,Mendoza Ltd,878690.64,2012-01-26,2020-12-27,0.577
+952,Baker-Guerrero,Wright-Miller,9829330.43,2014-02-11,2021-06-03,0.333
+953,Richardson Ltd,Rodriguez LLC,7448748.83,2011-07-14,2019-09-28,0.703
+954,Washington-Stewart,"Rivas, Harris and Carlson",8741596.38,2012-05-29,2020-05-13,0.947
+955,Archer-Davis,"Lara, Sanford and Parker",1787966.07,2013-10-28,2019-10-31,0.201
+956,"Walsh, Nielsen and Douglas",Chapman Ltd,1604019.99,2017-04-16,2020-02-17,0.509
+957,Boyd-Cannon,"Richardson, Hudson and Delgado",7697805.24,2018-05-29,2023-11-24,0.165
+958,Davis Group,"Glover, Joyce and Rodriguez",3113698.8,2014-06-12,2022-12-01,0.849
+959,"Mann, Atkins and Clark","Robinson, Lewis and Coleman",8171437.77,2018-03-18,2020-05-18,0.483
+960,"Sawyer, Mckinney and Morgan",Calhoun LLC,1023103.06,2016-05-24,2020-04-22,0.81
+961,Hamilton Group,"Moss, Sanchez and Cox",6325811.86,2019-01-05,2020-01-05,0.478
+962,Robinson and Sons,Watts and Sons,4049263.85,2013-11-15,2020-09-15,0.231
+963,Harris-Barrera,Chen Ltd,4973542.84,2011-03-27,2023-07-18,0.934
+964,Glass Ltd,Patterson-Castro,5984100.37,2011-04-01,2022-02-23,0.731
+965,Murphy-Roach,"Gonzalez, Williams and Bishop",9032669.26,2011-03-14,2023-09-10,0.602
+966,"Johnson, Peterson and Allison","Richards, Mcdowell and Wheeler",2757192.38,2014-04-22,2021-04-17,0.987
+967,Jones-Moore,Powell Inc,2092418.94,2011-04-10,2021-06-20,0.543
+968,Murphy Inc,Terrell LLC,6428964.52,2012-01-14,2022-05-25,0.684
+969,Adkins Group,"Gomez, Webb and Johnson",1967246.55,2018-11-23,2021-11-03,0.232
+970,"Johnson, Cooper and Cunningham",Martin-Villanueva,1897796.72,2019-02-08,2022-06-16,0.831
+971,Rose-Bradley,Sanders-Lopez,3742515.93,2015-02-17,2022-05-17,0.614
+972,Schmidt-Johnson,Bautista Inc,5847620.22,2014-11-29,2023-04-27,0.573
+973,"Brady, Shaffer and Cruz","Garcia, Reid and Daniel",6083812.15,2014-02-08,2019-07-14,0.545
+974,Lee-Olson,Brown Inc,3728695.63,2015-12-07,2020-12-21,0.117
+975,"Casey, Alvarado and Torres",Russell Group,208376.12,2014-02-06,2024-07-26,0.512
+976,Jones and Sons,"Harper, Guerra and Holloway",3715634.27,2016-08-19,2021-10-11,0.703
+977,Smith-Perry,Jones-Martinez,8397938.92,2017-03-21,2019-07-06,0.966
+978,Howell Group,Sandoval Ltd,1568945.2,2012-07-21,2022-09-30,0.493
+979,Flores-Grant,Lawson Group,6721987.65,2012-02-09,2021-05-01,0.219
+980,Stevens and Sons,"Orozco, Lopez and Morrison",2479305.56,2012-06-18,2019-10-31,0.347
+981,Morse-Suarez,Clark-Jones,5056977.98,2013-10-27,2020-01-03,0.415
+982,Atkinson-Rose,"Lopez, Anderson and King",6477894.61,2014-09-23,2022-12-27,0.273
+983,Snyder-White,"Dennis, Lee and Green",8387279.59,2014-09-14,2024-09-14,0.944
+984,"Poole, Mayo and Brooks","Cortez, Cooper and Galvan",9577315.77,2011-06-15,2023-06-19,0.736
+985,"Harris, Rowe and Williams",Calhoun-Durham,4435071.33,2017-07-20,2022-01-04,0.007
+986,Hicks-Jones,"Copeland, Davis and Larsen",5595520.31,2019-04-05,2021-12-26,0.686
+987,Mitchell-Campbell,Brown-Stewart,922305.92,2013-03-09,2020-02-12,0.821
+988,Burke Inc,"Perry, Roberts and Jones",8311419.37,2015-06-29,2021-01-13,0.553
+989,Hanson-Hernandez,Parks-Hayes,4945807.18,2014-02-24,2019-07-10,0.07
+990,Phelps and Sons,Potts-Foster,4794946.26,2017-07-19,2020-05-13,0.455
+991,Padilla-Morrison,House PLC,8556067.11,2014-04-16,2020-06-12,0.048
+992,Chapman LLC,"Browning, Howard and Wilson",6974293.46,2012-03-16,2023-02-03,0.648
+993,"Vasquez, Rodriguez and Mathis","Joseph, Ali and Phillips",6428480.08,2014-02-02,2019-04-17,0.586
+994,Moore PLC,Hayden Inc,216456.45,2014-03-29,2022-05-19,0.512
+995,Griffith-Watson,"Phillips, Ramirez and Bishop",3457224.67,2014-11-13,2019-08-26,0.439
+996,Alvarez-Marsh,Scott Ltd,8180138.18,2015-11-29,2020-07-02,0.034
+997,Patel Inc,"Austin, Coleman and Spencer",7395457.28,2012-04-26,2023-12-14,0.44
+998,"Sanchez, Smith and Fleming",Allen-Marshall,1997196.13,2015-08-09,2024-03-29,0.908
+999,"Wallace, Lynch and Malone",Allen and Sons,5160034.22,2011-04-10,2020-09-26,0.726
+1000,Miller-Rocha,Davis-Kelley,2894219.52,2016-02-01,2019-06-24,0.119
+1001,Fuller-Smith,Coleman-Harrison,8988472.42,2018-08-05,2024-01-07,0.699
+1002,"Allen, Martin and Lindsey","Anderson, Lee and Gordon",8768157.32,2013-06-02,2020-03-09,0.734
+1003,Johnston-Gray,Martin PLC,5617896.27,2015-07-24,2021-12-07,0.576
+1004,Rush-James,Eaton Group,5666471.79,2012-12-06,2024-08-13,0.315
+1005,Miller Ltd,Nguyen-Webb,3785830.78,2018-09-16,2019-11-26,0.495
+1006,Mcconnell and Sons,"Hoover, Garcia and Hoffman",881717.91,2014-09-06,2020-08-13,0.162
+1007,"Welch, Valdez and Willis",Carter-Nunez,4861209.6,2018-02-18,2020-01-23,0.668
+1008,"Miller, Lopez and Price",Curtis-Barrett,7638863.82,2014-09-12,2019-06-23,0.567
+1009,Graham Inc,"Duncan, Townsend and Blackburn",6903270.27,2018-09-08,2020-09-14,0.153
+1010,Eaton-Lamb,Rocha-Williams,549411.22,2019-04-13,2019-09-03,0.546
+1011,"Glover, Boyd and Ramirez","Schroeder, Knox and Acosta",8419937.69,2019-01-15,2024-08-06,0.418
+1012,"Frye, Sanford and Paul",Davidson-Wilson,2635887.45,2014-02-08,2023-10-06,0.886
+1013,"Hawkins, Chung and Bell",Mcclure LLC,8586499.71,2017-05-07,2019-08-26,0.696
+1014,"Davidson, Park and Ramirez",Wilson and Sons,4520230.98,2013-08-15,2024-08-09,0.136
+1015,Perez LLC,Wagner Group,8399297.79,2012-05-27,2021-11-13,0.233
+1016,"Richards, Moore and Shaffer","Robertson, Norris and Garrison",1411803.91,2018-08-28,2022-03-25,0.057
+1017,"Burns, Escobar and Long",Gonzales-Chandler,5005325.27,2012-05-21,2022-01-02,0.198
+1018,Mccarty and Sons,"Benitez, Gill and Clark",2345538.93,2017-12-25,2022-08-12,0.63
+1019,Pollard and Sons,"Anthony, Scott and Frazier",1866295.8,2018-07-13,2022-02-06,0.456
+1020,Rush PLC,Banks-Gibson,5075255.82,2018-03-13,2024-09-29,0.867
+1021,"Kirk, Edwards and Mccormick","Gutierrez, Robinson and Williams",8013190.97,2014-12-02,2020-04-18,0.532
+1022,"Romero, Bennett and Brooks","Perez, Evans and Allen",4317841.68,2012-01-13,2023-02-16,0.122
+1023,Robbins-Montgomery,"Banks, Lynch and Hunter",4987755.5,2016-03-31,2023-11-13,0.375
+1024,Lewis Group,Simmons-Butler,6133012.01,2016-07-01,2023-09-22,0.888
+1025,"Thompson, Moore and Carter",Wilson-Marks,7711597.79,2013-07-07,2019-05-09,0.335
+1026,"Bennett, Chavez and Beck","Hill, Carter and Kirk",9091195.7,2018-04-16,2023-09-23,0.072
+1027,Thompson LLC,Barker-Webster,7183350.87,2014-05-29,2022-10-22,0.582
+1028,Wu Inc,Lawrence-Harvey,9967450.43,2015-08-06,2021-11-17,0.831
+1029,Stein and Sons,Rose PLC,2591229.08,2014-02-11,2021-01-18,0.169
+1030,"Harris, Cruz and Scott",Banks-Jensen,6577157.78,2011-05-30,2019-11-26,0.916
+1031,Gilmore PLC,"Russell, Bean and Wilson",615250.58,2015-08-29,2020-02-03,0.068
+1032,"Daniels, Manning and Santos",Ortiz-Haynes,5807455.44,2014-02-19,2024-07-20,0.449
+1033,"Rodriguez, Gordon and Cooper",Ross-Serrano,9319112.22,2013-05-13,2023-10-10,0.923
+1034,Lambert Ltd,Wilson-Walker,5258040.35,2011-02-01,2023-04-12,0.9
+1035,"Thornton, Sellers and Holland","Kline, Park and Green",6742251.47,2018-10-16,2023-01-26,0.484
+1036,"Smith, Wilson and White",French-Ross,7414626.57,2013-07-09,2019-06-03,0.25
+1037,"Craig, Rodriguez and Mendoza",Finley-Conner,8957085.2,2011-04-29,2023-07-31,0.956
+1038,Daugherty-Wilkins,Taylor Inc,9839633.6,2013-07-06,2024-04-06,0.045
+1039,"Barnes, Thompson and Evans",Williams-Skinner,3127566.18,2015-06-02,2021-11-04,0.935
+1040,"Lang, Perez and Jones",Cooke-Griffin,852063.78,2019-04-05,2024-01-08,0.296
+1041,Williams LLC,Lopez-Maxwell,4577944.34,2016-09-26,2020-01-01,0.879
+1042,Stewart-Webb,Davis-Baker,1627166.44,2011-03-22,2023-05-27,0.694
+1043,Harrell Inc,Poole Inc,4412531.18,2013-08-22,2020-11-15,0.212
+1044,Johnson-Hayes,"Lawrence, Medina and Brown",1810339.42,2011-07-28,2019-05-01,0.721
+1045,Brooks Group,"Johnson, Hill and Mullen",6949227.5,2012-05-16,2020-08-26,0.957
+1046,May PLC,"Mendoza, Williams and Harris",1811431.54,2011-06-24,2022-02-10,0.058
+1047,"Hunt, Bowen and Coleman","Adams, Munoz and Douglas",2617356.78,2014-08-07,2019-09-25,0.386
+1048,Davis-Gordon,Hernandez-Garcia,6112116.74,2018-12-05,2022-04-16,0.709
+1049,Johnson-Ellis,Gonzalez PLC,2338766.78,2017-03-28,2022-08-14,0.782
+1050,Jones-Barton,Morgan and Sons,2935127.51,2016-08-10,2019-11-07,0.573
+1051,"Ross, Hammond and Davis",Hill-Scott,4504456.73,2018-12-15,2020-02-26,0.127
+1052,"Hunt, Thornton and Gaines","Parks, Smith and Howell",5524766.82,2013-09-04,2024-05-02,0.575
+1053,Douglas-Hanson,"Howell, Sanchez and Howe",342417.72,2016-12-13,2022-07-28,0.313
+1054,Coleman Inc,Hughes Inc,2828580.2,2019-02-01,2023-08-15,0.404
+1055,Jacobson PLC,"Moore, Kennedy and Cohen",9386915.08,2017-01-02,2024-09-18,0.753
+1056,Myers Inc,Butler-Shepherd,3287171.28,2018-06-05,2020-03-29,0.021
+1057,Watson-Rivera,"Long, Conrad and Snyder",3470252.06,2017-07-19,2020-05-21,0.658
+1058,Collins PLC,"Krueger, Mendez and Bell",5918681.6,2014-01-09,2022-07-28,0.679
+1059,Francis-Smith,Duran Inc,7993027.28,2012-04-18,2019-04-25,0.54
+1060,Morris-Ramsey,Flowers-Aguilar,8676754.81,2013-05-02,2022-02-15,0.557
+1061,Dixon-Jacobs,Johnson-Freeman,9118251.26,2016-04-14,2022-08-06,0.083
+1062,Griffin Group,"Anderson, Lopez and Myers",3327362.09,2015-10-30,2021-10-15,0.825
+1063,"Simmons, Galvan and Martin","Nelson, Lyons and Hartman",5967094.25,2018-08-13,2021-05-05,0.614
+1064,Ortiz-White,Sanders-Schmidt,1969676.69,2014-08-09,2022-09-06,0.308
+1065,Livingston Group,"Rowe, Brown and Vazquez",4659632.68,2019-02-09,2022-12-20,0.452
+1066,Russell Group,Macdonald PLC,8798826.72,2016-08-18,2022-12-25,0.533
+1067,"Turner, Montgomery and Daniels",Contreras-Hill,9967949.38,2014-08-29,2023-08-07,0.405
+1068,Ruiz-Sutton,Hopkins LLC,5983257.9,2013-12-08,2020-02-17,0.714
+1069,Gonzales-Castaneda,"Foley, Thompson and Gonzalez",3585882.6,2017-08-03,2021-12-16,0.211
+1070,"Edwards, Fernandez and Robertson",Watkins-Snyder,7494460.22,2017-11-22,2019-07-06,0.935
+1071,Murphy-Davis,Jackson LLC,5568703.31,2012-12-13,2022-08-29,0.648
+1072,"Whitney, Hodges and Mclaughlin",Martinez and Sons,3881392.09,2017-05-10,2021-12-09,0.259
+1073,Davidson-Olsen,Smith Ltd,2854796.87,2012-01-20,2022-01-15,0.115
+1074,"Gillespie, Tran and Torres","Holder, Webster and Adams",2581344.71,2016-09-15,2021-08-27,0.874
+1075,"Smith, Lopez and Dennis","Bauer, Romero and Ortega",4427227.64,2013-05-18,2024-01-31,0.157
+1076,"Nichols, Hart and Moore",Bryant Group,8991740.48,2013-07-12,2024-01-01,0.184
+1077,Riley-Martinez,"Compton, Simpson and Garza",7427900.89,2015-11-18,2020-10-16,0.638
+1078,Wong-Sanchez,Martin Group,3969758.22,2012-08-25,2020-02-13,0.208
+1079,Sanchez PLC,Castro-Price,9385184.37,2014-07-09,2019-06-27,0.917
+1080,Brown-Alexander,"Bruce, Rush and Gill",536277.89,2016-05-06,2023-04-06,0.814
+1081,"Sheppard, Miller and Taylor",Walter-Bowers,7324490.57,2016-09-29,2024-01-22,0.402
+1082,"Daniel, Pope and Reyes",Lin Group,5301844.13,2011-12-08,2021-06-09,0.981
+1083,Davis Inc,"Watson, Woods and Smith",7695029.45,2016-10-24,2021-06-03,0.751
+1084,Fox LLC,"Lucas, Garrett and Williams",5179155.86,2013-08-30,2021-07-12,0.451
+1085,"Dunn, Carey and Kirby",Chandler-Melton,370029.82,2016-11-22,2019-05-01,0.867
+1086,"White, Brown and James",Becker-Collins,6537411.29,2011-04-02,2021-07-26,0.087
+1087,"Hahn, Cole and Anderson",Morrison-Baldwin,7342517.7,2015-05-08,2022-06-18,0.892
+1088,Evans Group,Boyle LLC,3642387.77,2018-08-23,2024-02-08,0.393
+1089,"Frank, Adams and Moore",Ward Ltd,6463903.45,2014-10-16,2023-05-25,0.46
+1090,Chandler-Brewer,Crawford Group,7424673.22,2015-05-31,2023-03-20,0.337
+1091,Barron-Malone,"Lynch, Mejia and Gilmore",3094828.62,2018-04-03,2022-01-10,0.297
+1092,"Weaver, Austin and Hall",Hudson-Anderson,7833222.98,2018-11-10,2023-06-24,0.311
+1093,"Martinez, Gordon and Bryan",Edwards-Harrell,6269266.68,2012-07-21,2019-11-27,0.559
+1094,Vasquez Ltd,Gaines-Armstrong,8044467.44,2014-07-09,2023-01-16,0.156
+1095,Johnson-Walter,Henry Ltd,7215569.14,2017-10-14,2024-09-21,0.825
+1096,Love-Kim,Miller Ltd,9198351.17,2018-06-13,2020-08-30,0.254
+1097,Wheeler-Gonzalez,Wright-Mueller,5477899.6,2011-03-09,2023-01-21,0.57
+1098,Brewer-Caldwell,"Bell, Young and Garcia",3505261.33,2012-06-05,2021-07-01,0.387
+1099,"Price, Roberts and Fields","Ware, Miller and Holmes",6292556.26,2017-07-05,2022-05-27,0.297
+1100,Salazar Group,Graves-Murphy,7663685.15,2014-03-29,2019-10-21,0.167
+1101,"Morgan, Green and Cooper","Reynolds, Strickland and Bennett",5769335.2,2015-02-24,2024-08-21,0.283
+1102,Patterson-Moore,"Moon, Tucker and Grant",6624531.79,2014-06-19,2023-10-28,0.269
+1103,"Hoffman, Maxwell and Garcia","Jackson, Ruiz and Shaw",4952433.75,2015-12-19,2020-08-09,0.826
+1104,"Allison, Caldwell and Anderson",Hutchinson-Edwards,7310728.35,2018-07-15,2023-02-14,0.359
+1105,Nelson-Campos,Haynes Inc,2663730.66,2013-06-12,2022-03-02,0.609
+1106,Hernandez-Smith,Wright-Brown,6272448.88,2018-09-27,2022-03-31,0.007
+1107,Rowe and Sons,Johnson-Rhodes,5543380.9,2013-04-28,2023-08-22,0.186
+1108,Snyder Inc,Cox Ltd,1909097.97,2011-06-12,2023-12-04,0.765
+1109,"Maldonado, Camacho and Jackson","White, Jones and Rodriguez",5718344.98,2013-09-01,2022-12-20,0.798
+1110,Obrien-Cruz,Andrews Inc,9251315.7,2011-09-26,2021-06-07,0.637
+1111,"Phillips, Benson and Warner",Davis and Sons,3995012.79,2017-06-26,2019-05-04,0.862
+1112,Savage LLC,Aguirre Inc,6074101.72,2011-03-06,2019-04-22,0.203
+1113,Moore LLC,Jensen-Davis,3739945.49,2018-08-17,2020-05-28,0.751
+1114,Price and Sons,"Park, Galvan and Harrington",4213137.61,2012-10-03,2023-02-20,0.714
+1115,Montgomery Group,Moore-Williams,9078233.85,2016-10-25,2022-06-17,0.011
+1116,"Black, Wiggins and Duran",Myers-Miller,3984364.02,2012-09-28,2022-09-11,0.887
+1117,"Young, Drake and Rodriguez",Green and Sons,184869.49,2013-01-20,2024-07-19,0.556
+1118,Tate PLC,Goodwin-Evans,5299290.41,2014-03-29,2021-05-10,0.517
+1119,Allen Inc,Rosario and Sons,8959587.08,2011-04-29,2023-03-31,0.749
+1120,"Mccarthy, Hill and Harrison","Hayden, Cunningham and Garcia",5550752.13,2017-01-22,2020-03-10,0.504
+1121,King Ltd,Murray and Sons,7407324.63,2018-12-10,2020-04-03,0.553
+1122,"Parker, Hansen and Wilson","Roth, Moss and Patton",9854064.92,2011-07-16,2024-08-19,0.808
+1123,Grant Ltd,"Perez, Stewart and Mills",8429317.0,2015-01-27,2023-03-30,0.424
+1124,Ponce Inc,Sanders-Mitchell,1624739.56,2015-10-01,2023-08-12,0.04
+1125,Green-Villanueva,Merritt-Ortiz,288362.67,2011-03-12,2023-11-24,0.717
+1126,Giles-Robinson,Oneal-Johnson,595383.22,2012-05-29,2022-01-30,0.538
+1127,Roman-Evans,Frank Ltd,341469.13,2011-09-12,2024-09-28,0.65
+1128,"Rojas, Freeman and Smith","Thompson, Gibson and Kennedy",8700157.69,2016-06-10,2020-03-08,0.846
+1129,Walters Ltd,Poole Inc,7694837.36,2011-02-10,2020-05-12,0.327
+1130,Barnes-Valenzuela,Gomez-Ramsey,3553350.36,2019-03-18,2019-12-24,0.867
+1131,Russell-Morton,Black Ltd,9904233.1,2013-05-16,2021-03-28,0.386
+1132,"Carroll, Bowman and Romero",Morales and Sons,9202776.24,2015-07-24,2023-03-06,0.805
+1133,Nunez-Boyd,Liu LLC,603788.58,2013-01-17,2022-12-30,0.53
+1134,Osborne-Mcmahon,Bradley-Pace,3033783.21,2015-12-19,2022-03-25,0.799
+1135,Dennis-Mitchell,Gallagher Group,2828897.28,2013-04-28,2022-02-19,0.952
+1136,Adams LLC,Terry-Flores,2267646.27,2017-06-11,2021-05-22,0.9
+1137,"Sanchez, Ware and Williams",Espinoza-Vargas,6831958.68,2012-07-20,2023-08-22,0.249
+1138,Davis-Wilson,Benson PLC,259768.09,2014-03-04,2020-12-08,0.009
+1139,Jones-Johnson,Johnson LLC,822773.77,2012-06-21,2023-07-26,0.467
+1140,Monroe-Thomas,Jackson Ltd,1355260.85,2011-09-24,2022-08-01,0.61
+1141,Young-Evans,"Romero, Miller and Kelley",5174388.88,2012-12-07,2019-09-24,0.571
+1142,Jenkins-Hurley,King and Sons,8241948.35,2018-11-19,2019-06-24,0.079
+1143,Martin-Cox,"Stokes, Morse and Graham",8582995.18,2014-04-25,2020-03-11,0.915
+1144,"Estes, Gallagher and Miller",Hudson Ltd,5970041.96,2016-11-23,2020-07-31,0.606
+1145,Rios Inc,"Thomas, Roberts and Mccarthy",9291201.0,2018-08-18,2020-09-28,0.196
+1146,Thompson LLC,"Snyder, Rice and Dennis",5583660.86,2018-03-19,2024-04-27,0.959
+1147,Garcia Ltd,"Thomas, Velazquez and Jordan",4036511.13,2015-12-12,2022-08-05,0.869
+1148,Bowers Inc,Kelley Ltd,5753056.63,2012-11-05,2022-08-30,0.853
+1149,Walsh Ltd,Brooks-Williams,8873005.75,2017-10-21,2019-11-30,0.433
+1150,Taylor and Sons,Howell-Moran,8639749.5,2015-03-30,2020-07-05,0.479
+1151,"Hardy, Roberts and Carpenter",Martin-Smith,9265704.98,2012-07-12,2023-10-14,0.289
+1152,Sullivan PLC,Johnson PLC,8113745.69,2018-11-24,2022-03-29,0.602
+1153,Johnston-Armstrong,Parker Ltd,471515.5,2014-02-24,2022-05-17,0.663
+1154,"Taylor, Estrada and Fletcher",Burch-Turner,1770701.07,2011-02-12,2021-06-18,0.24
+1155,Knight-Branch,Munoz-Brown,5652188.98,2018-03-04,2021-07-18,0.143
+1156,Brown LLC,Walker Ltd,9166534.96,2013-08-29,2022-10-05,0.303
+1157,Norton Group,"Campbell, Larsen and Luna",957795.46,2014-09-26,2019-10-11,0.388
+1158,Gregory-Mccarthy,Hubbard Ltd,3882577.41,2013-10-12,2021-09-05,0.37
+1159,Young Group,Castaneda-Hernandez,4234900.23,2017-06-17,2022-07-10,0.791
+1160,"Wolfe, Wright and Stone",Hickman-Allen,4215098.52,2018-10-26,2022-03-11,0.934
+1161,Steele LLC,Garcia Inc,5582553.02,2013-09-03,2019-05-03,0.797
+1162,Grant-Murphy,Sanchez-Burns,4047377.59,2017-09-12,2022-09-03,0.836
+1163,Waller Group,"Acosta, Allen and Jenkins",6396985.51,2018-05-09,2019-10-14,0.136
+1164,"Cowan, Johnson and Wyatt",Hall Ltd,210369.76,2018-11-29,2021-05-14,0.111
+1165,Young-Knight,Nelson-Wright,9974991.79,2017-07-31,2022-06-21,0.077
+1166,Dawson-King,Bailey-Foster,8791368.0,2013-07-27,2022-05-30,0.992
+1167,Malone LLC,Hudson-Jones,9383939.02,2014-02-01,2022-07-12,0.933
+1168,Ross-Ortega,"Kelley, Holloway and Singleton",533823.81,2019-02-18,2020-06-10,0.518
+1169,Novak-Cox,Gonzalez-Harris,5807948.56,2013-05-30,2022-07-04,0.697
+1170,"Miles, Padilla and Johnson","Davis, Larson and Gray",1436396.92,2017-11-03,2021-05-29,0.01
+1171,Lane LLC,Peterson-Mcmillan,4289500.14,2018-06-23,2024-08-02,0.201
+1172,Smith LLC,Rogers and Sons,4661038.19,2014-04-17,2021-07-09,0.267
+1173,"Phillips, Edwards and Rice",Doyle Group,5486253.63,2014-06-09,2022-04-23,0.586
+1174,Brooks-Garcia,"Pham, Hanna and Johnson",684799.84,2014-08-14,2022-11-08,0.058
+1175,Mccall and Sons,"Schaefer, Gallegos and Hobbs",4328151.29,2017-10-07,2021-06-25,0.495
+1176,Russo-Klein,Taylor Inc,809864.8,2015-01-31,2021-05-01,0.583
+1177,Gomez LLC,Brown Ltd,8228486.23,2013-08-29,2023-09-03,0.957
+1178,Oneill PLC,Parsons-Flynn,678650.93,2013-08-21,2024-03-03,0.182
+1179,Shah-Walker,Burnett PLC,4665676.72,2013-03-15,2020-05-09,0.557
+1180,"Ramirez, Wilson and Frank",Carrillo-Mercado,3800479.85,2011-02-15,2021-07-06,0.425
+1181,Chapman-Garcia,Morrison-Obrien,5419923.61,2015-05-04,2024-08-02,0.102
+1182,Marshall-Gonzalez,"Shaw, Morse and Stokes",6952090.32,2012-07-27,2024-09-05,0.174
+1183,"Haynes, Logan and Young",Garcia-Garcia,4957351.4,2014-01-18,2020-10-16,0.585
+1184,"Smith, Mcclain and Sullivan","Grimes, Ford and Allen",7860525.08,2014-03-10,2022-05-04,0.302
+1185,Jenkins-Rodriguez,"Norris, Brooks and Wells",1726554.58,2013-08-08,2024-05-23,0.586
+1186,"Roberts, White and Carney",Davis-Lewis,3715861.87,2016-08-22,2022-06-18,0.13
+1187,Joyce PLC,Mccall LLC,5420667.72,2012-02-12,2022-06-21,0.994
+1188,Mcdonald Ltd,Marquez-Bush,5364571.37,2016-11-11,2023-09-04,0.419
+1189,Powers Group,"Lopez, Miller and Williams",5517081.86,2011-09-01,2022-09-27,0.112
+1190,"Phillips, Mann and Vega",Allen-Richardson,8127433.64,2017-10-29,2021-08-16,0.681
+1191,Anderson-Butler,Cooper Group,2824991.63,2018-06-05,2021-01-19,0.418
+1192,"Stanley, Moss and Robinson","Holmes, Lopez and Munoz",8760785.86,2011-02-15,2019-08-05,0.176
+1193,Jones and Sons,Harris-Gray,6952436.39,2014-03-25,2023-12-07,0.98
+1194,Cole Group,Thomas-Chase,5267434.68,2018-04-21,2023-03-09,0.736
+1195,Parsons LLC,Shelton Inc,1520164.97,2015-07-25,2022-05-20,0.465
+1196,Wagner Group,"Stout, Simon and Harrison",2231937.63,2011-04-06,2024-04-21,0.879
+1197,"Lewis, Chavez and Griffin",Mcintyre-Thompson,5979761.76,2015-05-11,2019-08-15,0.346
+1198,Anderson Ltd,Cooke Inc,307382.49,2015-08-26,2019-04-24,0.735
+1199,"Brandt, Oliver and Sanchez",Sanders-King,8770864.84,2014-11-04,2022-09-17,0.768
+1200,Schneider Group,Duran Inc,2926685.74,2018-03-04,2021-03-19,0.243
+1201,White-Richards,Hobbs LLC,687542.7,2012-06-15,2020-03-05,0.249
+1202,Nelson Inc,"Ward, Atkinson and Donaldson",6194558.12,2012-01-31,2019-05-18,0.986
+1203,Ramirez Group,Mcknight-Horne,8137671.72,2019-02-05,2019-10-10,0.299
+1204,Day and Sons,Wong PLC,9916746.79,2018-06-02,2023-05-18,0.662
+1205,"Diaz, Cook and Leach","Harris, Martinez and Crawford",6697222.71,2015-04-23,2021-05-06,0.588
+1206,Moreno-Collins,Perry Ltd,3617907.51,2014-03-17,2019-08-24,0.443
+1207,"Benson, Chambers and Hays","Perez, Rodriguez and Hahn",4847118.31,2014-11-23,2020-08-22,0.458
+1208,Woods Ltd,Donovan-Miller,9625771.24,2013-03-03,2024-04-07,0.687
+1209,"Mendez, Hernandez and Lin","Davis, Goodman and Charles",4267544.55,2018-05-05,2023-12-12,0.567
+1210,Ramos Ltd,Barron Group,114173.26,2016-08-30,2021-11-29,0.741
+1211,Bryant-Lawrence,"Williams, Chavez and Reed",6297797.08,2014-06-23,2024-07-24,0.919
+1212,Martinez-Adams,Patterson LLC,6094412.89,2013-09-09,2019-06-30,0.386
+1213,Grant-Haynes,Johnson PLC,9735350.69,2019-04-11,2020-09-23,0.072
+1214,Brown-Raymond,Kirby-Scott,8313851.22,2015-06-14,2020-08-19,0.295
+1215,"Fuentes, Taylor and Owen","Beasley, Powell and Long",165500.6,2014-11-16,2019-08-29,0.569
+1216,Shepherd-Howard,"Garcia, Powell and Carroll",2992424.6,2011-09-30,2021-05-02,0.702
+1217,Huffman Ltd,Khan and Sons,2035186.18,2016-02-15,2022-11-05,0.298
+1218,Wang Group,Jones Ltd,2466676.8,2018-04-26,2022-03-19,0.142
+1219,"Alvarado, Cervantes and Benson",Snyder-Jones,527139.91,2011-08-28,2023-01-02,0.323
+1220,Stout Group,"Davis, Saunders and Lewis",617236.18,2016-04-16,2020-08-09,0.649
+1221,Carr Group,"Sullivan, Nichols and Rodriguez",1867909.67,2014-11-27,2024-07-23,0.492
+1222,Solomon-Sanders,Garza-Shelton,7361296.87,2012-02-11,2020-05-12,0.704
+1223,"Cruz, Page and Williams",Delacruz PLC,2688754.33,2017-10-26,2021-06-05,0.429
+1224,Villegas-Rasmussen,Sawyer LLC,2343904.25,2011-09-02,2024-03-21,0.624
+1225,Scott PLC,Walker Group,615852.84,2018-09-09,2024-08-21,0.84
+1226,"Anderson, Marks and Mitchell",Solomon Inc,3008440.71,2018-03-16,2023-08-11,0.907
+1227,Jones and Sons,"Brown, Moss and Hanna",7914951.18,2015-07-29,2020-02-26,0.547
+1228,Carney LLC,Kent-Valenzuela,3285661.9,2013-09-03,2022-10-18,0.508
+1229,Leonard Group,"Garcia, Jackson and Gomez",3003819.69,2014-04-24,2020-10-24,0.876
+1230,Carson-Johnson,Brown-Booker,604046.6,2015-12-02,2019-06-08,0.568
+1231,Escobar LLC,"Ritter, Butler and Lowery",4897146.17,2018-02-21,2024-05-01,0.656
+1232,"Lawrence, Weber and Carpenter",Fisher Group,2785705.26,2014-09-05,2022-05-25,0.328
+1233,"Schmidt, Hood and Robinson",Stevens-Cox,1459019.84,2013-03-15,2021-10-19,0.31
+1234,Wilson Inc,Valdez-Kane,9090372.69,2016-05-30,2024-02-16,0.542
+1235,Berry-Robbins,Burke-Smith,6655262.01,2015-02-12,2021-09-05,0.146
+1236,"Martin, Santos and Gonzalez","Smith, Tate and Powers",9307529.55,2015-08-16,2023-01-08,0.175
+1237,Dunn Group,Vargas Inc,2367043.07,2017-03-12,2023-06-10,0.379
+1238,Jacobs-Hatfield,Price-Chan,5499434.99,2016-09-25,2023-10-17,0.334
+1239,Jones Inc,"Hernandez, Booker and Johnson",4583090.53,2011-04-15,2024-03-12,0.02
+1240,"Curtis, Krause and Alexander",Davis-Gibson,7757386.37,2018-04-15,2022-03-03,0.004
+1241,Baker-Gilbert,"Espinoza, Frank and Lang",900904.82,2013-07-03,2021-02-26,0.659
+1242,"Mcdaniel, Kennedy and Cooper","Wells, Hanson and Herrera",2934023.35,2017-02-07,2022-12-02,0.713
+1243,Guerrero-Poole,Cole-White,331349.9,2019-01-14,2022-09-22,0.154
+1244,"Chan, Bray and Thomas",Melton Group,4410685.04,2014-08-31,2023-11-03,0.97
+1245,Harris-Martinez,"Bond, Guerra and Burke",978405.5,2012-10-03,2021-05-21,0.894
+1246,Carpenter Group,Patterson Group,8906147.53,2017-08-15,2021-11-23,0.451
+1247,Harris PLC,Smith Inc,3695557.07,2014-08-11,2022-11-05,0.784
+1248,Harris-Raymond,Cummings PLC,3850664.51,2017-06-08,2022-12-20,0.329
+1249,"George, Schwartz and Martinez","Ramos, Baker and Hill",4384477.22,2014-08-28,2022-01-07,0.981
+1250,Taylor-Saunders,"Watson, Anderson and Mercado",9331511.19,2016-08-04,2020-07-13,0.212
+1251,Snyder and Sons,"Martinez, Bird and Craig",8241004.38,2018-12-02,2023-06-29,0.129
+1252,"Mills, Lee and Schmidt",Cook PLC,7097064.81,2012-10-11,2021-12-26,0.175
+1253,"Rogers, Smith and Foster","Simmons, Kim and Wood",4362252.87,2013-02-26,2024-05-06,0.161
+1254,Smith-Alvarado,"Waters, Weaver and Hahn",8159974.42,2012-08-05,2019-12-23,0.643
+1255,"Villa, Lyons and Smith",Brown and Sons,4654723.06,2013-02-28,2023-01-05,0.121
+1256,Smith Group,Walker LLC,1654265.04,2016-03-19,2020-04-12,0.335
+1257,"Stark, Ellis and Smith","Allison, Ford and King",6410118.22,2017-12-18,2021-05-13,0.894
+1258,Pham and Sons,Blake-Shields,7293262.45,2011-08-01,2022-01-20,0.476
+1259,Stevens-Hayes,Villa-Parker,8265000.39,2013-03-18,2021-09-27,0.233
+1260,Kelley LLC,Farmer Group,8709184.81,2011-10-08,2021-03-26,0.256
+1261,Fisher PLC,Martinez Group,1247746.41,2018-02-12,2021-10-02,0.756
+1262,Sanford Inc,Hall PLC,2263124.82,2011-07-30,2023-09-18,0.581
+1263,Vega Ltd,"Higgins, Forbes and Torres",625473.72,2015-09-29,2022-03-31,0.947
+1264,Hansen and Sons,Baker-Forbes,8668767.67,2018-05-09,2022-01-20,0.465
+1265,Jones and Sons,Myers-Walls,5535386.1,2013-10-21,2022-10-11,0.228
+1266,Martinez-Hopkins,"Lane, Atkins and Kelly",6670008.67,2015-02-06,2021-08-23,0.468
+1267,Graham-Grimes,"Wilson, Keller and White",9318103.71,2019-01-06,2024-08-08,0.992
+1268,Robinson and Sons,Ford-Carlson,188622.43,2011-07-15,2021-07-02,0.849
+1269,Warner PLC,Thomas Group,9036372.24,2018-09-27,2024-02-07,0.257
+1270,"Williams, Chapman and Long",Benitez-Harrison,6134039.34,2013-11-30,2019-04-15,0.941
+1271,Villarreal PLC,Collins Group,4945834.28,2011-10-01,2022-12-09,0.858
+1272,Barker-Hall,"Vega, Francis and Foster",3957044.3,2013-01-11,2021-07-17,0.919
+1273,"Washington, Smith and Cook",Sparks-Sandoval,6432668.6,2011-03-05,2020-12-14,0.001
+1274,Thomas-Rose,"Guerrero, Reed and Pham",9556706.08,2012-02-23,2024-09-25,0.994
+1275,Hunt-Daniel,Rogers-Miller,7339190.6,2019-01-09,2019-11-06,0.849
+1276,"Lozano, Fox and Juarez","Evans, Taylor and Paul",5199353.03,2014-05-14,2022-06-19,0.659
+1277,Roberts LLC,House Inc,8961672.83,2011-09-11,2021-05-09,0.779
+1278,Huerta-Maxwell,"Hubbard, Meyer and Adams",5199151.66,2012-09-01,2021-07-03,0.735
+1279,Moore-Mcintosh,Hensley-Burton,1817846.21,2017-06-02,2024-07-01,0.29
+1280,Jackson-Rangel,Bishop Ltd,3616054.03,2014-11-22,2021-07-25,0.204
+1281,"Dawson, Kelly and Wilson",Munoz-Hall,7842584.12,2016-09-21,2024-03-30,0.045
+1282,Rodgers-Hickman,"Bell, Davis and Thomas",4405018.26,2011-09-17,2020-07-01,0.628
+1283,"Willis, Taylor and Hall",Swanson Inc,9540714.82,2012-05-05,2020-07-22,0.962
+1284,Gross-James,"Dalton, Garrison and Martinez",7190538.22,2015-05-19,2019-05-13,0.81
+1285,Williams Ltd,Tyler LLC,9412431.45,2018-06-23,2024-05-22,0.624
+1286,Perez-Brooks,Smith-Spencer,4223322.06,2015-04-15,2020-09-02,0.381
+1287,Melendez-Carter,Herrera-Lowe,9990686.76,2012-08-19,2022-02-04,0.411
+1288,"Terry, Williamson and Horne","Hughes, Browning and Jones",7538538.2,2013-07-21,2020-01-30,0.233
+1289,Maldonado Group,Juarez and Sons,6862789.53,2016-02-27,2024-06-25,0.273
+1290,Hickman LLC,"Walter, Wong and Stewart",8845399.09,2015-02-03,2020-05-19,0.767
+1291,Briggs-Keller,"Anderson, Smith and Small",9463203.12,2018-05-17,2023-06-03,0.498
+1292,Rogers Ltd,"Garcia, Buchanan and Allen",4170610.58,2018-10-21,2024-04-01,0.377
+1293,"Wilson, Hernandez and Smith",Cole PLC,5466656.69,2013-02-02,2021-03-23,0.015
+1294,"Sparks, Johnson and Thompson","Barnes, Hayes and Graham",8739545.85,2017-09-14,2020-07-26,0.902
+1295,Smith Ltd,Santiago PLC,4017111.41,2018-06-25,2023-09-21,0.338
+1296,Fox-Gomez,"Hunt, Schneider and Wu",8496582.52,2011-03-05,2022-06-06,0.375
+1297,Cameron and Sons,"Walker, Butler and Brown",8021395.03,2014-12-19,2021-02-17,0.908
+1298,Simmons-Ross,"White, Baker and Morris",536469.01,2017-10-08,2020-07-27,0.928
+1299,Lawrence LLC,Phillips-Jenkins,8891339.86,2013-10-16,2024-02-03,0.726
+1300,"Fuller, Williams and Green","Clayton, Avila and Hunt",729405.91,2011-09-09,2019-07-21,0.356
+1301,"Le, Cardenas and Hoffman","Turner, Curtis and Woods",771725.78,2015-04-30,2021-03-25,0.32
+1302,Jackson-Castillo,Cunningham PLC,1181136.51,2019-01-12,2020-11-06,0.867
+1303,Tran Group,Wise LLC,6806537.6,2015-11-17,2020-10-21,0.569
+1304,Jordan-Martin,Roberts Inc,7031919.18,2013-01-27,2021-09-17,0.486
+1305,Wright-Anderson,"Fitzgerald, Graves and Mcdonald",6026277.42,2017-07-28,2020-12-13,0.539
+1306,Jordan and Sons,Hayes-Harris,4375661.45,2012-09-07,2023-03-09,0.844
+1307,"Browning, Young and Grimes",Anderson-Holmes,1877002.46,2014-08-03,2021-12-03,0.894
+1308,Dixon-Watson,Brady-Dorsey,8832949.4,2013-06-19,2021-12-30,0.322
+1309,Wade-Nguyen,"Mills, Miller and Carlson",1012527.91,2013-01-15,2023-05-09,0.807
+1310,Smith Ltd,Morgan PLC,116660.68,2015-08-30,2022-03-05,0.689
+1311,Rodriguez and Sons,"Ramirez, Ramirez and Butler",3216434.96,2012-07-10,2020-02-09,0.629
+1312,"Williams, Blanchard and Thomas",Benjamin Group,4619444.88,2013-02-02,2023-07-16,0.805
+1313,Carlson-Medina,Strickland-Washington,4814164.98,2015-07-04,2023-05-30,0.99
+1314,"Patrick, Cunningham and Mcdonald","Ramos, Hunt and Hobbs",7995307.68,2012-05-31,2021-12-15,0.092
+1315,"Campbell, Hernandez and Austin",Walters-Bernard,1203825.05,2013-02-20,2021-12-23,0.703
+1316,Martin-Thornton,"Massey, Warren and Tapia",6769051.36,2013-08-31,2022-03-27,0.632
+1317,Miranda-Jordan,Montgomery LLC,9654527.34,2015-08-20,2020-03-02,0.573
+1318,Spencer-Frazier,Williams and Sons,6867849.15,2019-03-19,2024-04-24,0.959
+1319,Fuller-Escobar,Cox PLC,2366643.37,2013-08-14,2019-07-11,0.743
+1320,"Howell, Andrews and Thompson",Gibson Group,3696052.57,2018-02-07,2020-09-07,0.062
+1321,Warner-Hernandez,Green-Schmidt,4403339.29,2011-07-17,2022-04-13,0.68
+1322,Mooney and Sons,Marsh-Fitzpatrick,6826922.03,2013-03-24,2023-04-11,0.864
+1323,Johnson-Hill,Adams and Sons,1999020.47,2014-05-22,2022-04-16,0.111
+1324,Cain-Ayers,"Davis, Jones and Moore",1594195.32,2013-05-30,2024-01-14,0.962
+1325,Wilson-Arnold,"Martinez, Gutierrez and Parker",3277921.03,2017-10-20,2022-11-04,0.352
+1326,Combs-Rogers,Day and Sons,9628328.19,2011-10-11,2019-06-30,0.094
+1327,Ward-Crawford,Taylor Ltd,2029482.75,2012-12-12,2020-08-28,0.274
+1328,Wright-Banks,"Ford, Perez and Mcbride",652047.17,2012-03-12,2020-09-24,0.985
+1329,Hart-Roth,Oneal Ltd,338272.22,2013-10-28,2023-03-06,0.676
+1330,Ramirez-Page,"Oneal, Collier and Garcia",3695856.7,2015-05-10,2024-02-01,0.926
+1331,Chang-Walter,"Jones, Rice and Francis",2348502.52,2016-10-04,2021-11-10,0.499
+1332,"Clayton, Glenn and Glass",Davidson and Sons,7567301.79,2018-05-27,2019-09-02,0.57
+1333,Morrison Group,Stephens-Smith,5981157.35,2016-11-19,2022-04-07,0.731
+1334,Smith-Romero,Rogers-Warner,2930631.72,2017-04-07,2021-06-30,0.99
+1335,Martinez Group,"Parker, Pham and Ramsey",5210965.56,2018-09-15,2021-01-29,0.538
+1336,"Yu, Washington and Clark",Swanson-Hernandez,6199614.2,2018-10-22,2024-02-13,0.458
+1337,Wagner LLC,"Flynn, Schmidt and Perez",4835528.48,2013-12-07,2023-12-09,0.897
+1338,"Brown, Anderson and Gomez","Pierce, Cooper and Gutierrez",6942117.41,2013-02-04,2021-01-05,0.256
+1339,Cox PLC,Burch Group,7767131.85,2013-08-06,2023-07-01,0.422
+1340,Wagner-Campbell,Oneal-Bell,1740735.89,2014-10-10,2019-07-08,0.379
+1341,Smith-Martin,Randolph-Dominguez,6993736.94,2016-09-06,2020-01-16,0.714
+1342,Ford Inc,"May, Wells and Lopez",9424047.52,2011-10-26,2022-03-20,0.834
+1343,Arnold LLC,Alvarez LLC,7526056.63,2018-09-13,2021-06-02,0.098
+1344,"Winters, Phillips and Huffman","Ward, Johnson and Lamb",8008527.04,2011-09-26,2021-06-15,0.904
+1345,Potter-Brandt,Hines-King,3976313.03,2018-07-11,2020-03-23,0.774
+1346,"Miller, Newton and Olson",David LLC,3060821.42,2016-02-13,2022-10-08,0.951
+1347,"Ramirez, Floyd and Harrington",Bell Group,1645134.7,2014-02-23,2020-07-19,0.759
+1348,"Mcclure, Turner and Page","Steele, Lyons and Richards",9547250.31,2012-08-28,2023-03-28,0.401
+1349,Rios-Davis,Moore-Wang,1781823.94,2016-06-22,2023-08-06,0.061
+1350,"Potter, Andrews and Griffith",Burton LLC,2744983.87,2012-01-25,2021-05-21,0.588
+1351,"Perez, Larson and Lowery",Peters-Cummings,140173.71,2011-04-22,2020-07-15,0.882
+1352,"Wilson, Pratt and Garcia","Perez, Booth and Green",7544514.6,2013-05-18,2021-05-22,0.208
+1353,Weber-Daniel,Caldwell-Miller,5634528.01,2014-02-04,2021-03-28,0.963
+1354,Hogan and Sons,Weaver-Jackson,3553527.33,2016-09-29,2020-05-20,0.687
+1355,Carter Inc,Rodriguez and Sons,1453732.61,2011-07-15,2020-05-27,0.899
+1356,"Gonzalez, Webster and Wilson","Dunlap, Thomas and Burke",6797262.96,2011-03-24,2021-05-02,0.7
+1357,"Gamble, Price and Campos",Hughes-Russell,1365345.55,2013-01-28,2022-10-06,0.83
+1358,Cherry Group,Garcia Inc,1133995.63,2015-11-06,2021-04-10,0.883
+1359,Dunn Group,"Elliott, Hunt and Fowler",7643414.23,2012-11-23,2022-05-09,0.562
+1360,"Nguyen, Foster and Mccarthy","Ruiz, Ali and Jenkins",8715032.6,2014-08-04,2021-06-06,0.124
+1361,"Wells, Pollard and Collins",Hendrix-Stone,506487.65,2013-04-15,2024-05-24,0.421
+1362,"Clark, Barry and Butler",Sellers-Finley,3986569.95,2011-03-19,2023-07-28,0.698
+1363,Warner-Johnston,Rodriguez-Norris,8602382.75,2018-02-25,2020-01-28,0.671
+1364,"Wheeler, Harris and Evans",Hill Inc,3643293.81,2014-08-15,2019-04-24,0.863
+1365,Wolf-Carpenter,Hunt-Wyatt,3719366.98,2018-08-27,2022-06-05,0.425
+1366,"King, Thomas and Anthony",Banks-Stevens,2145330.59,2017-03-01,2020-07-17,0.681
+1367,Hernandez-Foster,Jackson Inc,7655145.61,2013-09-26,2020-08-20,0.965
+1368,"Thompson, Pineda and Wilson","Carlson, Murphy and Kennedy",2638246.85,2018-08-13,2023-10-02,0.86
+1369,Joseph PLC,"Mitchell, Torres and Lee",153918.41,2012-05-03,2021-07-11,0.419
+1370,"Carney, Velazquez and Moody","Williamson, Wang and Simpson",3133703.03,2015-12-01,2021-04-07,0.416
+1371,"Harris, Lopez and Reynolds",Ruiz PLC,4073992.67,2016-11-04,2022-09-29,0.749
+1372,Murphy-Owens,"Herrera, Hardy and Harrison",5189327.84,2013-02-19,2024-07-13,0.332
+1373,Wilson-Martin,Perez-Lee,2397289.57,2018-08-14,2021-01-30,0.559
+1374,Powers PLC,Novak Ltd,1179333.32,2013-04-19,2021-10-09,0.927
+1375,"Hicks, Smith and Payne","Saunders, Miller and Brown",8056904.4,2017-07-19,2022-02-18,0.877
+1376,Farley-Mendez,"Duncan, Park and Flores",2224487.14,2016-08-11,2022-11-28,0.336
+1377,Mills-Orr,Mccullough-Carpenter,165655.1,2013-12-31,2020-03-01,0.886
+1378,Lewis Ltd,Foster Group,4194578.73,2016-06-13,2020-09-13,0.412
+1379,"Fields, Stevenson and Smith",Nichols-Barrett,8485391.17,2018-08-07,2022-09-19,0.802
+1380,James Inc,"Merritt, Watson and Schneider",8739311.68,2011-11-01,2023-01-11,0.989
+1381,Rhodes-Nelson,Barajas-Sandoval,256834.94,2018-08-15,2022-04-09,0.439
+1382,Armstrong LLC,Flores-Grant,8801374.78,2013-07-21,2022-02-02,0.215
+1383,Gray LLC,Lee-Hart,8671234.29,2018-09-05,2023-11-17,0.164
+1384,"Reyes, Williams and Cabrera",Erickson-Carter,2418523.64,2012-06-20,2020-02-07,0.168
+1385,Murphy Inc,Alexander and Sons,5274524.88,2018-03-22,2020-10-23,0.947
+1386,Hayes Inc,May PLC,3873958.19,2018-01-10,2020-04-28,0.12
+1387,Sims-Bowman,Jones and Sons,6561473.32,2011-05-01,2023-03-20,0.556
+1388,Wang-Jones,Bernard-Rogers,2845970.47,2017-10-14,2019-07-06,0.68
+1389,"Rivas, Garrett and Moore",Kennedy-Jacobs,4209787.19,2015-03-24,2020-05-25,0.999
+1390,"West, Lee and Gray",Williams Inc,8599084.21,2016-08-02,2021-06-09,0.465
+1391,Patel-Johnson,"Vasquez, Moore and Townsend",4125307.57,2017-07-19,2020-09-14,0.686
+1392,"Zuniga, Morris and Boyd","Hernandez, Peters and Shelton",7406934.75,2019-01-22,2020-05-21,0.706
+1393,Rodriguez-Carey,Taylor-Ward,4662209.88,2016-10-16,2023-04-14,0.31
+1394,Robbins-Chan,"Phelps, Cochran and Bruce",5503353.26,2013-02-20,2022-08-07,0.971
+1395,"Case, Luna and Vargas",Osborne-Hoffman,9269545.41,2014-01-19,2020-12-31,0.41
+1396,"Simmons, Allen and Davies","Ingram, Callahan and Hernandez",9508569.53,2016-07-03,2021-02-05,0.418
+1397,"Morales, Chen and Ortiz",Thomas-Wiley,6789711.78,2019-04-02,2020-02-21,0.431
+1398,"Foster, Hernandez and Glenn",Green Group,1177734.59,2017-10-30,2020-01-07,0.001
+1399,Green-Ross,"Lin, Martinez and Weaver",4176485.89,2017-07-20,2021-03-11,0.702
+1400,Diaz-Ramos,"Rubio, White and Fox",7594321.63,2018-11-09,2023-07-09,0.373
+1401,Harding-Baker,Woods Group,3178252.57,2018-12-16,2020-12-02,0.014
+1402,"Weber, Price and Lewis",Washington-Miller,8834829.06,2015-09-15,2024-01-21,0.425
+1403,Butler Ltd,"Figueroa, Brock and Walker",9525217.56,2018-06-22,2020-12-16,0.775
+1404,Dunlap-Burns,Hernandez Inc,8102291.47,2012-08-10,2021-05-08,0.822
+1405,Moreno-Thomas,Hayes PLC,6016813.78,2018-11-22,2023-01-07,0.748
+1406,Welch Group,Carr PLC,8246562.85,2013-11-17,2023-06-07,0.201
+1407,"Johnson, Morris and Perry",Morales Ltd,8810434.03,2016-07-11,2019-11-24,0.728
+1408,Erickson PLC,Lee-Warner,7772800.42,2011-08-17,2024-09-24,0.32
+1409,Collins-Ward,Ramirez-Smith,5675744.55,2016-02-18,2020-03-05,0.237
+1410,Murphy-Craig,Cabrera-West,215789.72,2018-04-07,2020-03-15,0.821
+1411,"Logan, Pugh and Lawson","Rogers, Smith and Odonnell",4094578.19,2012-07-28,2019-04-23,0.835
+1412,Cole Ltd,Lee and Sons,5617982.19,2018-09-24,2020-01-29,0.499
+1413,"Kerr, Fitzpatrick and Flores",Alvarez-Baxter,2452058.01,2016-01-29,2023-06-12,0.568
+1414,Wallace-Parker,Thomas-Smith,6291456.24,2018-04-14,2024-03-17,0.708
+1415,"Mcclure, Taylor and Gallagher","Campbell, Valencia and Mercer",1701737.2,2017-03-23,2021-01-24,0.46
+1416,Rivera-Gilbert,"Wallace, Baker and Reed",5229921.03,2013-11-17,2023-10-24,0.632
+1417,"Martinez, Klein and Newton",Jennings PLC,7694626.24,2018-11-23,2024-09-12,0.83
+1418,Marshall-Simon,"Conrad, Gonzalez and Conner",5886356.38,2014-03-08,2020-07-20,0.887
+1419,Noble Group,Mcdonald-Roberts,1821938.39,2014-05-15,2023-05-23,0.853
+1420,"Kramer, Wu and Rogers",Ortiz Ltd,2385664.05,2015-05-11,2021-12-15,0.822
+1421,"Munoz, Bennett and Ward",Collins and Sons,2496199.45,2012-10-16,2019-08-02,0.048
+1422,"Anderson, Cox and Mendoza","Wiley, Garcia and Perez",6804314.67,2019-01-28,2022-06-01,0.032
+1423,"Miller, Taylor and Dean","Garcia, Baker and Rodriguez",7996103.02,2014-03-23,2023-03-15,0.925
+1424,"Perry, Morgan and Brady","Cobb, Meyer and Evans",7476998.5,2018-06-15,2022-09-20,0.278
+1425,"Smith, Nolan and Garrett",Blevins-Robinson,6453555.32,2016-01-26,2023-07-06,0.405
+1426,Day-Myers,"Garcia, Turner and Gomez",6693434.6,2014-10-25,2024-03-14,0.981
+1427,Gordon and Sons,King-Martinez,6832980.44,2013-10-08,2023-08-22,0.883
+1428,Yang-Holder,Gilbert Inc,6645811.24,2012-08-09,2020-01-25,0.95
+1429,"Rivera, Cardenas and James","Murphy, Simpson and Campbell",2391253.46,2016-05-22,2024-04-26,0.481
+1430,Alexander Inc,"Powell, Hernandez and Jordan",5237233.44,2017-06-12,2019-09-20,0.578
+1431,"Beck, Alexander and Brady",Murphy-Warren,3792511.16,2018-03-26,2020-04-01,0.108
+1432,Mcgee Ltd,"Bowman, Watson and Russell",8153936.65,2014-01-20,2020-03-02,0.925
+1433,Stewart Ltd,"Franklin, Foley and Shaw",7741598.39,2016-10-08,2019-04-17,0.195
+1434,Hood LLC,"Neal, Howe and Reed",7628376.86,2013-01-22,2021-10-03,0.526
+1435,Smith LLC,"Patel, Baker and Dixon",5173353.81,2012-05-29,2023-03-25,0.385
+1436,Barber and Sons,"Hernandez, Hawkins and Jones",3418567.31,2012-06-08,2020-08-27,0.707
+1437,Robinson-Rivera,Howard PLC,9306014.81,2015-01-29,2023-05-26,0.814
+1438,Lopez-Stewart,"Powers, Miles and Harris",8109976.23,2017-08-14,2022-01-31,0.948
+1439,Monroe-Andrade,"Hall, Thomas and Cox",8484212.42,2018-09-16,2020-05-21,0.811
+1440,"Smith, Webb and Thomas","Riley, Ford and Jackson",3205305.47,2017-08-11,2020-11-12,0.691
+1441,"Williams, Flores and Johnson",Gonzales and Sons,4195838.02,2013-05-30,2019-11-12,0.996
+1442,"Klein, Obrien and Parsons",Wallace-Williams,9650989.11,2013-07-02,2022-02-21,0.121
+1443,Rodriguez and Sons,Murphy-Larson,279192.62,2012-06-19,2023-08-02,0.338
+1444,Johnson Ltd,Porter Group,7681585.01,2013-07-12,2019-08-10,0.183
+1445,"Sanchez, Warner and Mathews","Harding, Brown and Smith",8447221.19,2018-01-15,2019-12-28,0.386
+1446,Gomez Inc,Schmidt and Sons,4825523.65,2013-05-28,2023-02-20,0.02
+1447,Rodriguez Inc,"Garrett, Brown and Campbell",4826900.32,2015-06-11,2021-11-27,0.189
+1448,Sosa and Sons,Hancock Inc,5427276.49,2017-06-24,2021-03-07,0.691
+1449,Lawrence Group,"Henderson, Martinez and Gonzalez",9055683.2,2012-05-01,2022-11-29,0.087
+1450,"Berger, Salazar and Cruz","Ali, Hill and Watkins",1376693.56,2017-06-05,2024-06-28,0.112
+1451,"West, Moore and Sellers",Barajas-Tucker,9683098.46,2014-04-01,2022-02-20,0.051
+1452,White-Curry,Torres-Smith,978432.18,2014-08-04,2024-06-12,0.834
+1453,Lopez LLC,"Rios, Ford and Flowers",8139355.34,2013-04-29,2024-04-30,0.56
+1454,Davis-Jimenez,"Martinez, Whitney and Brooks",168249.2,2013-09-01,2021-07-04,0.961
+1455,Braun-Morales,Adams Group,5543043.69,2013-03-20,2021-09-16,0.333
+1456,Bennett Ltd,Ramirez-Morrison,3141767.51,2018-03-28,2021-07-26,0.963
+1457,Smith-Rivera,Sanchez Group,7185482.36,2019-01-03,2021-08-18,0.634
+1458,"Alvarez, Larson and Garner",Gomez-Gilbert,4177688.86,2015-08-16,2021-01-22,0.434
+1459,Miller-Ayala,"Phillips, Chapman and Gallegos",6450851.95,2017-12-12,2020-03-19,0.203
+1460,"Baldwin, Miller and Walker",Nelson-Foster,7156584.48,2016-01-19,2023-10-16,0.176
+1461,Gonzalez-Hall,"Turner, Powell and Ellis",9649591.0,2015-10-03,2019-12-24,0.309
+1462,Sparks and Sons,"Dyer, Blackwell and Edwards",6931066.38,2019-03-10,2024-07-21,0.688
+1463,"Johnson, Coleman and Craig",Carroll-Mann,1641455.38,2012-05-31,2024-07-19,0.051
+1464,Guzman-Pittman,Hendricks PLC,9321363.01,2011-05-22,2022-10-29,0.048
+1465,Payne-Thomas,"Mitchell, Allen and Rodriguez",8165682.24,2018-02-09,2023-01-13,0.688
+1466,Burnett Inc,"Soto, Holt and Newton",863945.3,2018-05-13,2020-05-03,0.497
+1467,Robinson-Mayer,Zhang-Clark,1863239.91,2014-03-24,2020-01-13,0.87
+1468,Morris PLC,Petty Ltd,6026747.06,2012-03-07,2020-05-15,0.446
+1469,Williams-Fischer,"Smith, Green and Rodgers",6883650.14,2018-08-28,2021-05-23,0.829
+1470,"Miller, Alvarado and Calderon",Anderson-Davis,8344976.29,2014-05-15,2023-08-14,0.551
+1471,Collins-Warner,Alexander-Rush,9305337.52,2013-01-23,2019-11-28,0.731
+1472,Leach Group,Medina-Baker,4416101.13,2014-07-17,2021-06-13,0.681
+1473,Patterson-Leach,"Owen, Davis and Hale",8927686.31,2018-06-03,2023-10-27,0.606
+1474,Smith-Werner,"Harris, Foster and Pollard",6133851.24,2018-03-01,2022-07-04,0.447
+1475,"Williams, Morgan and Kline","Walsh, Foster and King",889780.14,2019-01-20,2022-09-20,0.393
+1476,Stuart Ltd,"Bishop, Knight and Ford",918930.85,2012-01-01,2021-05-04,0.098
+1477,Keith Group,"Martinez, Hall and Roberts",5147817.37,2019-03-06,2022-01-23,0.008
+1478,"Walker, White and Boone",Jacobs Group,6229907.6,2013-09-24,2019-04-17,0.911
+1479,Butler-Colon,Smith-Thompson,8291609.89,2015-12-01,2022-09-16,0.33
+1480,Sanchez-Peters,Schwartz Ltd,3577538.55,2012-05-20,2024-03-30,0.455
+1481,Gomez-Gonzalez,Wallace PLC,5422360.2,2016-05-03,2021-11-21,0.416
+1482,White-Perry,Gilbert Inc,6325577.26,2011-07-19,2020-10-22,0.207
+1483,Valencia Group,Gutierrez-Tucker,1595045.19,2019-01-08,2022-04-09,0.839
+1484,King-Flowers,Thompson-Riley,4452552.15,2012-10-08,2023-12-31,0.675
+1485,"Adams, Brown and Carpenter",Clements LLC,3552126.06,2011-06-22,2019-06-19,0.52
+1486,Spence-Gonzalez,"Hays, Sharp and Ray",9928518.11,2011-09-17,2019-10-13,0.23
+1487,Simmons-Scott,"Williams, Stanley and Pearson",6873196.57,2012-09-18,2020-03-18,0.877
+1488,Bell-Reyes,Summers Inc,4932791.62,2011-08-29,2024-07-02,0.23
+1489,Campbell-Sanchez,Estes-Martinez,4106230.48,2018-05-06,2019-05-25,0.41
+1490,Trujillo-King,"Matthews, May and Wise",3338589.48,2016-03-20,2022-12-09,0.076
+1491,"Elliott, Armstrong and Lyons",Mann PLC,666970.18,2017-01-21,2021-11-15,0.989
+1492,Williams-Rose,Thomas-Thomas,4800485.69,2011-07-08,2023-11-02,0.118
+1493,Booker-Nguyen,Norton-Day,9010419.4,2014-02-24,2020-11-16,0.8
+1494,Anderson and Sons,"Gonzalez, Rodriguez and Thomas",9703340.37,2015-04-17,2021-07-02,0.995
+1495,Blake-Smith,Morrow-Nguyen,461326.84,2017-01-07,2023-07-08,0.113
+1496,Martinez Group,"Lee, Robinson and Kennedy",5199835.61,2012-08-30,2021-05-27,0.405
+1497,"Miller, Barnett and Bush",Meyer-Anderson,4918336.41,2018-02-22,2022-01-02,0.429
+1498,"Ware, Cameron and Ellis",Wilson-Eaton,4403922.55,2014-10-02,2021-01-08,0.528
+1499,Anderson-Solis,Matthews-Schultz,6027714.21,2013-01-11,2021-02-18,0.535
+1500,Gomez-Rivera,Torres PLC,4404573.59,2014-07-13,2023-04-24,0.175
+1501,Klein-Rivera,Lewis Inc,6827944.38,2012-05-14,2019-09-05,0.506
+1502,Barnes Inc,"Moore, Howell and Mason",2064205.6,2013-11-08,2023-02-18,0.216
+1503,Campbell-Davis,Hernandez-Nelson,4784368.13,2013-03-02,2021-11-20,0.31
+1504,"Dixon, Morrison and Harrison",Huerta-Smith,4699195.37,2013-04-02,2020-10-06,0.995
+1505,Holmes-Martinez,"Nichols, Harris and Alvarez",2502852.9,2018-02-15,2020-01-02,0.076
+1506,Hernandez-Griffin,"Ross, Brown and Dominguez",379151.45,2011-12-20,2020-09-05,0.421
+1507,Fuentes Inc,Williams-Myers,7676035.03,2015-08-10,2020-11-02,0.08
+1508,Harris and Sons,Oconnor-Andersen,1899918.12,2015-10-25,2019-12-03,0.623
+1509,"Hodges, Fowler and Tate","Evans, Lewis and Miller",922752.4,2018-09-24,2020-10-19,0.414
+1510,Mcdonald LLC,Alexander-Hurley,9658571.1,2018-11-07,2020-12-25,0.895
+1511,Lee Ltd,Marks Inc,8945689.51,2019-02-26,2020-04-25,0.913
+1512,Mendoza LLC,"Vincent, Gill and Aguirre",6407498.41,2017-02-25,2021-04-01,0.839
+1513,"Little, Davis and Horn","Roberts, Mitchell and Howard",3434619.22,2011-02-17,2023-06-03,0.844
+1514,Henry-Brewer,Adams Inc,3388886.13,2011-06-17,2023-07-30,0.701
+1515,Webb-Snow,"Graham, Smith and Johnson",776085.83,2013-09-04,2023-06-25,0.167
+1516,Fisher LLC,Hernandez LLC,1257954.58,2011-03-27,2020-01-21,0.319
+1517,"Harris, Brown and Wilson",Garcia-Mclaughlin,858777.88,2015-05-29,2020-09-15,0.922
+1518,Reyes Inc,Jones and Sons,7803853.47,2011-02-17,2023-08-13,0.165
+1519,Mills-Stanley,Williamson-Clark,7925806.41,2018-10-13,2020-08-31,0.249
+1520,Jones and Sons,"Simpson, Hernandez and Guerra",6497828.74,2016-11-06,2023-12-25,0.048
+1521,"Santiago, Bailey and Smith",Bonilla-Edwards,411719.03,2013-08-28,2020-11-10,0.308
+1522,Shea Inc,"Johnson, Smith and Sanders",8609945.11,2018-03-03,2019-08-02,0.576
+1523,Alvarez and Sons,Harris-Kim,6589050.34,2013-11-18,2022-07-18,0.192
+1524,Small Ltd,"Perry, Washington and Hunt",6079440.92,2017-03-02,2020-02-25,0.235
+1525,Conrad LLC,Chavez Ltd,9283817.42,2015-06-29,2019-07-06,0.736
+1526,"Benson, Carney and Atkins",Wade Inc,5249477.09,2017-02-15,2021-02-22,0.447
+1527,Harris LLC,Sullivan and Sons,3607413.32,2012-10-02,2022-01-16,0.511
+1528,Ballard-Combs,Bass Inc,5213798.76,2012-12-25,2020-01-14,0.5
+1529,"Garcia, Carter and Owens","Flores, Holland and Cantu",2382780.01,2015-07-15,2020-11-01,0.212
+1530,Ayers-Cobb,Finley-Tate,3116347.75,2018-03-14,2021-08-13,0.272
+1531,Osborn PLC,"Ferrell, Hall and Fry",1996787.82,2011-10-28,2023-06-28,0.966
+1532,Williams-Martin,"Moore, Mueller and Young",9810913.98,2013-06-14,2021-06-27,0.018
+1533,"Ross, Arroyo and Lee",Kelly-Stevens,2702196.34,2019-01-26,2023-12-25,0.941
+1534,Smith and Sons,White-Woodard,9340632.68,2018-04-18,2022-11-16,0.542
+1535,"Parker, Torres and Howard","Johnson, Taylor and Taylor",4688004.42,2011-05-13,2020-08-12,0.853
+1536,Knight PLC,Page and Sons,1074624.31,2014-12-09,2021-11-09,0.214
+1537,"Wallace, Cook and Stewart",Cuevas and Sons,1446522.98,2016-02-10,2020-03-24,0.214
+1538,"Proctor, Norris and Mueller","Hampton, West and Robertson",2006244.0,2011-11-14,2020-01-03,0.154
+1539,Martin LLC,"Lee, Powers and Jones",502710.44,2015-05-14,2024-02-10,0.698
+1540,Moore-Solomon,Frey-Lowery,2125551.09,2013-06-17,2023-03-02,0.472
+1541,"Turner, Carter and Wood",Mays-Le,5427028.32,2018-05-30,2020-09-06,0.007
+1542,Villegas Group,Castaneda-Espinoza,7117381.18,2017-05-12,2022-05-07,0.43
+1543,Thomas PLC,"Barnes, Taylor and Byrd",6693511.92,2011-07-23,2021-08-17,0.957
+1544,Thomas-Moore,"Wall, Graham and Peterson",9924328.72,2012-10-23,2022-12-27,0.04
+1545,Black-Tyler,Hall Group,1679935.92,2013-08-14,2020-06-14,0.221
+1546,Dixon Ltd,Dixon-Harris,2882471.22,2014-04-27,2023-07-26,0.305
+1547,Hernandez Ltd,"Thornton, Hodge and Garcia",4861699.96,2017-05-23,2024-06-03,0.221
+1548,Garcia PLC,Thomas-Schultz,115115.59,2017-05-17,2023-05-11,0.197
+1549,Tyler LLC,"Thompson, Miller and Collins",4480701.14,2017-04-05,2023-01-05,0.361
+1550,Brown-Terrell,Walker PLC,5403958.74,2016-01-05,2019-10-16,0.376
+1551,Reynolds Ltd,Bray Group,8942650.6,2014-03-10,2021-01-29,0.087
+1552,Flores-Baldwin,"Austin, Robinson and Griffin",773316.75,2011-05-29,2021-04-19,0.731
+1553,Walls Ltd,Nichols-Holland,2708835.25,2015-06-11,2024-09-21,0.634
+1554,Orr LLC,"Suarez, Mcneil and Lane",2396499.44,2012-07-31,2022-10-02,0.943
+1555,"Morse, Bryant and Henson",Ruiz Ltd,6752570.17,2016-04-02,2021-01-01,0.824
+1556,Chavez-Ramos,"Knight, Sharp and Shannon",6378153.14,2018-04-29,2019-10-23,0.497
+1557,"Mccarty, Lee and Brown","Castillo, Garcia and Harrell",4758608.4,2012-05-14,2021-04-11,0.824
+1558,Sullivan PLC,"Wilson, Lambert and Mitchell",8945948.58,2016-05-03,2023-09-09,0.45
+1559,"Willis, Newman and Hall",Beck Ltd,4738793.42,2012-01-09,2021-06-06,0.283
+1560,Graham-Dixon,"Grimes, Moore and Kirk",6309718.6,2015-06-13,2019-06-15,0.351
+1561,Jones Ltd,Kerr-Logan,5148595.51,2017-01-30,2020-07-03,0.247
+1562,"Diaz, Wood and Hodge","Black, Jones and Russell",4794762.53,2018-08-05,2020-11-18,0.838
+1563,Russell-Roberts,Rose PLC,483423.36,2017-06-02,2021-12-07,0.488
+1564,"Knight, Greene and Lopez","White, Ross and Salazar",2789284.42,2014-02-18,2021-04-23,0.746
+1565,King Group,Munoz-Richardson,6783550.17,2013-10-19,2024-02-23,0.364
+1566,Schwartz and Sons,"Terry, King and Davis",4616753.33,2019-02-05,2019-05-27,0.12
+1567,Brown Group,Perez Ltd,3426746.48,2012-10-31,2022-09-14,0.824
+1568,"Waters, Ross and Lee","Brown, Valdez and Flores",8528010.57,2017-10-29,2024-01-02,0.304
+1569,"Vega, Wilkerson and Hamilton","Lloyd, Ritter and Green",1922533.29,2013-05-21,2022-03-18,0.934
+1570,Avila LLC,Cisneros LLC,8863171.67,2016-01-20,2023-08-18,0.024
+1571,Wagner-Herrera,Davis Ltd,8131621.63,2018-12-08,2020-07-19,0.346
+1572,"Lee, Wiley and Cook",Knapp-Elliott,621522.38,2011-07-05,2020-03-12,0.764
+1573,Martinez Ltd,Stephens-Stevenson,7466148.51,2016-04-24,2021-03-23,0.561
+1574,Stuart LLC,Crane-Reed,6546261.86,2014-03-14,2023-09-29,0.455
+1575,Miles Inc,Atkins-Obrien,2108953.92,2013-04-15,2022-10-08,0.504
+1576,Martin-Becker,Thomas-Pierce,3740142.16,2013-02-14,2020-07-23,0.257
+1577,Anderson-Coleman,Brown LLC,2405189.77,2018-05-22,2024-08-03,0.052
+1578,Hughes PLC,Beck-Wells,892324.89,2017-05-22,2022-11-17,0.242
+1579,Morales LLC,"Price, Richardson and Carter",1414522.55,2018-08-05,2021-09-26,0.579
+1580,Garcia and Sons,"Greene, Ramsey and Austin",2048885.01,2018-07-30,2021-03-06,0.665
+1581,"Gamble, Johnson and Shaw",Buck-David,2543426.04,2015-10-26,2020-02-11,0.306
+1582,Williams and Sons,Mcbride PLC,3718270.18,2018-02-18,2021-06-02,0.222
+1583,Arias LLC,Williams-Medina,5492105.07,2011-01-31,2019-10-19,0.418
+1584,Moore-Martin,Holland-Little,5117831.3,2018-09-06,2022-08-09,0.771
+1585,Bell and Sons,Brown Ltd,1029729.81,2011-04-30,2022-09-27,0.427
+1586,Gibson Ltd,Ford-Wells,3230031.83,2018-01-15,2022-01-12,0.664
+1587,Copeland Inc,Wilkerson LLC,8230003.34,2015-11-03,2022-03-29,0.765
+1588,"Mitchell, Salazar and Leach","Carlson, Martinez and Mendoza",2774192.83,2014-05-12,2024-01-12,0.348
+1589,Hansen-Smith,Bean-Powers,4274380.07,2017-02-22,2023-02-12,0.314
+1590,King-Williams,Matthews-Matthews,2617295.14,2018-10-04,2019-08-17,0.641
+1591,Callahan Group,"Johnston, Crawford and Mckenzie",310909.98,2018-02-08,2020-04-20,0.245
+1592,Flores Inc,Wilson-White,770186.86,2014-03-04,2021-09-03,0.697
+1593,Escobar PLC,Day-Freeman,1477646.47,2012-05-08,2023-01-25,0.627
+1594,Hill-Nicholson,Riley-Powell,1380942.29,2011-10-15,2021-06-01,0.153
+1595,"Brooks, Robinson and Thomas",Davis Ltd,1065615.49,2016-02-16,2023-08-04,0.577
+1596,"Avila, Reyes and Benitez",Williams-Little,8745726.47,2017-04-16,2021-10-07,0.428
+1597,Escobar-Jones,Powell LLC,3662382.32,2012-12-20,2023-01-25,0.862
+1598,"Nash, Baker and Rice","Jackson, Davis and Ray",7075702.04,2011-07-12,2022-11-22,0.993
+1599,Flores Ltd,"Carter, Mayer and Hogan",1832946.09,2012-08-20,2022-08-19,0.711
+1600,Nelson Ltd,"Franklin, Reeves and Perez",7024949.71,2012-02-28,2020-07-17,0.615
+1601,Payne-Cox,Lynch Group,7988996.59,2015-11-15,2022-07-24,0.663
+1602,Vasquez LLC,Hurst Group,1839931.99,2017-01-26,2023-09-29,0.026
+1603,Aguirre-Williams,Rodriguez-Parks,4464690.09,2014-09-13,2019-05-11,0.189
+1604,Walker LLC,"Garcia, Lewis and Nicholson",722505.69,2016-11-12,2022-12-19,0.541
+1605,Lynch PLC,Woods-Johnson,3213819.62,2017-06-28,2021-06-05,0.737
+1606,Vazquez Group,Payne and Sons,3968622.16,2015-07-18,2019-09-28,0.671
+1607,"Cole, Burgess and Scott","Cook, Perry and Barrett",5084987.57,2015-10-21,2022-05-03,0.653
+1608,Waters-Jensen,Sanchez PLC,4959618.9,2017-12-24,2021-01-09,0.27
+1609,Myers PLC,Thomas-Costa,2544136.82,2018-02-08,2020-04-15,0.86
+1610,"Moreno, Clark and Ellis","Gilbert, Martin and Curtis",7245923.09,2011-08-21,2020-11-25,0.751
+1611,"Morgan, Rivas and Perry",Galloway-Olson,3685097.45,2014-07-25,2020-01-07,0.919
+1612,"Jones, Davis and Mcdonald",Marshall-Porter,9823501.3,2018-09-08,2024-08-30,0.5
+1613,Marsh-Harvey,Cruz and Sons,3358439.15,2017-10-15,2021-07-30,0.395
+1614,Dodson-Chaney,"Benson, Smith and Fisher",2405980.4,2012-11-14,2021-05-29,0.272
+1615,Gonzalez-Hensley,"Cain, Simpson and Campos",6407016.56,2012-09-19,2020-10-15,0.106
+1616,Martin Inc,"Bailey, Watson and Wilkins",7743327.55,2018-06-10,2022-07-03,0.698
+1617,Christensen-Lopez,Brennan-Marshall,2225288.41,2017-05-14,2019-08-22,0.617
+1618,Moran-Mcclure,Young-Garcia,6304046.88,2011-10-28,2024-03-21,0.079
+1619,Fisher-Johnson,Williams-Gillespie,8762953.41,2016-07-04,2020-01-23,0.151
+1620,"Mcdonald, White and Pierce","Roberts, Schroeder and Duffy",7335166.91,2015-06-13,2024-08-03,0.264
+1621,Williams Inc,Wade and Sons,218994.89,2018-06-21,2019-06-13,0.503
+1622,Kelley-Rosales,Bentley-Duncan,8075098.3,2011-04-01,2023-04-20,0.073
+1623,"Odonnell, Strong and Moore",Morris PLC,9732219.32,2011-07-17,2023-12-27,0.285
+1624,Buckley Ltd,Hall Inc,5884829.55,2016-06-09,2022-01-19,0.696
+1625,"Valdez, Cortez and Matthews","Wolfe, Diaz and Petersen",3317617.75,2012-02-15,2019-06-03,0.66
+1626,"Colon, Jones and Andrade",Chapman-Mills,5272316.09,2017-08-09,2019-09-28,0.632
+1627,Baxter-Harris,Green-Norton,3851420.2,2017-01-05,2020-03-24,0.007
+1628,Martin-Rodriguez,Roberts Group,314792.25,2011-08-21,2021-09-25,0.357
+1629,"Goodwin, Fritz and Anderson",Walker Group,665766.95,2015-07-03,2021-04-15,0.502
+1630,"Dean, Yates and Reynolds",Decker-Knight,9187779.76,2016-02-07,2022-10-09,0.636
+1631,"Adkins, Hobbs and Contreras",Parks-Davis,4705546.61,2012-09-10,2022-09-19,0.013
+1632,King Ltd,"Watson, Jones and Williams",7003654.96,2013-03-23,2021-12-23,0.352
+1633,Mendoza-Smith,Reid LLC,7218314.92,2015-02-26,2020-10-16,0.756
+1634,Dunn-Mayo,"Clayton, Christensen and Murray",8926038.31,2013-01-22,2022-01-07,0.176
+1635,"Smith, Graham and West",Willis LLC,6346282.41,2016-11-09,2022-09-01,0.323
+1636,Nunez-Campbell,Olson-Wilson,9678415.4,2015-12-08,2022-02-02,0.285
+1637,"Hernandez, Mason and Hopkins","Warren, Hardy and Lee",4481605.1,2016-09-15,2020-09-08,0.643
+1638,Day-Rivera,"King, Vargas and Morgan",5016031.18,2017-10-03,2022-07-15,0.222
+1639,"Suarez, Solomon and White",Strong and Sons,792491.21,2013-03-02,2022-03-15,0.126
+1640,"Gardner, Nguyen and Sanford",Frank-Rodriguez,3220474.46,2016-07-31,2024-02-14,0.712
+1641,Tran and Sons,Gibbs Inc,1191576.53,2019-01-22,2022-09-10,0.498
+1642,"Bennett, Fisher and Fry","Miller, Williams and Lopez",4817376.38,2014-12-23,2023-03-11,0.502
+1643,"Howell, Nguyen and Graham","Martinez, Collins and Hill",2117151.89,2016-12-31,2023-01-31,0.454
+1644,"Butler, Walker and Phillips",Gilbert Group,1061044.4,2017-06-19,2024-07-13,0.427
+1645,Martinez Ltd,"Mcfarland, Brown and Zimmerman",1999212.53,2011-02-09,2021-01-26,0.238
+1646,"Bowers, Franco and Adkins",Baker PLC,8060168.85,2013-06-15,2022-08-08,0.306
+1647,Hebert-Washington,Ramirez-Phillips,3281810.33,2014-05-23,2022-02-06,0.026
+1648,Smith and Sons,Solis Group,2261900.8,2018-06-23,2021-02-24,0.928
+1649,May Group,Steele-Campbell,473865.66,2019-01-11,2020-06-16,0.137
+1650,Barajas-Faulkner,Woods-Rogers,6559643.59,2016-04-11,2020-08-26,0.308
+1651,Green-Johnson,Walsh-Stone,3676194.9,2012-07-26,2023-03-02,0.872
+1652,"Gonzalez, Browning and Hicks",Valentine Ltd,5652036.0,2014-08-29,2020-09-30,0.087
+1653,"Robbins, Lopez and Barrett",Norton-Willis,6616269.31,2012-05-22,2023-04-18,0.521
+1654,Vaughn-Wood,Kelly-Barber,9580583.8,2013-04-16,2024-08-20,0.164
+1655,Foster Inc,Porter-Riley,4205807.35,2017-02-10,2020-04-23,0.407
+1656,Brown-Fowler,Morrow LLC,7981314.42,2014-08-11,2024-02-19,0.306
+1657,Browning-Todd,Porter LLC,5961654.7,2018-11-03,2019-05-25,0.06
+1658,"Johnson, Johnson and Sullivan","Powell, White and Jones",7893830.66,2013-04-30,2022-09-11,0.821
+1659,George-Turner,Mitchell Ltd,1016533.06,2014-04-08,2020-05-03,0.859
+1660,Rogers-Mata,"Velez, Vargas and Walker",7243926.65,2015-04-17,2021-07-17,0.238
+1661,Parker-Parker,Lucas-Powell,8153121.71,2018-06-21,2019-10-04,0.999
+1662,Christian LLC,Barr-Mayer,8373435.38,2015-06-01,2021-12-27,0.186
+1663,"Haynes, Simmons and Williams",Hernandez PLC,1942858.12,2012-12-09,2023-03-31,0.226
+1664,Williams-Benson,"Ibarra, Kaiser and Thompson",8616569.25,2015-11-20,2023-09-07,0.724
+1665,Rogers-Spencer,White Ltd,625945.82,2016-08-07,2024-09-09,0.262
+1666,"Walker, Gomez and Johnson",Sullivan Inc,5396617.79,2011-12-28,2023-03-03,0.436
+1667,Warner-Green,Webb-Scott,9598714.57,2015-07-10,2019-06-13,0.733
+1668,"Mora, Holt and Espinoza",Miller and Sons,6482073.99,2013-12-14,2022-01-17,0.975
+1669,"Graves, Bowman and Harmon","Powell, Duran and Carney",7039079.32,2011-08-24,2023-12-03,0.957
+1670,Robinson Inc,"Sullivan, Carlson and Hodges",7747454.6,2017-11-20,2023-09-22,0.264
+1671,Rodriguez and Sons,Romero-Turner,4319054.27,2012-12-02,2019-08-29,0.207
+1672,"Miller, Jenkins and Murphy","Maxwell, Olson and Weeks",6970849.75,2012-03-27,2024-04-12,0.606
+1673,Ramirez-Armstrong,"Walker, Dean and Shannon",6174582.48,2016-05-13,2020-09-16,0.354
+1674,Franklin Group,Santos-Jenkins,2497736.88,2018-11-01,2022-06-09,0.284
+1675,West PLC,"Garrison, Rosales and Becker",1048240.12,2015-07-09,2022-07-01,0.353
+1676,"Lee, Mcclure and Henry",Luna-Hoover,1165117.29,2015-12-13,2024-06-07,0.971
+1677,Alexander and Sons,"Spence, Fox and Burgess",6674048.9,2013-12-03,2024-05-12,0.27
+1678,Black-Phelps,"Porter, Martinez and Fuentes",7571731.73,2015-10-11,2023-06-27,0.426
+1679,Edwards PLC,"Keith, Mack and Houston",3548868.47,2013-11-21,2022-10-29,0.797
+1680,"Spencer, Wolfe and Wang",Cunningham-Jimenez,6617778.37,2018-09-14,2024-03-25,0.105
+1681,Smith-Boyd,Wilson-Huff,7407246.29,2016-10-15,2023-10-16,0.93
+1682,Miller-Kelly,Aguilar Inc,5206743.24,2013-12-17,2020-03-14,0.556
+1683,Gibson LLC,Allen-Mccarty,9583687.51,2011-08-02,2022-06-26,0.352
+1684,Wilcox-Paul,Jones-Oconnor,8352771.19,2013-03-04,2023-08-18,0.913
+1685,"Hawkins, Tanner and Frey",Davis-Day,1551704.37,2018-11-14,2023-02-21,0.692
+1686,"Cisneros, Logan and Wilson","Gutierrez, Barr and Branch",1802166.89,2014-06-14,2020-03-21,0.019
+1687,"Bartlett, Harmon and Webb",Austin-Joseph,3700852.45,2013-06-15,2020-12-07,0.917
+1688,"Johnson, Day and Phillips",Ochoa PLC,2538801.15,2011-02-15,2024-10-03,0.86
+1689,"Wallace, Parker and Mendoza",Wilson-Boyd,3352649.73,2015-01-02,2019-07-02,0.383
+1690,Hall-Parks,Rodriguez-Rodriguez,8644484.81,2018-07-25,2020-01-24,0.499
+1691,"Hunter, Fleming and Mckay",Norman-Torres,5733327.47,2016-06-30,2019-10-02,0.161
+1692,Hernandez Inc,"Nguyen, Edwards and Alvarez",4172555.23,2015-06-23,2019-08-08,0.907
+1693,Gill-Boyer,"Paul, Hill and Davis",5998476.48,2012-10-09,2024-04-07,0.888
+1694,Simmons-Morales,Garcia Group,2268532.65,2015-06-01,2019-10-03,0.411
+1695,Thomas-Hill,"Mcgee, Nguyen and Carpenter",2098019.98,2011-11-20,2022-01-17,0.533
+1696,"Fox, Hendrix and Johnson",David Group,2081106.23,2012-09-02,2019-04-23,0.359
+1697,Cunningham Group,Benitez and Sons,3635512.0,2018-06-13,2019-09-16,0.477
+1698,"Hines, Wilson and Burgess",Williams-Perkins,4991615.81,2012-09-19,2022-11-28,0.683
+1699,Rasmussen and Sons,Hood-Barnes,1621921.74,2016-03-11,2019-06-30,0.792
+1700,Wilson Inc,Oneal-Long,8830103.66,2016-05-12,2019-09-12,0.705
+1701,"Schultz, Jordan and Anderson","Ward, Barron and Atkins",8763320.45,2018-08-16,2019-05-03,0.11
+1702,Curtis and Sons,Hayden Group,4033570.08,2011-09-03,2021-09-09,0.677
+1703,Cole Inc,Vasquez LLC,7027819.87,2014-04-23,2024-07-23,0.429
+1704,"Murphy, Moran and Williams",Castaneda-Richardson,112624.53,2018-03-24,2023-04-27,0.183
+1705,Park and Sons,Johnson-Ritter,3113779.23,2012-10-08,2023-11-02,0.691
+1706,"May, Woods and Nielsen","Noble, Carter and Simpson",871445.93,2011-05-21,2022-11-15,0.57
+1707,Nichols-Williams,Herman and Sons,3197130.42,2015-01-06,2020-06-23,0.64
+1708,Maxwell Inc,Howell-Brown,4585364.84,2014-11-17,2021-12-20,0.206
+1709,Ramirez-Murray,"Sims, Pope and Bennett",9613825.65,2012-03-11,2022-09-20,0.209
+1710,Russell and Sons,Maynard-Chaney,1047820.27,2015-02-20,2023-09-08,0.678
+1711,Whitehead Group,Wiley-Cruz,5546091.5,2017-12-12,2023-05-21,0.845
+1712,Davis PLC,"Medina, Davis and Banks",1926042.75,2015-04-25,2019-10-22,0.258
+1713,Huynh-Jacobson,Fox Inc,5906770.25,2013-12-24,2024-04-11,0.567
+1714,White and Sons,"Diaz, Lucas and Gomez",624336.28,2011-02-26,2022-03-21,0.468
+1715,Harris LLC,Guerrero and Sons,4327518.2,2011-06-10,2024-05-09,0.487
+1716,Hammond-Hicks,Gibson-Peters,6343699.16,2011-11-23,2024-04-23,0.331
+1717,Li Inc,"Hebert, Hill and Butler",8842347.84,2012-06-13,2021-12-26,0.437
+1718,Moore and Sons,"Hicks, Mack and Fuentes",6463133.86,2014-08-22,2020-12-29,0.596
+1719,Barber Group,Kelly Inc,1688117.92,2014-10-29,2023-01-14,0.496
+1720,Cook-Williams,Smith PLC,4055088.07,2016-08-04,2020-06-21,0.862
+1721,Ford and Sons,"Wood, White and Conway",9455674.12,2015-04-26,2024-04-17,0.111
+1722,Campbell-Hicks,Sharp and Sons,8287050.48,2014-12-17,2023-05-16,0.391
+1723,Mccarthy Inc,Stout-Nelson,7376806.9,2013-02-24,2023-05-09,0.371
+1724,Rivera-Reed,Alexander PLC,1293776.84,2013-01-18,2023-04-06,0.488
+1725,"James, Garcia and Sharp",Richardson Inc,9709907.5,2015-08-04,2023-11-12,0.964
+1726,Howard Ltd,"Armstrong, Mercado and Martinez",8797062.75,2013-12-03,2024-08-22,0.986
+1727,"Lynn, Cox and Bennett",Holloway-Miller,8762525.09,2016-04-03,2021-10-27,0.732
+1728,Obrien-Smith,Farrell-Marquez,4188388.06,2018-07-26,2019-09-04,0.667
+1729,Ramirez-Hall,"Jones, Shepard and Ochoa",6846750.14,2016-09-03,2020-09-27,0.968
+1730,"Dalton, Gomez and Harding","Smith, Munoz and Mccoy",9943034.79,2019-03-02,2023-04-21,0.587
+1731,Adams-Paul,Knight LLC,5062833.66,2017-01-04,2024-04-23,0.422
+1732,Lee LLC,Hall Group,4960024.99,2015-03-13,2020-01-19,0.45
+1733,Harris Ltd,Barnes and Sons,5526670.28,2015-05-07,2023-01-15,0.093
+1734,"Mendez, Martinez and Johnson",Hunter and Sons,6709618.44,2012-03-04,2024-02-05,0.129
+1735,Montoya Group,"Dominguez, Davis and Conner",5993003.62,2018-06-27,2020-10-02,0.919
+1736,Black-Bell,Allen-Wade,7154100.86,2011-03-23,2023-06-24,0.4
+1737,Reid Ltd,Lambert-Patterson,6645330.38,2014-02-06,2022-09-17,0.48
+1738,"Roberson, Scott and Hopkins","Robbins, Fowler and Wood",1387932.33,2018-08-24,2020-10-21,0.092
+1739,Bernard-Griffith,Wise Ltd,3933884.01,2019-04-08,2021-04-14,0.692
+1740,Barrera Ltd,"Mcmillan, Bailey and Flores",9305921.76,2014-07-26,2020-10-04,0.25
+1741,"Foley, Black and Banks",Wood LLC,6981131.93,2018-04-01,2020-11-23,0.085
+1742,Smith-Smith,Taylor Inc,1277289.95,2012-04-17,2020-07-31,0.508
+1743,Peterson-Howard,Wagner-Chandler,4701957.95,2017-02-28,2023-01-30,0.992
+1744,Lee Ltd,"Mcmahon, Kelly and Brooks",9054125.66,2015-01-22,2019-08-05,0.23
+1745,Grant PLC,"Lewis, Adams and Walker",1386549.05,2017-03-02,2019-09-03,0.981
+1746,Jackson-Branch,"Benjamin, Murphy and Jones",9989011.06,2013-08-23,2019-08-27,0.724
+1747,Morris PLC,Williams-Stewart,270092.53,2012-10-30,2022-09-09,0.279
+1748,"Wells, Jensen and Morales",Wagner-Phillips,9276083.7,2014-04-15,2023-07-09,0.333
+1749,Pearson-Pratt,Aguirre-Good,5404359.86,2014-10-13,2019-05-07,0.862
+1750,"Farley, Schneider and Lin","Espinoza, Nichols and Duncan",8456247.17,2017-05-27,2022-07-05,0.982
+1751,Lara and Sons,"Whitney, Mckee and Schmitt",3901253.01,2013-11-23,2021-07-21,0.445
+1752,"Holmes, Stuart and Smith",Boone-Young,3573282.62,2019-03-22,2021-04-12,0.167
+1753,Soto LLC,"Wise, Hull and Savage",9313105.24,2014-10-21,2023-07-01,0.649
+1754,"Wilson, Martin and Flores","Gardner, Anthony and Garrison",6596981.92,2018-06-30,2022-07-08,0.349
+1755,Miller Ltd,"Andrews, Small and Johnson",5658324.53,2018-09-11,2022-03-22,0.122
+1756,Smith LLC,Williams-Proctor,905561.56,2013-06-17,2024-05-13,0.344
+1757,"Boyer, Villa and Sanchez",Nelson-Nelson,9723021.46,2015-05-14,2019-09-01,0.236
+1758,Alvarado-Foster,Marshall-Watkins,2284681.6,2017-12-20,2022-03-18,0.253
+1759,Martinez-Lopez,"Waters, Mcintosh and Roy",1395053.07,2017-10-05,2023-12-08,0.886
+1760,Floyd-Dixon,"Rowe, Rubio and Johnson",6283035.04,2019-03-23,2023-04-20,0.173
+1761,"Gibbs, Moreno and Jones","Martin, Rogers and Osborne",5772673.46,2012-03-01,2023-07-31,0.54
+1762,"Cooper, Garcia and Moore",Sanchez PLC,4820386.5,2012-12-26,2022-02-28,0.85
+1763,Roberts-Schroeder,"Carrillo, Bell and Smith",2728851.98,2017-02-12,2023-03-20,0.704
+1764,Barton Ltd,Beck-Garrett,1929618.0,2017-10-09,2021-05-24,0.243
+1765,Lopez Inc,Patterson-Anderson,1288551.91,2018-10-29,2020-05-03,0.481
+1766,"Short, Conner and Stuart","Monroe, Meyer and Salinas",1631762.76,2012-05-03,2021-12-19,0.564
+1767,"Martinez, Paul and Price",Burton Inc,1655140.31,2014-10-04,2020-03-03,0.736
+1768,"Chavez, Weaver and Williams",Carpenter-Nichols,5505402.76,2018-03-11,2019-05-09,0.622
+1769,"Gutierrez, Bailey and Mays",Summers and Sons,5865888.65,2015-12-15,2022-02-02,0.042
+1770,Morgan Inc,Daniels-Williams,8622578.95,2014-03-26,2024-03-18,0.32
+1771,Smith-Bruce,Shannon and Sons,5715250.01,2013-01-31,2021-01-22,0.153
+1772,Hansen Ltd,"Wilson, Stokes and Atkins",5222070.51,2015-11-03,2023-10-20,0.586
+1773,Davis-Alexander,"Ho, Collins and Smith",6622860.45,2019-02-28,2022-07-26,0.905
+1774,"Le, Rowe and Harrington",Hall-Johnson,5941431.82,2014-07-27,2020-11-30,0.377
+1775,Lewis Group,Wolfe-Williams,9785370.91,2012-04-28,2023-12-18,0.209
+1776,"Lee, Velez and Wood","Mendez, Sexton and Gilbert",7603692.95,2015-05-17,2022-03-05,0.252
+1777,"Wallace, Banks and Garner",Hernandez Ltd,3964011.74,2016-06-02,2023-10-20,0.375
+1778,Jones-Maddox,Ruiz and Sons,1377602.65,2018-05-20,2024-02-28,0.793
+1779,Smith-Clay,Pierce-Moore,7873335.65,2016-10-10,2023-05-01,0.589
+1780,Porter-Reyes,"Padilla, Tanner and Adams",410118.06,2014-09-30,2022-11-21,0.896
+1781,Hensley-Cox,"Thomas, Jones and Marshall",9240800.16,2018-01-10,2022-04-05,0.829
+1782,Mcguire and Sons,"Morris, Roberts and Pierce",6019726.0,2018-11-12,2021-06-25,0.614
+1783,Wilcox PLC,Mitchell Inc,6940747.92,2013-12-16,2023-07-02,0.201
+1784,"Myers, Barnes and Solomon","Peters, Ferguson and Rose",6362030.8,2017-02-03,2020-02-21,0.155
+1785,Wu-Stone,Watson Group,4212200.42,2016-12-08,2020-09-28,0.159
+1786,Cunningham Group,Roberts PLC,4975313.24,2015-08-28,2022-06-05,0.988
+1787,"Scott, Moore and Mueller","Alvarez, Wilson and Riley",373582.23,2016-04-18,2019-07-17,0.609
+1788,Knight-Lee,West PLC,5018179.65,2018-12-09,2024-03-03,0.704
+1789,Chapman-Williams,"Kline, Schwartz and Graham",9176839.08,2015-01-26,2022-12-24,0.204
+1790,Robinson-Vasquez,Harris-Ellison,1906211.52,2013-09-11,2020-11-11,0.06
+1791,"Hartman, Ortiz and Singleton",Morgan and Sons,8391960.34,2018-01-09,2023-10-31,0.77
+1792,Smith Inc,Garcia PLC,5166244.88,2014-01-09,2019-05-12,0.992
+1793,Harrington and Sons,Phillips-Simpson,6279868.02,2015-02-28,2022-12-08,0.759
+1794,Guerrero Group,Marshall-Thompson,5514811.4,2018-07-13,2023-06-18,0.844
+1795,Dixon-Tucker,"Mccarty, Jenkins and Smith",1244193.1,2012-04-18,2023-03-31,0.108
+1796,Stone-Wright,Peters-Heath,2264481.36,2018-01-19,2023-03-31,0.41
+1797,Smith-Garcia,Robinson-Pearson,2724596.9,2015-07-29,2019-11-04,0.078
+1798,Monroe LLC,Ward-Mitchell,5156878.56,2016-09-07,2021-02-08,0.879
+1799,Brown LLC,Taylor-Diaz,2591097.64,2013-11-25,2023-02-10,0.558
+1800,Sandoval-Hines,Johnson-Golden,2069198.64,2017-11-21,2020-12-22,0.061
+1801,Ramirez PLC,Nelson-Lee,8622994.92,2012-01-05,2024-09-27,0.541
+1802,Davenport PLC,Beck-Solis,5088910.89,2018-09-04,2022-07-28,0.111
+1803,"Taylor, Mosley and Lyons",Knox-Lopez,7586999.38,2016-05-12,2022-09-16,0.293
+1804,Miller LLC,Simpson Inc,7802081.22,2016-05-26,2023-10-17,0.929
+1805,"Payne, Wilson and Sheppard","Stone, Scott and Nguyen",2438969.92,2018-09-01,2022-01-22,0.852
+1806,"Montgomery, Castillo and Barrett","Braun, Lee and Oconnor",2721188.71,2011-12-31,2024-10-01,0.971
+1807,"Chambers, Burns and Fischer",Williams Group,6624489.62,2015-04-09,2019-12-05,0.452
+1808,"Ramirez, Lee and Miller",Griffith Ltd,5332765.03,2015-05-22,2024-09-01,0.63
+1809,"Johnson, Allen and Peterson","James, Rollins and Phillips",4461611.68,2017-02-05,2020-11-27,0.766
+1810,Boyd-Cohen,Barber and Sons,8672619.69,2011-07-19,2020-07-15,0.421
+1811,"Valentine, Greene and Castaneda",Whitehead Ltd,1575407.12,2015-11-15,2019-10-16,0.411
+1812,Harrison LLC,Schmidt-Pierce,657967.86,2016-10-02,2020-09-10,0.008
+1813,Thomas LLC,Nolan Ltd,2066832.16,2013-12-13,2024-06-25,0.371
+1814,Fritz-Bishop,Turner-Meyer,9285708.2,2011-01-30,2022-02-17,0.37
+1815,Parker-Johnson,"Moore, Hill and Irwin",4377117.44,2016-01-11,2020-08-14,0.646
+1816,Perkins-Wilson,Farley and Sons,4897229.06,2016-11-18,2019-07-25,0.907
+1817,Kennedy Inc,Ford Ltd,1303841.36,2011-06-11,2024-07-18,0.523
+1818,"Richard, Serrano and Romero",Ball Inc,2822010.06,2018-10-31,2022-09-07,0.708
+1819,"Jenkins, Martin and Bass",Garcia-Dean,3802587.02,2018-03-03,2020-07-28,0.086
+1820,"Ortega, Perkins and Lawrence",James-Graham,1022952.03,2014-12-23,2019-09-19,0.142
+1821,Wells-Booth,White-Young,9876296.01,2015-05-14,2020-01-07,0.344
+1822,Hurst-Bradley,"Robinson, Johnson and Stanley",8838274.24,2017-04-16,2020-04-05,0.899
+1823,"Parker, Bartlett and Thompson","Arnold, Rodriguez and Howard",194203.01,2015-05-28,2021-03-21,0.011
+1824,Estrada-Moon,Smith Group,5297247.87,2018-03-02,2024-09-05,0.663
+1825,Parks-Diaz,Jones-Blankenship,7579122.57,2011-05-05,2020-10-03,0.838
+1826,"Conway, Woods and Archer","Stewart, Fitzgerald and Jones",8527349.21,2018-05-18,2022-10-30,0.808
+1827,Lopez Group,Hunter Group,9869470.81,2011-07-19,2019-05-08,0.641
+1828,"Cole, Reed and Strickland",Smith-Moore,4037312.19,2018-01-04,2024-01-11,0.785
+1829,"Dixon, Stevens and Walker","Walker, Pennington and Mayer",1046065.15,2017-07-02,2023-05-21,0.399
+1830,Carney-Watkins,"Scott, Burton and Hernandez",3959517.48,2016-08-10,2023-07-31,0.131
+1831,Nguyen-Kane,Jennings and Sons,8203309.59,2015-02-07,2024-09-21,0.409
+1832,"Richards, Hill and Jones","Davis, Ochoa and Perez",2689327.38,2012-09-17,2023-08-16,0.511
+1833,Green Ltd,"Dillon, Bond and Sanchez",6620131.66,2014-04-11,2023-04-05,0.953
+1834,Lopez-Oliver,Morris and Sons,6091429.91,2014-12-23,2023-10-20,0.516
+1835,Cox and Sons,Mack-Clark,6756799.39,2011-08-22,2024-02-27,0.385
+1836,Miller-Cooper,Ellis-Martinez,2973568.45,2018-02-06,2020-02-21,0.668
+1837,Woodward-Campbell,Clark Inc,6503835.81,2018-06-12,2021-01-13,0.539
+1838,West Ltd,Rogers-Key,7378552.58,2016-04-13,2023-04-10,0.798
+1839,"Bush, Rios and Hill","Fox, Harris and Rodriguez",8489041.19,2016-11-17,2023-05-23,0.262
+1840,Wright-Rodriguez,Bartlett PLC,3303837.08,2017-09-21,2024-02-01,0.496
+1841,"Tucker, Fox and Smith",Watson-Brady,8247305.7,2011-03-25,2019-08-23,0.594
+1842,"Moore, Taylor and Berger",Flores PLC,4930885.54,2011-03-18,2020-09-25,0.166
+1843,Berg-Hays,Silva-Wilson,4504515.7,2014-07-26,2022-04-27,0.104
+1844,"Hicks, Banks and Chandler",Rios Group,5235286.93,2011-05-06,2024-05-18,0.401
+1845,Rios LLC,"Ramos, Jones and Lee",652040.72,2011-09-30,2022-06-29,0.933
+1846,Maynard PLC,Wilkinson-Dunlap,3982927.38,2017-08-31,2021-11-17,0.162
+1847,Fernandez-Adams,Jackson-Park,9291413.96,2011-07-08,2021-05-11,0.389
+1848,"Villanueva, Hunt and Armstrong","Skinner, Jarvis and Hill",7711283.82,2013-03-01,2021-12-17,0.063
+1849,"Schneider, Ramirez and Perry",Glover and Sons,7033557.7,2013-05-08,2024-03-24,0.923
+1850,Bishop-Stevenson,"Ross, Rangel and Delgado",7604093.27,2015-01-11,2021-07-17,0.368
+1851,Smith-Vasquez,Miranda-Sanders,1260842.35,2019-01-23,2024-01-21,0.156
+1852,Moss and Sons,"Snyder, Reyes and Anderson",4600333.52,2011-04-07,2024-05-01,0.046
+1853,Jones and Sons,"Moore, Perez and White",2397912.55,2016-01-13,2023-09-23,0.147
+1854,"Taylor, Thomas and Hill","Robinson, Robinson and Solis",2598635.79,2018-09-25,2023-12-17,0.698
+1855,Peterson-Gomez,Warner-Jordan,6425152.1,2015-09-17,2019-09-09,0.145
+1856,"Williams, Benson and Clark",Boone-Cruz,8424450.94,2013-08-20,2020-11-14,0.626
+1857,Moran-Robertson,"Hoffman, Gomez and Mckee",722562.93,2013-02-19,2019-07-19,0.752
+1858,Donovan-Thomas,"Bryant, Johnson and Ross",5840144.72,2013-02-16,2020-04-14,0.393
+1859,Hull LLC,Jimenez LLC,3534027.26,2018-06-30,2023-10-10,0.906
+1860,Dixon LLC,Caldwell-Jensen,5865704.08,2017-04-10,2020-10-23,0.811
+1861,White-Moran,"Clark, Atkinson and Phillips",5535258.05,2015-01-28,2021-02-19,0.415
+1862,Chen Group,Rogers Inc,4929165.86,2014-05-01,2024-06-18,0.221
+1863,Patel Group,"Hayes, Evans and Lambert",1084675.94,2014-06-27,2023-10-03,0.459
+1864,Bell and Sons,"Welch, Strong and Newton",8971990.05,2016-04-20,2020-12-05,0.678
+1865,Parker Inc,Dunn PLC,1132850.51,2011-05-19,2020-12-22,0.361
+1866,"Cline, Carroll and Bowman",Fowler and Sons,1757404.53,2015-03-11,2023-07-13,0.512
+1867,Guzman Group,Green and Sons,2866327.89,2015-12-26,2019-12-22,0.598
+1868,"Hayden, Wheeler and Navarro",Thomas-Stark,6281544.21,2017-02-16,2023-05-20,0.369
+1869,Lindsey-Jackson,"Collins, Lee and Webb",9750571.79,2014-09-21,2021-11-25,0.272
+1870,"Williams, Francis and Barry",Tucker Ltd,8305453.79,2013-12-13,2020-06-02,0.928
+1871,"Graham, Clay and Rice","Hall, Mejia and Huynh",8175697.18,2012-05-16,2023-05-15,0.189
+1872,Ibarra-Morrow,Singh-Roth,4343477.93,2014-08-03,2023-08-24,0.187
+1873,Perez PLC,Rodriguez-Morgan,3527663.41,2011-08-05,2023-05-20,0.123
+1874,York-Anderson,"Smith, Perry and Bell",3285717.55,2016-12-29,2023-07-16,0.667
+1875,"West, Mendoza and Thompson",Wang-Smith,4426575.46,2013-10-28,2021-04-29,0.947
+1876,"Martinez, Hardy and Norton",Smith Group,6327199.38,2012-06-19,2019-10-20,0.116
+1877,Wilcox-Soto,"Morris, Johnson and Romero",9200135.47,2015-05-24,2021-03-19,0.773
+1878,Jones-Hull,Spence-Valentine,7366661.06,2018-04-15,2019-05-07,0.111
+1879,Cisneros and Sons,"Jones, Diaz and Morris",7928138.16,2011-03-18,2021-12-14,0.414
+1880,Rollins-Christian,"Williams, Black and Romero",3057060.97,2013-12-04,2020-04-06,0.069
+1881,Arias Group,White-Miller,9997352.83,2012-12-29,2020-03-28,0.009
+1882,Townsend and Sons,"Boyd, Gomez and Davis",978462.94,2011-02-21,2023-02-12,0.089
+1883,Waters Group,"Anderson, Pineda and Robinson",9247216.14,2011-06-30,2024-04-03,0.623
+1884,Caldwell-Perez,Brady LLC,8330896.49,2018-01-09,2024-03-25,0.917
+1885,Hernandez-Wolfe,"Miller, Allen and Walker",7130552.36,2011-07-06,2020-05-20,0.432
+1886,"Pratt, Brooks and Chavez","Levy, Love and Stewart",6494734.3,2018-10-06,2021-08-27,0.654
+1887,Dougherty-Branch,Meadows Inc,6876074.05,2015-03-31,2023-03-20,0.269
+1888,"Floyd, West and Glass","Collins, Hernandez and Allen",1701026.52,2014-04-30,2022-09-07,0.973
+1889,Frazier and Sons,"Walton, Vega and Fields",8011827.74,2011-12-12,2023-11-24,0.095
+1890,"Shelton, Hickman and Johnson",Wolfe LLC,3172702.15,2015-10-26,2023-06-04,0.606
+1891,"Mayer, Joseph and Cantu",Ramos Group,5488022.62,2012-03-29,2024-07-21,0.261
+1892,"Bennett, Sheppard and Miller",Mclaughlin PLC,5973241.0,2013-12-03,2024-02-02,0.699
+1893,"Cohen, Green and Jones",Harper Inc,1799700.69,2012-06-18,2019-05-26,0.725
+1894,"Lee, Thompson and Berry","Peterson, Ramirez and Jenkins",4477006.7,2016-02-03,2021-06-01,0.512
+1895,Parker Inc,"Mack, Morales and Mcdowell",3829813.6,2016-11-15,2023-06-19,0.971
+1896,Cox Inc,Harrison-Ramos,8234786.0,2015-01-23,2022-08-01,0.285
+1897,Lam Group,Smith-Becker,8819276.11,2012-12-03,2020-07-06,0.993
+1898,Walls Inc,"Singh, Payne and Hernandez",3415803.11,2015-02-13,2023-05-15,0.207
+1899,"Marshall, Buchanan and Malone",Coleman-Johns,2970968.96,2017-03-29,2022-12-08,0.025
+1900,Lee-Juarez,Williams-Wang,2918363.6,2015-01-16,2023-01-17,0.619
+1901,Warner PLC,"Sheppard, Spencer and Duncan",5267110.79,2012-08-17,2020-09-20,0.697
+1902,Myers LLC,Dillon-Johnson,4626204.77,2015-11-16,2021-07-19,0.427
+1903,Ramirez-Jones,Odom Inc,6177014.77,2014-10-09,2020-03-23,0.905
+1904,"Brown, Shields and Cole",Ross Group,7524273.87,2011-10-18,2022-04-02,0.318
+1905,Jordan-Rodriguez,"Chan, Rogers and Smith",9369669.89,2011-10-27,2021-08-08,0.835
+1906,Thompson-Benson,Porter Inc,2400558.67,2014-08-17,2020-12-02,0.018
+1907,"Mcbride, Lowe and Mays","Pierce, Dunn and Zhang",4045834.81,2018-09-27,2022-02-28,0.351
+1908,"Arellano, Ayala and Robinson",Macias and Sons,5289608.56,2014-01-12,2020-09-07,0.451
+1909,Hicks Ltd,Armstrong Inc,1393896.18,2012-10-28,2023-02-17,0.077
+1910,Hernandez-Davis,Green LLC,3641332.86,2015-10-24,2019-11-22,0.995
+1911,"Goodwin, Daniels and Spencer",Sweeney and Sons,3286046.59,2016-06-19,2022-02-28,0.513
+1912,Newman-Valdez,Garrett PLC,6537827.19,2016-11-27,2022-04-16,0.862
+1913,Young-Elliott,French-Watson,3086078.82,2014-10-17,2023-05-30,0.136
+1914,Rodriguez Group,Cole Ltd,9562558.43,2015-12-22,2022-06-11,0.77
+1915,"Ortiz, Allen and Garcia",Kelley-Hart,8200906.62,2011-09-03,2023-06-07,0.734
+1916,"Hernandez, Lewis and Reese","Murphy, Davis and Lowe",4356166.91,2011-10-06,2021-12-16,0.846
+1917,Levy-Walker,Mcmahon LLC,8747778.8,2013-03-10,2023-06-04,0.5
+1918,Collins Inc,"Price, Campbell and Leonard",6878301.69,2018-07-01,2022-11-04,0.275
+1919,Navarro-Gilbert,Hall-Owens,8378797.97,2011-09-11,2019-11-15,0.856
+1920,Anderson-Rios,West LLC,7841621.93,2017-02-04,2024-09-01,0.366
+1921,Hale and Sons,Anthony LLC,6461976.67,2013-02-17,2022-09-14,0.55
+1922,"Ramos, Benson and Gardner","Walker, Price and Lin",5612127.61,2017-12-25,2021-10-02,0.459
+1923,Henderson LLC,Mullins Inc,9443351.98,2014-05-21,2021-12-04,0.075
+1924,"Davis, Reed and Kidd",Bennett Group,6274344.21,2017-07-25,2023-09-24,0.019
+1925,Dixon-Wilkinson,Nguyen-Doyle,9000515.46,2011-10-10,2020-03-09,0.077
+1926,Torres-Hawkins,"Schultz, Lopez and Gonzales",4328292.93,2011-03-25,2024-07-18,0.144
+1927,"Morris, Hayden and David",Crane PLC,898946.41,2014-03-18,2022-03-11,0.563
+1928,Williams-Snyder,Robinson PLC,3407347.57,2018-04-02,2021-08-30,0.945
+1929,"Beard, Glenn and Butler",Hansen-Phillips,5751044.69,2013-09-06,2021-06-10,0.113
+1930,Patterson Ltd,Olson and Sons,7979826.44,2017-05-09,2021-03-24,0.617
+1931,"Haas, Larson and Hernandez","Valenzuela, Richard and Parker",5287154.87,2017-01-26,2020-12-04,0.554
+1932,Krause Group,"Booker, Smith and Brennan",8393046.99,2013-09-01,2020-05-03,0.471
+1933,George-Byrd,"Gutierrez, Taylor and Hester",3878180.54,2014-09-10,2022-03-13,0.487
+1934,Graham-Lowe,"Hernandez, Sherman and Nelson",1082537.18,2012-09-20,2021-10-11,0.446
+1935,Grant-Miller,Maxwell-Vasquez,1683295.07,2014-07-29,2019-10-03,0.654
+1936,Nguyen Inc,Rogers Ltd,2727276.8,2017-02-23,2023-09-03,0.584
+1937,Avery-Hicks,Oneill Inc,5178331.81,2016-12-22,2024-06-16,0.431
+1938,Larson Group,"Rollins, Bell and Meadows",6277810.87,2011-12-05,2019-06-07,0.534
+1939,"Young, Wood and Boyd",Hernandez Inc,857499.88,2018-03-02,2020-11-13,0.983
+1940,Taylor Group,Clark-Gonzales,2018955.31,2011-05-19,2021-01-16,0.625
+1941,Norris PLC,Williams-Miller,1282345.85,2017-02-02,2020-08-28,0.154
+1942,Hansen LLC,Hines-Stewart,5227439.55,2019-02-21,2023-06-09,0.531
+1943,"Kline, Thomas and Johnson","Jensen, Baker and Nguyen",6176865.26,2018-09-28,2024-04-24,0.474
+1944,Moreno-Perez,"Mason, Watson and Martin",3787442.83,2017-01-11,2022-08-26,0.133
+1945,"Fox, Glenn and Pittman",Rivera-Chavez,1355584.16,2014-12-05,2024-05-03,0.076
+1946,Dalton and Sons,Barker-Martin,8804821.1,2018-09-15,2019-09-06,0.612
+1947,Powers-Obrien,Smith Ltd,2046268.45,2019-01-19,2021-02-24,0.026
+1948,Blake-Chavez,Gardner-Butler,8324145.92,2012-11-22,2019-05-15,0.885
+1949,"Mosley, Davis and Jackson","White, Richardson and Gomez",994682.21,2014-01-31,2022-08-21,0.105
+1950,"Perez, Williams and Huff","Moore, Coleman and Ayers",4549635.97,2014-04-06,2022-10-15,0.754
+1951,"Wilson, Hart and Dawson",Williams Inc,2418244.33,2016-08-07,2023-05-08,0.051
+1952,Lindsey Inc,Vega and Sons,3633390.89,2014-07-30,2021-02-28,0.522
+1953,Acosta Inc,Alexander-White,5796618.14,2018-12-08,2023-03-22,0.069
+1954,"Lucero, Adams and Davis",Davis LLC,4438755.97,2012-05-15,2022-06-19,0.249
+1955,Weaver-Peterson,Watson-Young,1449027.05,2015-04-02,2020-10-18,0.586
+1956,Williams-Mays,Barr Ltd,1603398.23,2012-04-20,2022-09-08,0.743
+1957,"Rocha, Shepard and Brown",Carpenter PLC,3471858.99,2016-10-06,2021-08-31,0.751
+1958,"Jones, Jarvis and Bennett",Yates-Long,9323928.08,2014-11-11,2024-09-07,0.68
+1959,Pierce-Snyder,"Conway, Mccarthy and Clark",6928690.37,2016-07-19,2020-04-27,0.45
+1960,"Johnson, Bryant and Campbell",Garcia Group,5549750.21,2016-06-12,2021-11-26,0.14
+1961,"Lopez, Boone and Oneal",Perez-Carter,5642812.29,2015-07-17,2021-04-05,0.859
+1962,Taylor-Peterson,Weaver-Richardson,7280551.65,2014-06-05,2021-06-24,0.525
+1963,"Williamson, Hampton and Curtis","Johnson, Webster and Stewart",2098980.35,2014-03-19,2022-07-18,0.709
+1964,"Anderson, Underwood and Barnes","Brandt, Jones and Stewart",4396641.03,2016-09-11,2020-04-11,0.876
+1965,"Holmes, Berger and Horton",Hart LLC,9865917.71,2013-10-30,2023-12-09,0.695
+1966,Sawyer-Gibson,"Smith, Smith and Werner",4477084.8,2018-09-17,2020-05-11,0.167
+1967,"Jimenez, Soto and Wade",Alexander-Cortez,642705.96,2016-06-05,2021-05-17,0.14
+1968,"Faulkner, Sullivan and Allen","Robinson, Tanner and Ray",9477004.71,2018-11-05,2022-05-24,0.779
+1969,Morrison-Page,Edwards Ltd,8363286.9,2013-01-02,2020-05-13,0.93
+1970,Wilson-Rowe,Mejia-Daniel,9438379.49,2012-10-16,2022-02-19,0.277
+1971,Taylor PLC,Gutierrez-Thompson,6442072.78,2016-05-05,2022-10-30,0.848
+1972,Hampton-Duke,Fields Inc,8111886.02,2018-09-18,2024-07-02,0.783
+1973,"White, Smith and Whitney",Garcia-Griffin,8030429.72,2011-02-26,2023-05-17,0.133
+1974,"Keller, Miller and Nguyen","Arnold, Kaufman and Best",1148529.91,2014-07-04,2022-11-14,0.273
+1975,"Malone, Thompson and Nelson",Gallegos Inc,6445212.24,2019-04-01,2023-04-18,0.06
+1976,Williams Ltd,"Gibson, Mitchell and Stevenson",9830893.67,2012-07-06,2022-11-25,0.594
+1977,Jones-Obrien,Jarvis-Duke,1473490.37,2013-03-17,2024-08-10,0.659
+1978,"Monroe, Brewer and Craig",Tanner Group,6349960.31,2017-10-25,2019-12-24,0.171
+1979,Foley-Sullivan,Roberts-Watkins,6553214.0,2018-03-17,2023-03-24,0.051
+1980,Ward-Lindsey,Bender LLC,7653996.95,2014-04-05,2022-12-01,0.824
+1981,Gill LLC,Torres-Neal,335127.83,2012-12-18,2021-12-10,0.913
+1982,"Gutierrez, Woods and Garza",Meadows-Vaughn,8318798.89,2015-09-28,2023-12-13,0.184
+1983,Potts-Briggs,Mason Ltd,1384595.29,2014-11-27,2021-01-04,0.289
+1984,Rodriguez-Lopez,"Peterson, Jackson and Coffey",9455090.05,2016-06-12,2021-08-17,0.534
+1985,"Wilson, Briggs and Taylor",Clark PLC,7034480.42,2013-02-19,2023-01-24,0.105
+1986,"Owens, Stafford and Coleman","Bennett, Miller and Rocha",8730663.87,2017-10-22,2023-10-02,0.857
+1987,Tucker Inc,"Morris, Williamson and Cooper",7712664.82,2011-03-13,2022-10-09,0.564
+1988,"Long, Little and Perez",Contreras Group,9916787.92,2012-05-02,2023-05-15,0.559
+1989,Bond LLC,Rollins-Ortiz,3956489.45,2018-01-16,2020-11-20,0.873
+1990,Williams PLC,"Webb, Scott and Ramos",9904737.18,2011-10-25,2021-10-06,0.097
+1991,"Brooks, Wood and Stewart",Young and Sons,7539034.88,2012-05-07,2023-11-01,0.849
+1992,Wilson Group,Palmer-Mann,3583198.66,2014-01-28,2022-03-19,0.196
+1993,Cowan-Moore,Harris Ltd,3314538.1,2015-10-03,2023-11-21,0.416
+1994,Mayer-Larson,Knight and Sons,2738284.75,2012-06-17,2019-08-26,0.705
+1995,"Garcia, Scott and Miller",Miller Ltd,9193402.32,2016-07-29,2023-02-20,0.115
+1996,Leach-Barajas,"Contreras, Santana and Thomas",5536298.66,2015-05-16,2023-11-13,0.913
+1997,"Lozano, Boyd and Allen",Stanley-Roy,9018349.01,2017-11-07,2019-11-12,0.113
+1998,Taylor PLC,Bennett-Macias,6806550.11,2017-11-02,2019-06-12,0.817
+1999,"Bird, Hunter and Coleman","Rivera, Webb and Horton",4237370.31,2018-04-09,2022-05-23,0.657
+2000,Johnson Inc,"Smith, Russell and Miller",7054818.53,2016-05-17,2024-08-28,0.359

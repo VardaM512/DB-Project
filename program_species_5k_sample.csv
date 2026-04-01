@@ -1,0 +1,5001 @@
+program_id,species_id,impact_score,monitoring_frequency,intervention_type
+1810,29053,89.88,yearly,protection
+1863,29663,3.89,monthly,breeding
+736,20314,52.99,yearly,habitat restoration
+486,20094,57.43,quarterly,breeding
+640,18388,3.52,yearly,protection
+854,25095,81.84,yearly,protection
+205,28482,97.52,monthly,breeding
+1792,3239,54.75,quarterly,breeding
+1099,17359,73.77,quarterly,habitat restoration
+611,24847,27.15,monthly,breeding
+1827,4122,56.86,quarterly,habitat restoration
+647,4593,55.81,quarterly,protection
+1049,25462,45.87,monthly,protection
+547,22158,31.13,yearly,breeding
+331,9660,26.83,quarterly,protection
+42,22727,80.9,yearly,habitat restoration
+1369,8936,49.62,quarterly,habitat restoration
+68,12645,53.21,quarterly,habitat restoration
+222,19062,31.46,yearly,breeding
+305,7287,1.65,quarterly,breeding
+1914,10735,75.62,monthly,protection
+257,18708,0.86,monthly,protection
+1451,19685,73.72,yearly,habitat restoration
+55,7063,78.7,yearly,protection
+1971,12311,0.84,quarterly,protection
+1847,28047,73.43,yearly,protection
+1623,107,93.79,yearly,habitat restoration
+1867,11699,50.55,yearly,habitat restoration
+1584,24287,12.44,yearly,protection
+1630,28049,3.15,yearly,habitat restoration
+635,18193,51.46,quarterly,habitat restoration
+437,3389,3.43,monthly,protection
+627,1427,41.78,yearly,breeding
+366,8445,73.41,quarterly,breeding
+326,25294,50.59,monthly,habitat restoration
+500,21671,19.22,yearly,protection
+305,3876,50.4,quarterly,habitat restoration
+1776,4973,7.9,yearly,breeding
+1337,6354,28.37,yearly,breeding
+1587,335,45.49,monthly,protection
+1949,26692,46.97,yearly,breeding
+259,27190,84.74,yearly,breeding
+1078,19191,65.71,monthly,protection
+6,14461,39.89,quarterly,protection
+13,13327,27.58,monthly,habitat restoration
+1599,5776,10.64,monthly,breeding
+419,8894,46.38,yearly,habitat restoration
+159,21544,56.9,monthly,protection
+487,21088,41.06,monthly,breeding
+791,19559,28.53,yearly,habitat restoration
+342,14474,97.69,yearly,breeding
+1757,2044,64.12,yearly,habitat restoration
+1848,1377,87.51,yearly,protection
+941,6041,56.92,quarterly,habitat restoration
+1626,26203,0.71,monthly,habitat restoration
+1834,18405,8.35,monthly,habitat restoration
+147,16761,14.48,yearly,breeding
+1984,29558,56.7,yearly,protection
+1899,14592,93.45,monthly,habitat restoration
+1468,15376,68.17,monthly,habitat restoration
+86,18081,85.7,quarterly,protection
+692,24764,14.94,quarterly,habitat restoration
+183,26559,73.01,yearly,breeding
+995,18629,59.01,quarterly,protection
+1484,13655,55.25,quarterly,habitat restoration
+1523,8147,39.68,quarterly,habitat restoration
+84,7671,76.7,yearly,protection
+119,16727,81.77,quarterly,protection
+782,25780,55.13,yearly,protection
+1,7277,54.74,quarterly,breeding
+1740,7338,25.6,quarterly,habitat restoration
+1780,7331,79.64,quarterly,breeding
+687,11316,56.87,yearly,habitat restoration
+1229,28083,47.6,quarterly,breeding
+1117,4543,99.65,quarterly,protection
+136,23557,66.7,quarterly,protection
+286,4170,80.63,quarterly,breeding
+490,15541,20.95,monthly,habitat restoration
+229,19185,85.52,yearly,breeding
+1282,24150,11.91,quarterly,protection
+1531,7448,10.87,quarterly,protection
+939,9585,90.28,monthly,habitat restoration
+303,14627,39.13,monthly,protection
+1580,11780,79.9,yearly,habitat restoration
+1982,392,38.78,quarterly,breeding
+1353,10660,11.53,yearly,breeding
+796,9058,10.69,monthly,protection
+274,4298,85.14,monthly,habitat restoration
+1996,4843,63.6,yearly,breeding
+1362,8045,4.56,yearly,habitat restoration
+1944,22663,51.93,yearly,protection
+1355,19110,46.34,monthly,breeding
+320,28286,98.67,yearly,habitat restoration
+1579,28022,7.21,yearly,protection
+587,26485,20.2,monthly,protection
+1789,3374,55.77,monthly,protection
+236,15055,78.23,monthly,breeding
+1561,9413,81.14,yearly,breeding
+1198,16116,16.19,monthly,breeding
+492,17385,10.4,monthly,protection
+514,21722,9.49,monthly,protection
+1485,2880,90.68,quarterly,habitat restoration
+563,22482,48.11,monthly,breeding
+595,10766,72.71,yearly,protection
+726,20982,23.61,yearly,protection
+1368,25153,68.59,monthly,breeding
+602,14653,80.82,yearly,habitat restoration
+1364,13472,60.4,yearly,habitat restoration
+271,7707,34.37,monthly,protection
+1368,19347,17.6,yearly,protection
+1417,8858,34.88,quarterly,protection
+1094,17350,10.7,yearly,breeding
+571,18517,90.29,yearly,habitat restoration
+1415,1140,72.1,yearly,habitat restoration
+927,24350,70.2,yearly,breeding
+1596,14396,45.59,yearly,habitat restoration
+1555,29595,75.83,monthly,breeding
+630,19986,66.89,monthly,habitat restoration
+631,27470,63.95,yearly,habitat restoration
+1044,19531,49.17,monthly,protection
+372,14771,12.72,monthly,breeding
+1410,21213,89.9,quarterly,habitat restoration
+448,26916,80.86,quarterly,breeding
+1572,16908,72.17,monthly,habitat restoration
+1442,3487,37.84,quarterly,breeding
+1636,12145,73.83,monthly,protection
+1298,8539,96.55,monthly,habitat restoration
+274,622,41.28,monthly,protection
+790,19304,98.98,monthly,habitat restoration
+460,6270,64.04,yearly,protection
+1717,14341,52.02,yearly,breeding
+138,21912,87.4,monthly,breeding
+1720,26378,11.21,quarterly,breeding
+184,10114,33.47,quarterly,breeding
+581,11972,88.07,quarterly,protection
+1680,10842,38.5,yearly,protection
+173,22234,53.98,quarterly,habitat restoration
+870,24335,22.07,quarterly,breeding
+1435,1112,65.23,yearly,breeding
+750,13803,70.95,monthly,breeding
+194,20061,45.81,yearly,protection
+1712,24154,84.42,monthly,protection
+367,18487,70.92,monthly,habitat restoration
+386,4119,98.8,quarterly,breeding
+1600,23182,29.08,quarterly,habitat restoration
+21,24637,67.17,yearly,habitat restoration
+543,25322,27.68,monthly,protection
+987,1801,38.15,monthly,breeding
+1955,2218,33.5,quarterly,protection
+865,10109,25.91,yearly,habitat restoration
+186,8931,17.59,quarterly,protection
+1835,21469,94.32,yearly,breeding
+838,7021,1.42,monthly,habitat restoration
+512,4095,94.21,quarterly,breeding
+727,1093,77.24,yearly,breeding
+1134,14790,51.61,yearly,protection
+719,7106,41.7,yearly,habitat restoration
+1228,28113,10.78,monthly,habitat restoration
+781,19468,50.77,quarterly,protection
+854,4744,88.67,yearly,breeding
+939,22275,13.36,quarterly,protection
+309,4822,56.77,yearly,protection
+793,27051,45.19,quarterly,breeding
+1461,14550,54.91,quarterly,breeding
+114,20320,3.48,monthly,habitat restoration
+1072,10750,37.06,quarterly,habitat restoration
+702,13167,8.62,monthly,habitat restoration
+252,28708,47.54,quarterly,breeding
+1223,23293,86.47,yearly,breeding
+1625,11478,99.95,monthly,protection
+369,11238,81.75,quarterly,protection
+351,10250,22.47,yearly,protection
+533,18171,82.04,quarterly,habitat restoration
+1375,11409,97.26,yearly,habitat restoration
+300,7216,92.28,quarterly,breeding
+906,19400,24.71,yearly,breeding
+1781,1153,12.23,monthly,protection
+415,6692,82.45,quarterly,habitat restoration
+174,7010,36.5,quarterly,habitat restoration
+359,25847,62.48,monthly,breeding
+1161,3494,58.6,monthly,protection
+611,27694,73.79,yearly,protection
+385,1198,26.65,yearly,breeding
+1177,15114,48.94,quarterly,breeding
+1507,8602,4.15,yearly,habitat restoration
+340,19943,25.11,quarterly,protection
+827,18492,32.0,yearly,habitat restoration
+1612,27070,75.05,quarterly,habitat restoration
+891,21075,16.79,yearly,habitat restoration
+1775,1939,97.02,yearly,breeding
+291,14020,80.81,quarterly,protection
+508,4941,43.33,yearly,habitat restoration
+76,15436,10.96,quarterly,habitat restoration
+1015,19359,47.16,monthly,habitat restoration
+1526,23382,84.08,yearly,habitat restoration
+1699,22039,76.66,yearly,habitat restoration
+986,27074,65.54,yearly,habitat restoration
+605,4911,97.25,monthly,habitat restoration
+267,15402,77.34,quarterly,breeding
+1224,22515,85.18,yearly,habitat restoration
+1816,25803,61.0,quarterly,habitat restoration
+1533,21404,91.24,yearly,habitat restoration
+677,2435,78.64,quarterly,protection
+750,8625,96.99,monthly,habitat restoration
+1391,19522,99.48,quarterly,protection
+232,20361,78.36,monthly,habitat restoration
+221,20402,71.81,yearly,habitat restoration
+1604,11144,91.09,yearly,breeding
+1310,23018,64.46,monthly,habitat restoration
+826,16726,18.92,yearly,breeding
+1630,28494,92.11,monthly,habitat restoration
+1445,16260,20.53,monthly,protection
+1367,20302,60.54,monthly,habitat restoration
+726,9971,8.64,yearly,breeding
+1483,3498,55.3,yearly,breeding
+1555,9936,21.74,yearly,protection
+30,9348,97.36,monthly,habitat restoration
+1016,20597,88.4,quarterly,breeding
+580,25901,24.98,yearly,protection
+1,21971,72.32,yearly,habitat restoration
+749,2244,10.92,yearly,habitat restoration
+1404,19477,72.55,monthly,habitat restoration
+1475,13266,41.68,quarterly,breeding
+665,4462,99.02,quarterly,habitat restoration
+273,27457,9.71,yearly,habitat restoration
+1273,26122,54.02,quarterly,breeding
+924,12668,65.02,monthly,breeding
+598,14729,21.6,yearly,habitat restoration
+912,12530,44.76,yearly,protection
+1512,2400,76.77,yearly,protection
+328,14145,65.69,monthly,protection
+1298,19251,39.02,quarterly,habitat restoration
+1626,8575,99.68,monthly,protection
+665,21087,63.67,quarterly,habitat restoration
+152,18888,89.39,yearly,protection
+8,671,99.62,monthly,breeding
+591,6657,54.65,yearly,habitat restoration
+882,5777,31.74,quarterly,habitat restoration
+1247,25868,6.65,yearly,protection
+433,16691,35.3,monthly,protection
+1469,13342,75.2,monthly,habitat restoration
+919,4177,23.43,monthly,habitat restoration
+1947,19057,99.96,quarterly,breeding
+1313,14109,77.97,monthly,breeding
+1511,28958,60.15,monthly,habitat restoration
+581,7324,77.35,yearly,breeding
+1794,9307,21.22,yearly,habitat restoration
+1984,28755,6.38,yearly,breeding
+384,19094,45.33,quarterly,protection
+1524,25585,82.41,quarterly,breeding
+1057,18590,50.7,yearly,protection
+542,292,14.01,quarterly,breeding
+1924,16087,81.41,monthly,breeding
+612,7701,4.41,yearly,breeding
+1093,13952,11.66,yearly,protection
+290,7348,24.39,quarterly,protection
+1417,7494,38.59,quarterly,breeding
+281,20971,18.08,quarterly,breeding
+125,11043,61.7,quarterly,breeding
+1373,24045,63.51,yearly,breeding
+1893,3723,12.99,yearly,breeding
+1537,2459,29.62,quarterly,breeding
+1461,15127,98.86,quarterly,habitat restoration
+1228,5723,12.94,monthly,breeding
+291,24562,81.96,yearly,habitat restoration
+1237,10321,45.59,yearly,habitat restoration
+1955,8221,91.04,yearly,protection
+1411,27937,24.53,quarterly,breeding
+1493,7166,45.75,yearly,breeding
+196,11690,89.48,monthly,habitat restoration
+1457,196,51.68,quarterly,habitat restoration
+815,12417,83.07,quarterly,habitat restoration
+1417,5827,19.75,monthly,breeding
+1081,17546,28.28,yearly,breeding
+169,3090,20.18,yearly,habitat restoration
+625,6598,44.38,yearly,habitat restoration
+758,16808,51.03,yearly,breeding
+1971,14500,86.9,monthly,breeding
+749,15780,82.78,monthly,breeding
+1942,23367,82.76,quarterly,protection
+56,22600,26.02,monthly,protection
+734,13461,35.44,quarterly,habitat restoration
+1029,29881,71.5,yearly,breeding
+608,8166,23.74,quarterly,habitat restoration
+757,7290,71.58,quarterly,habitat restoration
+1055,12702,62.87,quarterly,habitat restoration
+1614,13569,54.35,yearly,habitat restoration
+1544,22603,27.94,quarterly,habitat restoration
+1142,28517,76.99,yearly,breeding
+1527,2709,85.81,yearly,protection
+13,5253,12.15,quarterly,habitat restoration
+49,5069,68.07,yearly,protection
+1727,9176,30.95,quarterly,protection
+656,11323,25.33,yearly,habitat restoration
+784,22042,55.2,quarterly,protection
+98,8527,9.72,quarterly,habitat restoration
+435,14465,24.31,quarterly,habitat restoration
+423,16474,83.03,monthly,breeding
+1172,21514,31.56,yearly,habitat restoration
+729,24821,79.43,quarterly,protection
+1591,28250,98.16,yearly,habitat restoration
+1285,7491,15.76,monthly,protection
+446,15250,30.31,quarterly,breeding
+412,23777,26.1,yearly,habitat restoration
+423,19870,68.45,quarterly,habitat restoration
+722,17180,28.38,monthly,breeding
+1557,15258,87.23,monthly,protection
+1843,2602,21.88,quarterly,protection
+702,29602,43.83,monthly,breeding
+974,22592,62.26,yearly,protection
+452,10232,94.47,monthly,habitat restoration
+273,22698,69.29,quarterly,breeding
+1407,18667,14.0,monthly,habitat restoration
+1424,16856,3.93,quarterly,habitat restoration
+472,26676,25.95,quarterly,protection
+440,23517,63.49,quarterly,breeding
+1434,7704,98.87,monthly,habitat restoration
+1269,6408,5.02,quarterly,habitat restoration
+1759,21038,17.09,monthly,habitat restoration
+198,5986,14.96,yearly,habitat restoration
+1929,22745,39.58,monthly,habitat restoration
+430,26924,4.16,yearly,habitat restoration
+721,5194,20.99,yearly,breeding
+298,19874,56.66,quarterly,protection
+1510,29486,99.9,quarterly,habitat restoration
+783,20826,82.44,monthly,protection
+746,11155,13.54,quarterly,habitat restoration
+1158,8342,65.64,monthly,habitat restoration
+893,17764,73.39,quarterly,habitat restoration
+1506,4959,79.55,quarterly,breeding
+557,11707,60.32,quarterly,protection
+976,6792,68.4,quarterly,breeding
+1097,4545,25.41,monthly,protection
+984,26091,89.46,yearly,habitat restoration
+1920,26555,3.06,quarterly,breeding
+421,14782,18.22,yearly,breeding
+621,4003,77.66,yearly,protection
+1248,26250,69.84,monthly,breeding
+760,19494,6.98,quarterly,breeding
+1843,26278,25.7,quarterly,breeding
+1313,448,94.79,monthly,protection
+403,28896,85.95,monthly,habitat restoration
+1538,3499,0.4,monthly,breeding
+1607,18499,62.33,monthly,protection
+1806,7749,5.7,yearly,habitat restoration
+1552,26791,82.92,yearly,breeding
+1492,7445,61.53,yearly,habitat restoration
+1693,15484,70.44,yearly,habitat restoration
+827,9162,7.4,monthly,breeding
+1382,27650,41.16,quarterly,protection
+724,7518,11.61,yearly,breeding
+1963,9868,51.1,yearly,breeding
+1348,14866,6.18,yearly,protection
+284,29015,31.52,monthly,habitat restoration
+167,17180,66.78,yearly,protection
+1156,7067,31.83,quarterly,breeding
+1030,27987,3.97,quarterly,breeding
+1117,20357,64.31,quarterly,habitat restoration
+812,18402,6.33,quarterly,protection
+1924,1224,74.87,monthly,breeding
+809,12925,12.88,quarterly,protection
+1187,3218,38.31,quarterly,protection
+923,8670,7.37,quarterly,protection
+1711,29813,33.72,quarterly,protection
+621,16852,43.8,yearly,breeding
+578,29515,13.97,yearly,protection
+1505,22861,63.75,yearly,protection
+319,8496,18.91,yearly,protection
+535,12868,91.17,quarterly,breeding
+1252,28794,19.01,quarterly,habitat restoration
+1219,23513,38.82,quarterly,habitat restoration
+416,1632,68.89,quarterly,protection
+556,13296,19.53,yearly,breeding
+395,9808,72.24,yearly,breeding
+1886,7466,9.02,yearly,habitat restoration
+1060,29919,62.73,quarterly,protection
+344,23375,40.1,yearly,protection
+1444,22609,8.23,yearly,breeding
+691,25049,70.17,monthly,protection
+1911,5007,77.82,yearly,breeding
+1384,6800,41.31,quarterly,breeding
+1604,4817,80.71,yearly,breeding
+375,446,21.96,monthly,protection
+970,14684,13.42,quarterly,breeding
+830,23457,18.52,quarterly,habitat restoration
+964,4420,65.95,yearly,breeding
+684,21970,62.96,monthly,breeding
+1346,1463,17.71,yearly,habitat restoration
+767,22402,86.77,yearly,breeding
+528,16014,8.35,yearly,protection
+94,13254,36.92,yearly,protection
+1270,17941,52.99,quarterly,habitat restoration
+251,5950,45.27,yearly,habitat restoration
+1625,1015,51.6,yearly,protection
+1790,7620,55.31,monthly,breeding
+342,2747,26.41,monthly,habitat restoration
+1386,7075,44.49,quarterly,habitat restoration
+174,15552,45.46,quarterly,habitat restoration
+1417,17786,5.68,monthly,protection
+286,5590,97.43,monthly,habitat restoration
+1993,14199,94.64,monthly,habitat restoration
+697,14341,85.9,monthly,protection
+1333,14742,43.42,quarterly,breeding
+93,18037,15.84,monthly,protection
+1010,15576,41.89,quarterly,protection
+214,13568,21.91,yearly,protection
+1663,13322,95.34,yearly,breeding
+1524,15720,15.9,monthly,protection
+1311,4548,79.61,quarterly,breeding
+1698,4086,55.56,monthly,breeding
+469,25311,76.89,monthly,protection
+103,4106,89.77,quarterly,breeding
+1141,21609,64.4,yearly,breeding
+451,17923,9.49,monthly,protection
+697,13554,6.52,yearly,habitat restoration
+775,29252,81.56,monthly,breeding
+895,25664,62.34,quarterly,habitat restoration
+821,29482,23.9,quarterly,breeding
+1540,5072,99.41,yearly,habitat restoration
+119,23866,40.58,yearly,habitat restoration
+193,775,88.91,quarterly,protection
+1199,25150,11.43,yearly,protection
+1191,7573,56.46,yearly,breeding
+525,2453,39.58,quarterly,breeding
+616,25107,77.17,yearly,protection
+648,14703,69.39,yearly,breeding
+692,10341,17.89,yearly,breeding
+475,13126,41.28,quarterly,breeding
+1219,17455,17.04,quarterly,protection
+1493,21138,92.42,quarterly,habitat restoration
+1037,7778,1.02,yearly,habitat restoration
+1573,22312,32.41,monthly,habitat restoration
+1003,9969,68.67,quarterly,breeding
+1104,14981,79.48,yearly,protection
+1941,28571,82.24,yearly,protection
+1079,5046,9.16,quarterly,protection
+1818,20412,71.92,monthly,habitat restoration
+733,16698,68.59,monthly,habitat restoration
+1353,18935,76.15,quarterly,protection
+740,866,95.43,monthly,habitat restoration
+1240,21149,75.96,monthly,protection
+1024,14262,38.93,quarterly,breeding
+677,8156,55.93,quarterly,breeding
+1979,4514,62.53,monthly,habitat restoration
+1828,18370,16.15,yearly,breeding
+1663,3587,60.31,yearly,breeding
+543,4553,77.84,monthly,habitat restoration
+100,17519,5.38,yearly,breeding
+878,15862,20.02,quarterly,habitat restoration
+21,24523,42.24,quarterly,breeding
+1050,6046,80.53,yearly,protection
+1278,21823,77.43,monthly,protection
+184,24903,43.06,quarterly,protection
+300,3804,62.41,monthly,habitat restoration
+1204,22528,97.54,monthly,protection
+1273,2081,43.71,monthly,breeding
+277,23771,5.64,quarterly,protection
+300,23819,6.82,quarterly,habitat restoration
+370,19067,53.95,quarterly,breeding
+48,29151,98.15,monthly,habitat restoration
+1342,8956,87.18,monthly,protection
+1349,23802,59.61,quarterly,habitat restoration
+1109,3067,93.94,yearly,habitat restoration
+709,5270,8.35,quarterly,breeding
+203,14261,7.72,yearly,protection
+893,1455,16.98,quarterly,protection
+217,13215,58.46,yearly,breeding
+225,6791,37.15,yearly,protection
+934,22147,53.45,quarterly,protection
+573,16665,28.8,yearly,protection
+850,19406,94.87,monthly,protection
+1877,10146,15.44,quarterly,habitat restoration
+731,26438,69.02,quarterly,breeding
+48,11041,33.74,quarterly,breeding
+1752,2746,92.59,yearly,breeding
+1731,7490,76.14,quarterly,habitat restoration
+156,12931,54.25,monthly,breeding
+427,7130,66.23,quarterly,breeding
+1265,1098,65.07,quarterly,protection
+1794,22017,87.89,monthly,breeding
+1590,14927,41.62,quarterly,habitat restoration
+297,18681,71.35,yearly,protection
+671,12812,64.25,monthly,protection
+584,7258,71.41,monthly,breeding
+403,18822,63.68,quarterly,protection
+1873,21405,83.95,quarterly,protection
+1050,15733,68.45,yearly,breeding
+654,5890,12.15,monthly,breeding
+1490,17743,5.71,yearly,breeding
+732,3838,51.14,yearly,breeding
+555,28952,93.49,quarterly,habitat restoration
+1721,20594,2.98,yearly,protection
+1689,23193,32.82,monthly,breeding
+1064,25442,89.07,monthly,habitat restoration
+1377,4018,6.04,yearly,protection
+124,21470,44.74,monthly,breeding
+1421,15549,17.27,yearly,protection
+105,13450,15.75,yearly,breeding
+28,20948,68.75,monthly,protection
+287,8500,43.19,yearly,protection
+373,9206,33.68,yearly,breeding
+1758,15883,36.38,yearly,breeding
+315,21838,2.68,yearly,protection
+737,14757,1.32,quarterly,protection
+1770,3035,50.39,monthly,breeding
+1857,13708,82.03,monthly,habitat restoration
+1842,29623,12.69,quarterly,habitat restoration
+1578,18872,35.0,monthly,habitat restoration
+247,6386,64.99,quarterly,protection
+177,6574,79.05,quarterly,breeding
+450,20721,69.64,quarterly,breeding
+1114,7221,11.47,quarterly,breeding
+488,8841,31.96,quarterly,breeding
+170,22977,33.3,monthly,habitat restoration
+953,3694,33.06,quarterly,breeding
+812,22724,80.72,monthly,habitat restoration
+1388,1620,9.06,quarterly,habitat restoration
+480,1593,47.59,quarterly,breeding
+1319,19019,53.67,monthly,breeding
+1640,14942,97.46,yearly,habitat restoration
+1365,4435,96.61,monthly,habitat restoration
+1653,4074,15.24,yearly,breeding
+1013,11653,38.8,quarterly,breeding
+506,18627,47.98,yearly,breeding
+107,4563,5.68,quarterly,breeding
+1637,7204,83.47,quarterly,habitat restoration
+607,11036,84.04,yearly,protection
+1605,5814,46.29,yearly,protection
+919,5844,67.75,quarterly,habitat restoration
+1591,204,44.71,quarterly,protection
+1589,7847,52.94,monthly,breeding
+1138,14974,51.3,monthly,protection
+126,4178,37.49,monthly,protection
+991,28060,37.29,monthly,habitat restoration
+1710,9874,11.84,quarterly,protection
+25,21553,62.66,monthly,habitat restoration
+1761,5214,59.11,yearly,breeding
+1600,7955,64.48,quarterly,protection
+561,16862,84.75,monthly,protection
+887,15915,36.19,yearly,habitat restoration
+827,2195,65.2,monthly,breeding
+255,12127,90.21,monthly,breeding
+1174,23283,55.08,quarterly,breeding
+1050,26594,33.0,quarterly,protection
+738,10169,73.2,monthly,protection
+1182,19707,14.25,quarterly,protection
+857,17566,65.12,yearly,breeding
+820,9722,33.47,yearly,protection
+461,8009,26.24,yearly,protection
+877,13967,51.79,quarterly,breeding
+1265,21052,31.18,quarterly,breeding
+1695,15026,50.6,quarterly,protection
+1798,17546,0.68,quarterly,protection
+979,2019,18.54,yearly,protection
+543,12322,96.72,yearly,habitat restoration
+1973,12471,13.4,yearly,protection
+673,84,69.91,yearly,breeding
+1394,14181,9.27,quarterly,protection
+1535,14424,99.21,monthly,breeding
+440,14621,18.45,quarterly,protection
+1043,13879,34.14,yearly,breeding
+1862,23266,92.0,monthly,habitat restoration
+1015,2374,44.32,quarterly,protection
+318,5324,55.07,quarterly,habitat restoration
+314,5294,83.84,monthly,breeding
+47,4079,30.81,quarterly,habitat restoration
+699,811,44.97,quarterly,habitat restoration
+663,20498,17.11,yearly,habitat restoration
+836,10704,76.46,quarterly,protection
+1284,18157,11.88,quarterly,breeding
+1375,19592,17.29,quarterly,protection
+1000,1308,3.77,yearly,breeding
+347,1274,21.6,quarterly,habitat restoration
+546,13432,55.27,monthly,protection
+633,21480,66.36,quarterly,breeding
+1421,28563,41.85,monthly,habitat restoration
+1082,21739,20.58,monthly,breeding
+888,8759,29.34,quarterly,habitat restoration
+1753,13634,42.5,yearly,breeding
+1401,27962,45.5,quarterly,breeding
+715,23557,22.94,monthly,breeding
+1881,27254,79.63,yearly,breeding
+1591,27431,31.03,quarterly,protection
+562,25426,73.48,yearly,breeding
+1144,26518,5.42,yearly,breeding
+114,6223,89.98,yearly,breeding
+174,883,67.48,yearly,habitat restoration
+175,9119,98.86,monthly,breeding
+609,28852,69.89,monthly,breeding
+498,18491,26.51,monthly,protection
+518,5112,16.17,quarterly,habitat restoration
+100,1381,2.69,yearly,protection
+654,1207,35.99,yearly,protection
+1374,3045,59.21,quarterly,habitat restoration
+605,5387,52.02,yearly,protection
+1810,24846,70.37,monthly,habitat restoration
+1947,21432,48.72,yearly,breeding
+926,2005,57.46,yearly,breeding
+1759,14146,64.46,yearly,breeding
+1792,21047,77.98,quarterly,protection
+1053,678,75.98,monthly,breeding
+446,21637,28.49,monthly,habitat restoration
+36,11785,63.64,monthly,breeding
+854,22764,88.59,yearly,habitat restoration
+370,29496,87.34,yearly,breeding
+861,3470,73.9,monthly,protection
+692,2333,89.71,yearly,breeding
+633,9842,1.36,quarterly,habitat restoration
+159,20714,52.92,monthly,protection
+1288,18850,34.4,quarterly,protection
+765,27476,87.56,yearly,habitat restoration
+1371,5643,68.17,quarterly,habitat restoration
+914,23042,44.67,quarterly,breeding
+129,1686,2.84,quarterly,protection
+843,975,41.42,yearly,habitat restoration
+1660,27800,16.5,yearly,habitat restoration
+561,9467,45.5,monthly,habitat restoration
+228,29795,7.42,monthly,protection
+1794,22598,88.52,quarterly,habitat restoration
+72,5181,71.49,monthly,habitat restoration
+841,27551,12.56,yearly,habitat restoration
+291,18470,24.4,quarterly,breeding
+882,23457,94.5,quarterly,breeding
+1603,29992,99.8,monthly,breeding
+742,3568,1.01,quarterly,habitat restoration
+1542,13945,4.19,yearly,habitat restoration
+1484,14090,80.08,monthly,habitat restoration
+665,26572,91.59,monthly,habitat restoration
+166,19536,50.89,quarterly,breeding
+1107,21435,21.08,monthly,protection
+41,26082,71.39,monthly,protection
+1831,8546,7.11,yearly,habitat restoration
+508,1354,64.44,yearly,breeding
+462,14426,21.84,yearly,protection
+832,7603,29.88,yearly,breeding
+967,242,89.07,yearly,protection
+830,8887,45.89,quarterly,breeding
+1480,9449,49.12,yearly,protection
+1182,13186,41.91,quarterly,habitat restoration
+1285,22935,69.87,yearly,habitat restoration
+1152,16311,36.52,quarterly,habitat restoration
+1302,4559,43.91,yearly,protection
+354,21483,89.96,quarterly,habitat restoration
+1210,8379,18.29,quarterly,habitat restoration
+526,20775,96.59,quarterly,breeding
+120,708,3.79,yearly,protection
+944,28001,67.27,monthly,protection
+823,23981,10.76,quarterly,breeding
+154,4161,65.29,quarterly,habitat restoration
+1218,2386,0.82,quarterly,protection
+602,6964,69.64,monthly,protection
+1379,5235,49.82,quarterly,protection
+491,21583,40.62,monthly,protection
+1380,21794,13.53,monthly,protection
+1644,2606,35.05,yearly,protection
+364,21088,60.18,quarterly,protection
+719,25151,77.7,yearly,habitat restoration
+1896,7859,39.33,quarterly,breeding
+1801,19481,76.09,quarterly,habitat restoration
+344,147,71.59,yearly,protection
+1248,14558,6.35,yearly,habitat restoration
+646,29738,1.22,quarterly,habitat restoration
+1361,20622,75.79,monthly,protection
+1928,11044,91.03,monthly,protection
+128,8790,38.46,yearly,protection
+1216,23683,18.12,monthly,breeding
+940,10548,14.76,quarterly,habitat restoration
+175,3432,24.42,quarterly,protection
+1685,28024,73.53,monthly,breeding
+219,8403,40.85,monthly,habitat restoration
+848,16452,59.15,monthly,breeding
+726,5058,58.0,monthly,breeding
+392,8297,91.08,monthly,breeding
+1292,4863,76.27,yearly,habitat restoration
+362,20679,24.04,quarterly,breeding
+1889,12634,17.79,monthly,protection
+675,11226,84.05,monthly,habitat restoration
+367,20105,34.93,monthly,breeding
+1196,14581,54.57,yearly,habitat restoration
+1315,2037,30.73,quarterly,protection
+1466,2103,96.39,yearly,breeding
+273,6337,42.03,quarterly,protection
+1902,23494,8.4,quarterly,habitat restoration
+1110,7290,65.22,monthly,habitat restoration
+1884,25319,17.16,quarterly,protection
+1374,299,10.4,monthly,habitat restoration
+853,743,77.58,yearly,protection
+1309,19027,86.65,monthly,protection
+885,23776,49.37,quarterly,habitat restoration
+881,7841,29.95,monthly,breeding
+931,7924,5.2,yearly,protection
+1875,20166,93.46,yearly,protection
+553,3581,44.45,monthly,breeding
+1998,74,77.23,yearly,breeding
+227,22323,21.3,monthly,protection
+1028,27359,18.9,yearly,breeding
+1787,20222,26.77,quarterly,breeding
+396,4497,99.77,quarterly,breeding
+1531,2014,69.29,yearly,protection
+1016,10948,88.79,yearly,breeding
+1528,7918,10.88,yearly,breeding
+1255,25376,61.46,quarterly,breeding
+1986,17986,94.71,monthly,protection
+575,7041,12.9,quarterly,protection
+1509,23086,84.7,yearly,protection
+1240,26758,46.88,yearly,breeding
+1916,19252,49.27,yearly,habitat restoration
+588,21322,4.82,yearly,habitat restoration
+1240,28787,28.54,quarterly,protection
+1911,12251,19.56,yearly,breeding
+356,6576,82.57,yearly,breeding
+1529,4053,82.37,yearly,habitat restoration
+444,17097,67.12,quarterly,habitat restoration
+987,11488,22.99,quarterly,breeding
+1442,17621,96.72,yearly,habitat restoration
+367,1962,27.09,yearly,breeding
+275,7730,35.89,quarterly,protection
+1703,29428,71.9,yearly,habitat restoration
+1357,14602,60.66,monthly,protection
+1693,23456,73.74,yearly,breeding
+496,12039,21.68,yearly,habitat restoration
+385,21636,98.08,yearly,protection
+1481,18288,72.31,monthly,breeding
+1649,27909,94.8,quarterly,habitat restoration
+1997,1500,55.37,quarterly,protection
+1686,26470,16.98,monthly,breeding
+714,24187,55.81,monthly,habitat restoration
+1043,7825,87.52,quarterly,protection
+47,28593,87.87,quarterly,habitat restoration
+140,5708,61.16,quarterly,habitat restoration
+435,24014,47.91,quarterly,protection
+1427,16287,76.76,monthly,protection
+1881,8708,99.58,monthly,habitat restoration
+592,25619,70.87,quarterly,breeding
+533,21792,15.37,monthly,protection
+674,23687,49.23,quarterly,breeding
+437,11026,49.96,quarterly,breeding
+1558,14384,21.72,quarterly,protection
+471,20327,92.27,quarterly,breeding
+681,15321,15.1,yearly,breeding
+695,8958,72.14,quarterly,habitat restoration
+1316,28530,33.31,monthly,habitat restoration
+480,13443,37.62,yearly,breeding
+1062,27769,37.48,monthly,habitat restoration
+1705,20729,40.84,yearly,breeding
+1407,14829,93.8,quarterly,protection
+828,23290,45.31,yearly,habitat restoration
+326,14261,24.09,quarterly,protection
+1582,27785,69.1,yearly,habitat restoration
+743,14282,85.41,quarterly,breeding
+1805,6916,34.37,monthly,breeding
+50,19957,96.77,monthly,habitat restoration
+233,17677,3.79,monthly,protection
+1873,2982,44.24,monthly,habitat restoration
+1974,20448,14.18,yearly,breeding
+414,8114,75.67,yearly,habitat restoration
+1084,29573,4.6,quarterly,protection
+1799,9806,91.17,quarterly,breeding
+498,21938,74.03,yearly,habitat restoration
+1996,19414,68.63,quarterly,breeding
+1217,2667,15.09,yearly,breeding
+419,16589,62.69,yearly,breeding
+67,3234,57.35,monthly,protection
+1496,29187,99.38,quarterly,protection
+816,13786,55.71,monthly,protection
+1,18195,5.69,monthly,habitat restoration
+1159,29700,88.98,quarterly,breeding
+155,2989,68.5,quarterly,breeding
+623,12480,64.5,quarterly,habitat restoration
+1597,22720,28.9,yearly,protection
+1188,15606,20.6,quarterly,protection
+1860,17510,54.36,quarterly,protection
+1212,25744,57.53,monthly,breeding
+265,7548,85.57,monthly,habitat restoration
+1682,27156,16.51,yearly,protection
+1384,28813,96.44,quarterly,habitat restoration
+368,23481,28.56,yearly,habitat restoration
+462,28221,22.22,yearly,protection
+750,10206,40.92,quarterly,protection
+1304,6860,86.17,quarterly,habitat restoration
+185,17863,3.27,quarterly,breeding
+1040,2186,43.42,quarterly,habitat restoration
+423,23569,46.58,monthly,breeding
+504,12614,33.99,yearly,breeding
+1767,14559,9.82,yearly,breeding
+862,25445,32.03,yearly,protection
+1481,18151,20.95,yearly,habitat restoration
+747,19091,99.13,quarterly,protection
+831,4075,73.14,quarterly,habitat restoration
+980,26960,88.81,monthly,breeding
+1682,1259,46.17,quarterly,protection
+971,6482,22.04,yearly,protection
+103,9258,29.48,monthly,breeding
+242,26005,4.07,monthly,habitat restoration
+737,23139,36.62,yearly,breeding
+320,4396,24.73,quarterly,protection
+1758,2780,18.74,quarterly,breeding
+717,1745,8.51,monthly,breeding
+400,8507,19.19,quarterly,breeding
+594,16538,77.18,yearly,habitat restoration
+518,24429,79.6,yearly,habitat restoration
+1905,27153,23.18,yearly,habitat restoration
+777,2062,77.72,yearly,habitat restoration
+1663,11718,6.68,yearly,habitat restoration
+43,8502,74.23,monthly,breeding
+792,18184,62.77,monthly,protection
+212,12406,46.45,yearly,protection
+643,17057,63.93,monthly,protection
+474,16869,80.71,yearly,breeding
+1265,4775,23.04,quarterly,breeding
+1496,1757,86.03,quarterly,protection
+1027,19661,61.99,quarterly,habitat restoration
+1698,22879,43.89,quarterly,protection
+1177,29508,74.39,quarterly,breeding
+1148,9745,72.23,quarterly,habitat restoration
+1037,248,51.02,quarterly,protection
+1891,9806,67.42,yearly,breeding
+1670,1543,26.94,quarterly,breeding
+594,4200,94.01,quarterly,protection
+151,6944,32.11,yearly,breeding
+14,11713,68.11,monthly,habitat restoration
+158,10314,29.11,quarterly,breeding
+1692,26110,54.93,monthly,protection
+350,3229,48.02,monthly,habitat restoration
+1108,11080,18.71,quarterly,protection
+738,4667,97.55,quarterly,breeding
+1190,17758,3.14,monthly,protection
+772,19467,26.41,monthly,protection
+1642,18164,12.76,monthly,habitat restoration
+1685,28607,81.98,yearly,habitat restoration
+763,26445,69.39,yearly,habitat restoration
+320,27098,55.34,quarterly,habitat restoration
+1268,23932,30.08,yearly,habitat restoration
+922,3694,30.39,yearly,breeding
+74,8083,37.56,monthly,habitat restoration
+1515,8029,83.94,quarterly,breeding
+1482,8471,9.19,quarterly,breeding
+1396,24304,75.98,monthly,habitat restoration
+536,27601,57.71,monthly,habitat restoration
+126,11755,73.86,monthly,protection
+1569,26175,26.65,yearly,protection
+260,28225,87.73,monthly,breeding
+108,23473,60.45,yearly,breeding
+724,9606,21.35,yearly,habitat restoration
+1916,25028,30.88,quarterly,habitat restoration
+292,27676,12.2,yearly,protection
+318,1547,79.67,quarterly,breeding
+22,7270,2.78,quarterly,protection
+1703,15939,26.88,monthly,protection
+990,3922,8.91,quarterly,breeding
+1325,5945,34.79,quarterly,protection
+1949,4187,36.72,monthly,habitat restoration
+1784,796,7.57,monthly,protection
+1797,28955,12.28,monthly,breeding
+796,9900,85.39,quarterly,habitat restoration
+92,14896,47.69,yearly,breeding
+1482,21375,87.17,monthly,habitat restoration
+1215,14707,37.28,monthly,breeding
+785,24232,85.59,quarterly,habitat restoration
+1146,10831,70.13,yearly,protection
+1907,11933,38.73,quarterly,breeding
+713,13554,98.93,yearly,habitat restoration
+806,18914,54.1,monthly,habitat restoration
+1865,16321,7.54,yearly,protection
+323,17552,36.56,quarterly,habitat restoration
+280,2718,59.25,monthly,habitat restoration
+619,24267,87.09,quarterly,breeding
+1582,14175,15.18,quarterly,habitat restoration
+751,28635,5.66,monthly,protection
+505,18595,26.69,yearly,habitat restoration
+994,13920,11.68,yearly,habitat restoration
+1751,19625,47.2,monthly,breeding
+1081,11055,31.75,quarterly,protection
+1201,22751,53.93,quarterly,habitat restoration
+979,27895,4.82,quarterly,protection
+1447,17515,58.01,monthly,protection
+248,24521,0.94,monthly,protection
+784,12278,24.15,yearly,protection
+311,26525,64.07,monthly,breeding
+1635,29292,60.41,quarterly,protection
+1676,26617,43.07,quarterly,habitat restoration
+995,4670,67.88,quarterly,breeding
+189,3657,54.83,quarterly,protection
+931,8327,91.23,monthly,habitat restoration
+421,2982,50.69,quarterly,habitat restoration
+1465,8108,86.77,yearly,habitat restoration
+1959,246,74.55,yearly,protection
+725,21988,72.15,monthly,breeding
+1928,13421,91.41,yearly,habitat restoration
+1453,28003,56.86,quarterly,habitat restoration
+546,11551,68.55,yearly,protection
+494,14311,42.02,monthly,habitat restoration
+1005,13329,1.03,quarterly,breeding
+297,18705,79.79,monthly,protection
+1180,8205,34.86,yearly,breeding
+74,12847,9.39,quarterly,breeding
+1420,10016,7.83,yearly,breeding
+1734,25201,8.34,quarterly,habitat restoration
+875,14380,33.6,quarterly,protection
+1657,3853,80.36,quarterly,protection
+1170,13300,84.85,quarterly,habitat restoration
+67,25100,20.01,yearly,habitat restoration
+740,2368,41.02,yearly,habitat restoration
+438,16246,16.45,yearly,habitat restoration
+1807,28976,95.95,yearly,habitat restoration
+1926,9731,2.96,yearly,protection
+1902,19481,25.93,quarterly,habitat restoration
+1730,284,15.31,yearly,breeding
+1701,5323,12.18,yearly,protection
+824,9506,63.55,monthly,breeding
+1416,7539,37.68,monthly,protection
+1753,2231,86.63,quarterly,breeding
+1213,19364,64.14,monthly,protection
+944,15523,42.32,monthly,protection
+220,13348,49.77,monthly,breeding
+1430,7183,53.76,quarterly,habitat restoration
+1306,5115,56.92,quarterly,habitat restoration
+1836,597,86.25,monthly,habitat restoration
+1083,4737,73.23,yearly,habitat restoration
+77,14069,25.25,quarterly,breeding
+231,23229,88.71,quarterly,habitat restoration
+285,8697,44.25,yearly,breeding
+564,26333,69.93,yearly,protection
+123,2362,0.89,monthly,protection
+1819,2156,28.61,yearly,protection
+878,29779,70.87,quarterly,breeding
+319,16355,49.84,yearly,protection
+178,26752,94.25,monthly,breeding
+144,3371,36.15,monthly,breeding
+236,22868,30.93,quarterly,protection
+1226,19716,9.59,monthly,habitat restoration
+422,3773,21.78,yearly,breeding
+1272,8455,91.86,yearly,breeding
+1670,5074,38.6,monthly,habitat restoration
+1248,6550,11.11,yearly,habitat restoration
+1010,22683,49.49,yearly,habitat restoration
+325,25887,11.7,quarterly,habitat restoration
+1851,7026,0.6,monthly,habitat restoration
+1510,2656,50.89,yearly,habitat restoration
+1896,4726,53.46,monthly,breeding
+1764,23751,48.17,yearly,breeding
+456,16079,84.47,monthly,breeding
+1023,19335,64.49,monthly,protection
+347,17492,79.36,monthly,breeding
+774,5276,58.73,monthly,breeding
+1181,7055,61.99,yearly,breeding
+431,18313,25.99,quarterly,breeding
+1117,9941,67.27,quarterly,protection
+97,18895,82.03,quarterly,protection
+279,18848,25.57,yearly,breeding
+1849,16617,62.45,yearly,breeding
+472,24903,75.18,quarterly,breeding
+1233,467,22.54,quarterly,breeding
+954,2020,76.25,yearly,protection
+183,23641,47.52,yearly,breeding
+1579,5173,17.75,yearly,breeding
+972,2876,47.22,quarterly,habitat restoration
+737,27789,43.41,quarterly,breeding
+1108,4215,24.83,yearly,protection
+1368,5837,43.01,quarterly,habitat restoration
+484,2060,49.73,monthly,protection
+1594,22851,26.32,monthly,breeding
+986,13425,60.29,monthly,breeding
+406,5605,49.47,quarterly,breeding
+1452,23718,77.76,monthly,protection
+1648,15436,76.67,monthly,habitat restoration
+1858,8286,0.08,yearly,habitat restoration
+300,13172,98.15,quarterly,breeding
+836,27155,59.93,monthly,habitat restoration
+695,5100,96.61,yearly,breeding
+1145,24782,70.04,quarterly,protection
+1084,3753,69.86,monthly,protection
+754,2421,32.2,quarterly,breeding
+1989,13523,66.57,yearly,habitat restoration
+1708,15294,31.05,quarterly,habitat restoration
+305,27595,37.44,monthly,habitat restoration
+514,25710,83.53,yearly,breeding
+1396,16529,25.87,monthly,protection
+1099,9702,57.28,yearly,protection
+1850,24124,45.1,quarterly,habitat restoration
+178,4959,21.24,quarterly,habitat restoration
+763,13762,0.68,yearly,habitat restoration
+1019,3469,97.18,monthly,protection
+1021,7205,87.9,quarterly,breeding
+1492,19307,78.58,monthly,protection
+1477,2495,98.8,quarterly,habitat restoration
+735,23249,40.15,quarterly,protection
+1613,5195,57.47,monthly,habitat restoration
+828,7619,98.06,monthly,breeding
+1510,5895,84.76,monthly,habitat restoration
+349,5539,89.65,quarterly,protection
+1254,19914,92.52,monthly,breeding
+1080,5980,86.73,monthly,habitat restoration
+8,5810,84.09,yearly,protection
+298,5993,53.39,monthly,habitat restoration
+1595,2490,30.69,monthly,breeding
+1177,1594,44.86,quarterly,protection
+804,8669,24.13,quarterly,protection
+794,28503,22.97,quarterly,protection
+1963,28425,86.08,yearly,habitat restoration
+270,25451,62.06,monthly,habitat restoration
+1196,7688,18.33,quarterly,breeding
+1689,29626,37.24,monthly,protection
+1292,29666,20.35,quarterly,habitat restoration
+1643,8547,91.75,quarterly,breeding
+82,1535,11.61,quarterly,protection
+549,22227,63.53,yearly,protection
+333,12321,42.88,quarterly,breeding
+32,2972,32.58,yearly,habitat restoration
+949,2175,20.36,yearly,habitat restoration
+1701,18476,67.69,quarterly,habitat restoration
+554,22073,25.97,monthly,protection
+1742,5957,83.3,yearly,habitat restoration
+548,2469,29.29,quarterly,protection
+108,7281,79.25,monthly,breeding
+1226,584,81.5,quarterly,protection
+124,23813,62.34,yearly,protection
+496,29121,64.31,monthly,habitat restoration
+505,1001,18.36,quarterly,breeding
+1345,22117,76.44,monthly,habitat restoration
+1984,14733,51.96,monthly,protection
+932,20600,32.12,yearly,protection
+302,7098,57.65,monthly,habitat restoration
+2,23495,92.56,quarterly,habitat restoration
+743,29715,8.44,yearly,habitat restoration
+74,18797,45.87,yearly,breeding
+1625,8428,4.96,quarterly,breeding
+1740,16184,97.14,yearly,protection
+1525,23848,28.17,quarterly,protection
+1675,2512,28.98,quarterly,habitat restoration
+1252,3701,26.07,yearly,breeding
+1885,10314,2.92,quarterly,habitat restoration
+593,20057,79.05,yearly,breeding
+1386,24064,92.06,quarterly,protection
+617,4795,97.62,yearly,breeding
+539,4371,19.88,monthly,breeding
+1080,22148,10.74,quarterly,protection
+505,8084,28.05,yearly,protection
+1533,18816,63.02,yearly,habitat restoration
+907,25427,78.84,yearly,habitat restoration
+899,29290,90.58,monthly,habitat restoration
+1469,2872,15.22,monthly,breeding
+1477,12363,54.21,yearly,protection
+225,24759,82.66,yearly,protection
+1194,12409,13.2,yearly,breeding
+391,20709,29.35,monthly,protection
+1664,16393,8.15,quarterly,protection
+182,19409,19.49,monthly,breeding
+1661,10153,36.83,quarterly,protection
+984,13965,71.03,monthly,breeding
+1241,15229,98.57,yearly,protection
+983,14293,4.9,monthly,habitat restoration
+1977,24100,83.25,quarterly,breeding
+455,17634,42.93,yearly,protection
+1376,25994,15.9,quarterly,protection
+289,25349,43.12,quarterly,habitat restoration
+659,13422,83.94,quarterly,breeding
+681,19104,5.19,monthly,protection
+887,20818,77.87,monthly,protection
+676,4610,51.05,quarterly,habitat restoration
+1768,24278,28.1,quarterly,breeding
+1133,3843,88.43,yearly,breeding
+1061,28106,45.23,yearly,habitat restoration
+1821,13885,44.2,yearly,protection
+1208,5486,97.7,yearly,habitat restoration
+1980,11642,38.73,monthly,breeding
+829,14965,38.91,quarterly,habitat restoration
+654,11837,13.34,monthly,protection
+1814,1116,47.61,quarterly,breeding
+1968,27712,58.17,quarterly,protection
+903,27583,63.73,quarterly,breeding
+466,8215,4.94,yearly,habitat restoration
+364,9598,4.45,monthly,protection
+797,5667,65.53,monthly,breeding
+1947,26730,0.16,quarterly,breeding
+1459,7884,62.6,monthly,habitat restoration
+428,21607,38.45,yearly,breeding
+66,3326,34.3,quarterly,habitat restoration
+1867,10232,76.83,yearly,habitat restoration
+31,14000,76.8,yearly,protection
+143,5765,87.38,yearly,habitat restoration
+1820,28937,34.4,quarterly,habitat restoration
+798,22017,94.58,yearly,protection
+1998,26985,88.24,yearly,breeding
+1655,15371,36.65,monthly,breeding
+1572,20170,50.28,monthly,breeding
+1032,5067,53.01,monthly,breeding
+873,18937,18.47,quarterly,habitat restoration
+1834,12315,10.62,monthly,habitat restoration
+844,14395,0.85,monthly,protection
+978,14871,33.91,yearly,breeding
+13,18972,9.4,yearly,protection
+106,26290,38.42,monthly,habitat restoration
+1673,14505,5.33,yearly,protection
+1323,4395,17.78,yearly,protection
+958,460,33.01,monthly,habitat restoration
+386,5125,94.99,quarterly,breeding
+1813,24371,51.94,yearly,breeding
+1525,3845,8.26,yearly,protection
+1082,7658,5.01,yearly,protection
+728,3711,50.94,monthly,breeding
+1162,12475,94.78,yearly,habitat restoration
+62,19326,34.85,yearly,breeding
+259,16891,39.47,quarterly,protection
+1328,12379,80.57,monthly,habitat restoration
+1734,17103,25.8,quarterly,protection
+1224,24479,8.03,monthly,protection
+562,4633,6.63,yearly,habitat restoration
+1825,2523,61.24,yearly,habitat restoration
+679,17924,39.13,monthly,breeding
+1456,3767,3.98,monthly,habitat restoration
+645,7427,64.84,monthly,breeding
+679,10061,98.69,quarterly,breeding
+773,22173,9.46,quarterly,breeding
+1652,7701,48.18,quarterly,protection
+27,25148,57.52,yearly,protection
+1919,28579,58.6,quarterly,habitat restoration
+26,21724,65.9,yearly,protection
+1152,3505,48.57,yearly,habitat restoration
+234,17729,89.48,yearly,breeding
+1799,19827,14.84,monthly,breeding
+1913,21317,65.02,quarterly,breeding
+1442,19258,76.82,monthly,breeding
+1519,1469,88.12,quarterly,protection
+649,18419,34.97,yearly,protection
+1910,13268,65.92,monthly,habitat restoration
+714,6165,46.56,quarterly,protection
+343,1088,96.32,monthly,protection
+701,17841,32.61,yearly,habitat restoration
+1822,29887,96.33,monthly,breeding
+1609,2597,6.44,yearly,breeding
+1178,17780,26.38,monthly,protection
+757,12546,20.68,yearly,protection
+1309,9224,31.47,yearly,habitat restoration
+1931,28106,71.78,yearly,breeding
+1744,21740,96.99,quarterly,protection
+1732,15804,87.55,quarterly,habitat restoration
+1213,16353,55.0,monthly,habitat restoration
+208,6103,62.42,monthly,habitat restoration
+722,18601,45.71,quarterly,habitat restoration
+1171,3129,18.18,monthly,breeding
+1392,2873,58.52,quarterly,habitat restoration
+295,27589,28.3,quarterly,breeding
+1384,25632,51.48,monthly,habitat restoration
+1773,18307,13.64,monthly,protection
+1714,2160,88.46,quarterly,protection
+1446,18231,48.12,yearly,habitat restoration
+1122,28157,6.59,yearly,breeding
+1730,12548,45.73,yearly,breeding
+1966,20945,60.55,monthly,habitat restoration
+143,27389,51.65,quarterly,protection
+1856,20324,91.48,monthly,breeding
+834,24671,79.89,yearly,protection
+367,28781,4.94,quarterly,protection
+1069,7952,28.61,quarterly,protection
+1685,23118,14.88,yearly,protection
+1179,14395,81.63,yearly,protection
+1612,29291,78.13,monthly,breeding
+726,2285,49.35,yearly,breeding
+1202,28777,12.89,yearly,habitat restoration
+19,21215,40.05,quarterly,breeding
+532,7770,17.46,yearly,protection
+35,8955,79.65,yearly,habitat restoration
+1438,25732,11.46,yearly,protection
+1705,23743,24.54,yearly,protection
+1544,1614,54.26,monthly,protection
+1215,16980,87.62,yearly,protection
+873,2928,69.68,monthly,habitat restoration
+1046,9438,88.71,monthly,habitat restoration
+1091,19949,64.81,quarterly,protection
+1677,27651,58.05,monthly,habitat restoration
+276,10755,59.36,monthly,protection
+131,17455,4.4,monthly,habitat restoration
+693,5896,39.19,quarterly,habitat restoration
+1970,15216,51.91,yearly,habitat restoration
+749,8456,73.6,monthly,habitat restoration
+1262,12548,60.19,monthly,habitat restoration
+1090,8708,7.51,yearly,habitat restoration
+860,14701,44.29,monthly,protection
+36,2148,66.91,yearly,protection
+28,319,67.35,monthly,habitat restoration
+1730,20172,29.1,monthly,protection
+1068,27670,34.9,yearly,protection
+364,10168,26.02,quarterly,breeding
+973,16803,15.92,monthly,breeding
+1812,17914,29.05,quarterly,protection
+710,23718,45.37,yearly,habitat restoration
+167,12170,15.29,yearly,breeding
+1852,29873,37.94,quarterly,habitat restoration
+1826,9247,87.85,quarterly,habitat restoration
+230,22468,43.96,yearly,habitat restoration
+854,12008,64.35,yearly,breeding
+914,22771,34.69,yearly,breeding
+1818,11878,99.08,monthly,protection
+723,21483,62.59,yearly,breeding
+1752,13353,38.04,yearly,habitat restoration
+780,19982,47.0,monthly,habitat restoration
+1849,3712,43.7,quarterly,protection
+923,13214,18.73,yearly,habitat restoration
+769,9162,67.99,yearly,breeding
+1251,11057,35.25,yearly,habitat restoration
+1051,690,61.65,yearly,breeding
+149,8300,48.2,quarterly,protection
+42,7451,78.07,quarterly,breeding
+1134,23784,98.48,yearly,breeding
+791,16348,64.5,yearly,breeding
+380,27788,64.85,yearly,habitat restoration
+1602,27208,47.19,monthly,habitat restoration
+1831,18648,16.78,yearly,protection
+435,20433,2.98,monthly,habitat restoration
+482,16854,98.54,quarterly,breeding
+1742,2279,34.38,monthly,breeding
+606,5050,48.99,monthly,habitat restoration
+171,10472,79.27,yearly,habitat restoration
+1340,27186,22.02,monthly,protection
+973,27434,13.98,monthly,breeding
+1470,374,48.54,yearly,protection
+214,25713,51.09,monthly,habitat restoration
+208,16556,47.25,yearly,habitat restoration
+969,1858,3.59,yearly,habitat restoration
+1599,6293,90.53,monthly,breeding
+481,21584,6.17,monthly,breeding
+928,3296,13.37,quarterly,breeding
+1461,17923,65.57,quarterly,protection
+506,3288,18.26,yearly,habitat restoration
+1473,27791,46.55,quarterly,protection
+1866,467,96.39,monthly,habitat restoration
+768,7597,34.48,monthly,breeding
+1802,13656,80.75,quarterly,breeding
+1197,18719,96.24,monthly,protection
+809,17664,82.5,quarterly,habitat restoration
+1163,15867,81.76,quarterly,protection
+1022,19466,40.03,monthly,protection
+1804,1690,75.84,monthly,habitat restoration
+617,11104,90.81,yearly,protection
+1276,24417,12.72,monthly,breeding
+1058,416,90.98,monthly,habitat restoration
+1989,574,10.18,quarterly,breeding
+514,12126,13.65,quarterly,habitat restoration
+1405,5957,62.49,yearly,breeding
+1976,28106,84.54,monthly,habitat restoration
+769,28397,30.02,monthly,protection
+1063,3412,43.08,quarterly,breeding
+1689,22708,22.76,monthly,breeding
+1916,17998,10.91,quarterly,habitat restoration
+451,17510,55.05,monthly,breeding
+377,22212,71.69,quarterly,protection
+1780,16416,67.67,monthly,protection
+989,28734,41.9,monthly,protection
+1986,5538,64.96,yearly,breeding
+1788,12283,95.78,monthly,protection
+470,18647,56.65,monthly,breeding
+282,7532,27.09,quarterly,protection
+1592,27273,53.89,monthly,protection
+1513,14322,16.66,monthly,breeding
+1952,8394,49.75,quarterly,habitat restoration
+575,29212,77.78,quarterly,breeding
+1397,9082,94.62,quarterly,habitat restoration
+1069,24010,13.85,yearly,protection
+1651,19640,48.61,monthly,protection
+1502,14977,72.29,monthly,breeding
+1476,27532,59.06,quarterly,habitat restoration
+358,540,12.7,quarterly,breeding
+1799,5359,0.86,yearly,protection
+1048,16824,97.39,yearly,habitat restoration
+176,18018,28.6,yearly,protection
+1046,8367,84.73,quarterly,breeding
+1794,13011,30.19,yearly,habitat restoration
+1358,18642,60.22,monthly,habitat restoration
+353,7520,5.73,yearly,protection
+92,399,11.17,monthly,habitat restoration
+732,8908,77.93,monthly,protection
+802,1511,95.71,quarterly,breeding
+948,16327,95.82,yearly,habitat restoration
+654,16506,51.08,monthly,habitat restoration
+1977,12705,1.54,monthly,habitat restoration
+1890,28862,59.8,yearly,protection
+238,3657,74.11,yearly,breeding
+1968,26380,6.4,monthly,habitat restoration
+1634,15616,83.53,monthly,protection
+1361,5365,83.49,quarterly,breeding
+674,12067,54.03,yearly,breeding
+842,18795,45.08,monthly,habitat restoration
+914,26606,28.13,monthly,habitat restoration
+801,27591,13.24,monthly,breeding
+1406,7915,27.58,yearly,protection
+910,2275,80.24,yearly,habitat restoration
+115,7191,5.67,monthly,protection
+194,17565,98.15,yearly,protection
+1285,28054,3.98,quarterly,habitat restoration
+1245,25916,34.37,yearly,breeding
+837,2534,37.03,yearly,habitat restoration
+1285,23768,18.94,monthly,protection
+1428,18133,54.65,quarterly,breeding
+777,7729,36.35,quarterly,protection
+1217,23029,26.71,yearly,habitat restoration
+1965,18784,12.2,quarterly,breeding
+11,333,13.15,monthly,breeding
+259,17522,65.07,yearly,breeding
+1139,15788,78.78,quarterly,habitat restoration
+29,25116,31.59,quarterly,protection
+169,9378,89.61,quarterly,protection
+1845,18725,69.47,quarterly,breeding
+495,22667,27.54,yearly,breeding
+1462,9499,93.26,yearly,habitat restoration
+512,29297,90.99,monthly,breeding
+636,6469,84.11,quarterly,habitat restoration
+643,23173,55.58,quarterly,breeding
+1953,19280,88.06,monthly,breeding
+181,23841,96.39,quarterly,breeding
+155,3380,36.01,quarterly,breeding
+776,7141,54.1,monthly,breeding
+74,28223,73.23,quarterly,protection
+1111,3874,46.77,monthly,breeding
+1649,15984,1.47,yearly,breeding
+1210,16097,2.23,yearly,protection
+1636,27275,68.47,yearly,breeding
+858,16059,52.65,yearly,protection
+339,15619,89.5,yearly,habitat restoration
+245,5700,14.62,quarterly,habitat restoration
+144,11386,37.3,monthly,protection
+420,20525,25.33,monthly,breeding
+1967,23484,76.25,quarterly,habitat restoration
+30,14128,86.42,yearly,protection
+492,6606,18.32,yearly,protection
+17,8186,21.05,yearly,breeding
+396,4634,42.06,quarterly,protection
+1899,9931,13.46,yearly,habitat restoration
+1483,7485,62.48,quarterly,breeding
+545,9386,70.29,yearly,habitat restoration
+147,7920,36.31,quarterly,habitat restoration
+13,2427,93.22,yearly,habitat restoration
+1975,19686,63.62,quarterly,breeding
+1345,25793,47.13,yearly,breeding
+1325,28742,90.39,monthly,habitat restoration
+204,17012,30.5,monthly,breeding
+510,9687,54.72,yearly,habitat restoration
+668,25654,80.22,yearly,breeding
+1095,10342,23.84,monthly,protection
+1686,24118,20.16,yearly,protection
+407,3114,45.87,quarterly,breeding
+305,16309,48.91,quarterly,protection
+280,22446,18.74,quarterly,protection
+1083,9508,68.27,quarterly,habitat restoration
+471,10600,64.46,yearly,breeding
+714,24324,83.5,monthly,protection
+246,26482,91.29,monthly,habitat restoration
+47,21881,24.33,monthly,habitat restoration
+1807,23480,37.46,yearly,breeding
+1548,2995,86.58,yearly,protection
+374,27525,9.86,monthly,breeding
+725,26108,99.02,monthly,breeding
+1797,15553,47.62,yearly,protection
+890,27875,59.27,yearly,protection
+1702,29748,24.31,yearly,habitat restoration
+277,16878,91.24,monthly,protection
+1601,378,65.04,yearly,breeding
+1163,22385,34.2,quarterly,protection
+1683,6998,38.72,monthly,protection
+1505,28048,31.67,yearly,habitat restoration
+1154,25212,95.21,monthly,protection
+132,18797,78.46,quarterly,protection
+964,23499,97.15,yearly,habitat restoration
+137,24736,29.79,yearly,breeding
+1773,24053,41.67,monthly,breeding
+634,12354,54.08,yearly,habitat restoration
+1358,5877,66.67,yearly,breeding
+1240,4525,89.19,monthly,breeding
+940,11442,31.25,quarterly,breeding
+1766,20462,30.62,monthly,protection
+1724,27069,16.34,quarterly,protection
+1594,6793,51.99,quarterly,protection
+1526,12765,94.96,quarterly,habitat restoration
+1607,2097,0.29,quarterly,habitat restoration
+1381,686,76.8,yearly,habitat restoration
+200,16910,43.7,monthly,habitat restoration
+467,14110,30.88,quarterly,habitat restoration
+604,18572,26.28,monthly,protection
+809,3457,70.22,yearly,breeding
+1050,2655,28.61,quarterly,breeding
+4,15336,21.02,monthly,protection
+1108,7932,26.91,quarterly,habitat restoration
+330,13247,79.81,quarterly,habitat restoration
+1737,2748,14.57,yearly,protection
+48,26252,61.29,yearly,habitat restoration
+685,7210,63.94,monthly,breeding
+1187,21008,37.33,yearly,habitat restoration
+1282,18265,34.69,yearly,protection
+810,23813,70.27,quarterly,habitat restoration
+1440,6191,70.79,yearly,protection
+136,22228,57.59,monthly,protection
+92,3260,12.53,quarterly,protection
+1564,1114,39.91,yearly,habitat restoration
+1722,8384,42.13,monthly,habitat restoration
+513,26771,14.67,monthly,breeding
+1579,17542,91.96,quarterly,protection
+560,3370,83.64,yearly,protection
+116,2738,96.01,monthly,protection
+1435,15162,73.83,quarterly,breeding
+1263,4945,85.54,monthly,breeding
+1508,20312,5.57,quarterly,breeding
+582,16382,84.53,monthly,breeding
+483,5607,10.39,yearly,protection
+1207,7585,66.34,quarterly,protection
+1259,181,70.06,monthly,breeding
+994,11733,13.14,yearly,protection
+913,29299,70.21,quarterly,protection
+1094,23459,1.97,monthly,habitat restoration
+1266,26560,63.57,quarterly,protection
+830,6645,82.29,yearly,habitat restoration
+924,29490,81.3,yearly,breeding
+854,15193,33.18,yearly,breeding
+1169,3932,68.57,monthly,breeding
+570,21904,68.24,quarterly,breeding
+1776,2364,77.73,quarterly,habitat restoration
+1786,14497,51.19,monthly,protection
+234,3019,31.0,monthly,protection
+1,646,54.86,monthly,breeding
+750,27431,54.93,monthly,breeding
+84,18591,78.21,monthly,breeding
+145,21243,25.35,quarterly,habitat restoration
+398,23874,45.79,yearly,breeding
+1518,21262,60.37,quarterly,breeding
+668,4762,14.09,yearly,breeding
+1623,8716,28.56,quarterly,breeding
+1426,2038,89.46,quarterly,protection
+63,8897,45.45,yearly,habitat restoration
+1034,11671,93.39,monthly,breeding
+1439,27808,2.12,quarterly,breeding
+1178,17235,97.51,quarterly,protection
+391,14577,55.21,quarterly,protection
+1737,24631,87.33,yearly,habitat restoration
+1219,6120,77.46,quarterly,protection
+1187,6877,12.7,quarterly,protection
+873,11988,73.87,monthly,habitat restoration
+1939,11323,65.4,yearly,breeding
+758,14435,20.66,yearly,breeding
+1272,15090,36.09,quarterly,protection
+1280,17338,8.45,monthly,breeding
+386,28852,53.15,monthly,protection
+1700,23833,89.21,quarterly,habitat restoration
+475,5659,5.69,yearly,habitat restoration
+449,9490,44.94,monthly,breeding
+1898,1287,97.27,yearly,protection
+1074,17939,16.55,yearly,protection
+1433,9223,15.55,monthly,habitat restoration
+241,28441,84.62,yearly,breeding
+606,11913,90.14,monthly,habitat restoration
+751,9710,6.11,quarterly,habitat restoration
+1634,23584,61.32,quarterly,habitat restoration
+566,26499,73.33,quarterly,habitat restoration
+1939,15146,9.25,yearly,breeding
+1711,28642,47.02,quarterly,breeding
+1077,597,96.33,yearly,protection
+1076,896,66.39,monthly,breeding
+268,27873,39.91,monthly,breeding
+1952,25755,72.53,monthly,protection
+298,21476,11.84,quarterly,protection
+1114,17682,19.45,quarterly,habitat restoration
+1757,20444,1.13,yearly,breeding
+1480,20848,4.65,quarterly,habitat restoration
+1898,19663,84.84,monthly,habitat restoration
+245,25682,17.08,yearly,protection
+1188,25919,83.77,quarterly,habitat restoration
+1857,20766,29.36,yearly,habitat restoration
+411,27694,18.58,monthly,habitat restoration
+864,28299,90.65,monthly,habitat restoration
+1297,18421,99.68,yearly,habitat restoration
+1055,8934,97.41,quarterly,habitat restoration
+1113,25373,74.47,yearly,habitat restoration
+563,21837,78.33,monthly,habitat restoration
+525,7626,49.2,monthly,breeding
+940,24024,96.84,yearly,protection
+1964,18686,75.69,quarterly,habitat restoration
+1419,21254,36.85,monthly,protection
+1231,9115,2.14,monthly,breeding
+1678,25234,12.34,yearly,breeding
+995,14172,67.78,monthly,habitat restoration
+1683,2507,7.79,quarterly,breeding
+1635,28169,65.15,quarterly,protection
+1760,17153,19.93,yearly,habitat restoration
+1196,25617,9.83,monthly,protection
+595,24678,15.72,quarterly,protection
+412,10759,42.06,monthly,habitat restoration
+1621,14561,65.41,monthly,protection
+368,6647,47.84,monthly,habitat restoration
+542,15587,64.87,quarterly,protection
+1253,10604,85.24,quarterly,habitat restoration
+783,15024,68.45,yearly,protection
+406,7374,55.17,monthly,habitat restoration
+1123,19198,21.72,monthly,breeding
+901,24568,77.05,monthly,protection
+563,29715,32.54,monthly,habitat restoration
+352,28104,65.07,yearly,habitat restoration
+559,21239,43.28,yearly,habitat restoration
+252,24114,54.75,yearly,breeding
+1870,12332,72.98,yearly,breeding
+693,21266,15.34,yearly,habitat restoration
+931,21552,59.53,monthly,breeding
+1356,28008,88.49,monthly,protection
+587,23012,98.8,yearly,breeding
+187,3713,20.08,yearly,breeding
+297,14331,96.62,monthly,habitat restoration
+1425,23525,80.03,yearly,habitat restoration
+288,11378,80.77,yearly,habitat restoration
+196,19501,35.42,yearly,breeding
+1329,29557,70.07,monthly,protection
+919,20224,96.73,monthly,protection
+831,10102,53.17,quarterly,protection
+1593,7497,33.35,monthly,habitat restoration
+260,10625,42.05,quarterly,protection
+314,25191,45.93,monthly,protection
+388,6017,34.76,monthly,protection
+1422,1681,88.1,monthly,protection
+432,9652,73.46,yearly,habitat restoration
+1724,13306,4.34,yearly,protection
+585,1333,81.43,monthly,protection
+1319,22656,88.03,monthly,protection
+220,13461,40.38,yearly,habitat restoration
+90,16355,91.59,quarterly,habitat restoration
+741,11444,38.18,monthly,habitat restoration
+360,14058,49.7,yearly,habitat restoration
+1539,4440,26.09,quarterly,protection
+1684,3131,47.97,yearly,breeding
+1939,12518,9.06,yearly,protection
+855,4318,6.97,monthly,breeding
+714,22147,2.82,yearly,breeding
+303,20856,54.92,monthly,protection
+336,21303,90.21,yearly,habitat restoration
+1649,9787,54.39,yearly,habitat restoration
+1072,24979,82.16,quarterly,habitat restoration
+1165,22334,99.37,quarterly,habitat restoration
+213,21002,4.28,yearly,breeding
+1359,5718,94.05,yearly,breeding
+256,13996,82.53,quarterly,protection
+1779,2371,50.64,yearly,protection
+174,20753,15.58,quarterly,protection
+1559,16202,96.62,monthly,protection
+838,13772,82.06,yearly,habitat restoration
+843,9636,14.25,yearly,breeding
+363,17607,96.91,quarterly,breeding
+1512,27938,75.85,monthly,habitat restoration
+913,28202,15.63,quarterly,breeding
+302,10958,0.44,quarterly,habitat restoration
+668,23670,76.93,yearly,breeding
+1150,7110,76.43,yearly,breeding
+486,8361,8.0,monthly,breeding
+1168,21971,29.28,quarterly,habitat restoration
+1688,28093,48.62,yearly,breeding
+1637,1913,74.35,quarterly,protection
+546,6732,10.32,yearly,habitat restoration
+1876,15367,71.73,monthly,protection
+1864,7782,0.01,yearly,protection
+1813,23916,2.29,monthly,protection
+1722,11804,85.04,monthly,habitat restoration
+1419,421,46.18,monthly,habitat restoration
+1099,22626,94.81,yearly,habitat restoration
+954,11970,65.62,yearly,protection
+242,757,62.41,yearly,habitat restoration
+440,9784,44.75,monthly,protection
+1782,15553,0.66,quarterly,breeding
+1725,958,87.77,monthly,habitat restoration
+1542,5251,35.54,monthly,habitat restoration
+60,17449,36.03,monthly,protection
+1469,13236,55.68,monthly,habitat restoration
+946,10719,4.61,yearly,habitat restoration
+734,24409,22.67,monthly,protection
+1190,15089,10.16,monthly,protection
+1887,7395,22.99,yearly,breeding
+983,28429,98.28,quarterly,protection
+224,12922,13.7,monthly,protection
+1508,13911,11.18,yearly,protection
+317,17750,14.43,monthly,protection
+876,6145,18.3,yearly,protection
+774,1737,95.6,yearly,protection
+219,20410,37.49,quarterly,breeding
+880,3128,30.68,monthly,habitat restoration
+1593,25735,86.84,quarterly,breeding
+882,466,79.99,quarterly,breeding
+851,13979,71.14,monthly,protection
+300,22905,90.69,monthly,protection
+192,708,94.97,monthly,protection
+1257,3733,95.07,quarterly,protection
+1817,22949,25.62,yearly,habitat restoration
+1990,15954,75.29,quarterly,habitat restoration
+1459,24176,45.18,monthly,breeding
+1818,16838,82.45,yearly,protection
+1310,26740,74.44,quarterly,protection
+71,17512,56.85,monthly,protection
+255,13751,41.61,quarterly,breeding
+549,14510,31.22,monthly,habitat restoration
+1830,24346,6.82,monthly,habitat restoration
+521,23691,94.79,monthly,habitat restoration
+517,869,43.56,monthly,habitat restoration
+1691,18716,79.47,monthly,habitat restoration
+561,21821,98.38,yearly,breeding
+345,15991,15.78,quarterly,protection
+289,4294,72.46,yearly,protection
+1031,4569,59.02,quarterly,habitat restoration
+63,13247,37.47,quarterly,protection
+1379,2628,25.7,quarterly,habitat restoration
+403,20888,86.64,quarterly,habitat restoration
+553,18564,92.17,monthly,habitat restoration
+1746,1769,7.28,yearly,habitat restoration
+1239,6939,12.15,quarterly,habitat restoration
+1378,25811,81.92,monthly,protection
+864,25285,92.53,monthly,habitat restoration
+87,26602,32.98,monthly,habitat restoration
+701,5788,88.42,quarterly,habitat restoration
+1409,20798,52.19,monthly,habitat restoration
+80,16219,79.49,monthly,breeding
+368,27492,47.13,yearly,habitat restoration
+586,4376,95.7,yearly,habitat restoration
+1442,10474,75.17,monthly,breeding
+554,11234,60.92,yearly,breeding
+1578,3337,1.35,quarterly,habitat restoration
+805,11402,77.44,yearly,breeding
+1435,18662,81.99,quarterly,breeding
+296,26734,77.37,yearly,protection
+1117,21548,84.27,monthly,habitat restoration
+327,19975,23.74,monthly,breeding
+1045,29324,14.78,yearly,protection
+889,14932,89.69,quarterly,habitat restoration
+463,19337,17.7,yearly,breeding
+961,5865,55.25,quarterly,habitat restoration
+1688,1219,66.92,monthly,habitat restoration
+415,27359,41.3,quarterly,habitat restoration
+1943,24471,51.21,monthly,habitat restoration
+755,17089,14.51,yearly,protection
+1364,22477,62.09,quarterly,protection
+1512,20,39.23,quarterly,habitat restoration
+1157,20458,75.4,monthly,habitat restoration
+1057,18794,50.35,quarterly,habitat restoration
+1834,11757,48.67,yearly,protection
+550,23780,8.83,quarterly,breeding
+660,22377,66.0,yearly,protection
+119,1450,63.0,monthly,protection
+145,1737,95.62,yearly,habitat restoration
+37,21851,48.45,quarterly,breeding
+231,4146,48.06,quarterly,breeding
+1197,14255,86.87,monthly,habitat restoration
+1410,14377,21.9,yearly,breeding
+941,5251,58.55,yearly,breeding
+192,16825,4.25,quarterly,protection
+863,15158,96.66,monthly,habitat restoration
+1507,2046,88.51,yearly,breeding
+867,19243,73.79,yearly,habitat restoration
+1574,20557,32.28,quarterly,breeding
+1329,29530,9.57,monthly,breeding
+1713,8860,25.63,yearly,breeding
+182,11923,52.32,monthly,protection
+1026,955,45.41,monthly,protection
+1530,7251,93.3,quarterly,breeding
+1392,23212,82.56,yearly,habitat restoration
+237,20766,30.6,yearly,protection
+1277,1229,30.32,quarterly,breeding
+469,5132,32.57,quarterly,breeding
+1446,7474,4.35,yearly,protection
+489,2172,33.29,yearly,breeding
+1072,29447,25.41,quarterly,habitat restoration
+1366,7696,80.89,quarterly,breeding
+37,29995,47.67,monthly,breeding
+578,18209,1.0,monthly,habitat restoration
+1691,6928,72.22,yearly,habitat restoration
+402,3974,96.79,yearly,protection
+898,484,18.23,yearly,habitat restoration
+942,13099,9.23,yearly,breeding
+1368,12892,66.77,quarterly,breeding
+1031,28162,46.47,monthly,breeding
+1957,18806,78.2,quarterly,breeding
+827,5390,72.89,monthly,breeding
+695,15828,25.25,yearly,habitat restoration
+1441,20593,39.17,monthly,habitat restoration
+1301,20437,64.37,monthly,habitat restoration
+1012,14433,46.18,monthly,breeding
+1035,12196,98.67,quarterly,habitat restoration
+759,10613,53.08,monthly,protection
+1584,15743,14.03,quarterly,protection
+1485,21074,74.57,monthly,protection
+211,12369,24.36,monthly,protection
+1696,7805,91.11,yearly,breeding
+1832,21582,13.8,quarterly,protection
+95,29576,4.18,monthly,breeding
+1757,13198,57.99,quarterly,habitat restoration
+1703,8454,17.62,yearly,habitat restoration
+1375,16563,15.76,quarterly,habitat restoration
+1274,22052,38.9,monthly,breeding
+781,1489,53.88,quarterly,habitat restoration
+252,23525,25.09,yearly,protection
+1211,28281,26.77,monthly,protection
+1780,24530,72.18,quarterly,breeding
+1581,28978,72.55,yearly,habitat restoration
+231,4347,31.59,quarterly,breeding
+1647,22107,50.03,monthly,habitat restoration
+1181,5064,28.9,yearly,breeding
+1248,22200,73.03,yearly,breeding
+425,14727,41.34,yearly,breeding
+1683,14240,60.02,quarterly,habitat restoration
+198,10908,45.9,monthly,breeding
+1555,14837,84.09,yearly,protection
+1090,26315,86.75,monthly,habitat restoration
+1189,22308,3.17,quarterly,protection
+1325,27979,45.53,yearly,habitat restoration
+99,19958,27.3,yearly,habitat restoration
+812,16761,37.83,quarterly,habitat restoration
+145,8611,20.81,quarterly,habitat restoration
+363,14529,79.4,quarterly,protection
+213,26941,54.0,monthly,habitat restoration
+1794,2656,34.26,yearly,breeding
+1806,12113,11.54,yearly,breeding
+246,10754,35.18,monthly,habitat restoration
+763,5435,38.1,quarterly,breeding
+1247,22152,57.51,quarterly,breeding
+162,12302,45.05,yearly,habitat restoration
+279,11932,76.98,quarterly,protection
+1476,27432,96.28,monthly,protection
+1592,1123,86.9,quarterly,habitat restoration
+969,7408,20.13,monthly,habitat restoration
+1862,658,41.15,yearly,breeding
+645,7165,53.99,quarterly,protection
+1212,12521,95.68,monthly,habitat restoration
+989,12422,54.46,yearly,breeding
+1363,18036,49.62,monthly,habitat restoration
+111,21556,82.03,quarterly,breeding
+1683,7739,59.79,quarterly,habitat restoration
+371,1519,89.25,quarterly,protection
+1127,4045,26.19,quarterly,habitat restoration
+1829,3965,26.21,monthly,protection
+627,6965,52.66,yearly,habitat restoration
+933,14010,24.45,yearly,protection
+676,7161,31.0,monthly,breeding
+666,6927,10.08,yearly,habitat restoration
+466,29305,21.1,monthly,breeding
+1121,19395,97.78,monthly,habitat restoration
+1642,17988,32.71,yearly,breeding
+1532,7435,91.46,yearly,protection
+986,8384,30.54,quarterly,habitat restoration
+841,15875,35.76,quarterly,protection
+545,18962,45.11,yearly,protection
+123,20843,41.45,monthly,protection
+656,5757,11.08,monthly,habitat restoration
+1485,13050,46.38,quarterly,habitat restoration
+1194,10124,70.5,yearly,protection
+1095,24802,27.71,monthly,protection
+644,24373,57.75,quarterly,breeding
+1341,3965,81.59,quarterly,breeding
+1178,8753,53.14,monthly,breeding
+56,1851,69.01,monthly,protection
+1340,15977,50.4,monthly,breeding
+885,28527,9.4,monthly,protection
+521,15545,71.0,quarterly,habitat restoration
+1415,16979,1.17,yearly,breeding
+650,556,38.58,yearly,protection
+1946,27438,73.05,quarterly,breeding
+1194,604,22.26,yearly,breeding
+575,12985,77.27,yearly,breeding
+942,29030,7.51,yearly,habitat restoration
+172,7671,91.09,quarterly,protection
+484,421,44.01,monthly,breeding
+1953,21563,26.64,quarterly,habitat restoration
+639,21582,72.94,monthly,habitat restoration
+1192,28534,52.53,quarterly,breeding
+1858,22846,95.6,quarterly,habitat restoration
+964,17815,47.79,monthly,breeding
+1683,5332,10.2,quarterly,protection
+1382,14740,7.46,monthly,habitat restoration
+798,4340,61.26,monthly,breeding
+1866,4178,51.82,quarterly,breeding
+1832,21012,0.06,monthly,protection
+1524,6668,20.96,monthly,habitat restoration
+1297,10171,38.49,quarterly,habitat restoration
+104,28649,73.73,yearly,protection
+804,15368,56.44,yearly,protection
+358,15546,19.62,monthly,habitat restoration
+910,21260,98.63,yearly,habitat restoration
+817,6279,40.07,monthly,breeding
+1956,3297,44.74,quarterly,protection
+1052,18439,27.41,quarterly,habitat restoration
+1500,28045,72.01,yearly,protection
+1794,2915,96.92,monthly,habitat restoration
+414,18897,25.02,monthly,breeding
+625,5117,45.67,monthly,protection
+1713,27821,59.43,quarterly,breeding
+254,20500,7.14,quarterly,breeding
+1768,11529,68.17,yearly,protection
+1922,29189,61.76,monthly,protection
+1863,25458,79.37,quarterly,breeding
+576,16501,87.95,monthly,breeding
+354,3879,74.53,quarterly,breeding
+1042,10796,31.39,yearly,habitat restoration
+8,13142,75.82,quarterly,habitat restoration
+1006,24901,84.96,yearly,habitat restoration
+1148,16918,32.48,monthly,protection
+703,24412,90.46,yearly,breeding
+1337,19404,44.37,monthly,breeding
+1052,24386,91.58,yearly,breeding
+182,2004,54.55,quarterly,habitat restoration
+410,18890,81.62,monthly,protection
+1628,13720,45.77,yearly,habitat restoration
+426,9692,43.17,monthly,protection
+1035,24861,45.2,yearly,breeding
+688,11771,42.89,yearly,breeding
+476,28540,73.04,monthly,habitat restoration
+1198,21254,80.63,monthly,breeding
+827,29767,64.52,monthly,breeding
+1853,16585,60.12,yearly,breeding
+855,18545,91.54,quarterly,protection
+453,14673,12.1,quarterly,protection
+1050,1193,42.09,monthly,habitat restoration
+579,12637,21.75,quarterly,breeding
+1456,241,50.08,yearly,breeding
+1976,9589,90.83,monthly,protection
+213,21288,73.52,yearly,breeding
+1200,8976,43.33,monthly,breeding
+1436,5416,28.89,monthly,habitat restoration
+1122,23862,2.11,monthly,protection
+1572,4341,62.38,yearly,breeding
+1188,12472,17.97,quarterly,breeding
+1774,5313,89.65,monthly,protection
+1039,14284,42.74,monthly,protection
+1023,23632,20.19,quarterly,habitat restoration
+996,2074,65.02,monthly,protection
+922,4412,66.42,monthly,habitat restoration
+1988,16783,71.81,monthly,habitat restoration
+1000,1703,98.24,quarterly,protection
+117,26733,25.47,monthly,protection
+180,12014,33.11,quarterly,habitat restoration
+1590,9448,96.12,yearly,breeding
+1895,8153,22.37,monthly,habitat restoration
+1692,13875,68.28,quarterly,protection
+557,29988,46.62,monthly,habitat restoration
+118,20016,87.75,monthly,protection
+1884,18398,81.82,monthly,protection
+1077,6855,23.63,monthly,protection
+1776,25919,70.66,yearly,breeding
+1407,1233,36.67,quarterly,breeding
+1266,27179,32.46,monthly,protection
+868,3692,6.05,monthly,protection
+418,20079,78.3,yearly,habitat restoration
+697,11849,46.88,yearly,habitat restoration
+808,21081,58.61,quarterly,protection
+815,7698,63.95,quarterly,protection
+881,9543,75.65,yearly,breeding
+1077,12071,68.77,monthly,breeding
+794,14588,81.88,monthly,habitat restoration
+1960,6311,10.92,yearly,habitat restoration
+703,24235,99.2,monthly,habitat restoration
+50,12886,98.88,quarterly,breeding
+1800,22878,13.64,yearly,habitat restoration
+632,27686,8.73,quarterly,habitat restoration
+31,4127,58.29,yearly,breeding
+95,16232,26.22,monthly,breeding
+729,3042,43.21,yearly,breeding
+4,17086,27.64,yearly,protection
+1111,13333,79.1,yearly,protection
+1103,5200,50.06,quarterly,habitat restoration
+1023,26782,60.24,quarterly,habitat restoration
+562,18879,52.35,quarterly,protection
+1477,26728,13.23,monthly,habitat restoration
+846,1548,24.65,quarterly,breeding
+1911,10819,57.33,quarterly,habitat restoration
+602,22254,19.06,monthly,protection
+1904,29893,24.24,quarterly,habitat restoration
+32,19856,10.3,quarterly,breeding
+1648,27568,24.77,monthly,protection
+468,9297,70.29,yearly,breeding
+798,6960,87.87,quarterly,protection
+70,12204,83.81,quarterly,breeding
+793,22991,92.54,quarterly,breeding
+1529,26083,34.79,yearly,breeding
+15,24792,32.42,monthly,breeding
+1933,24774,54.92,yearly,protection
+795,27727,53.99,yearly,breeding
+289,8076,79.33,monthly,breeding
+1424,17074,70.08,yearly,protection
+1670,25172,57.07,yearly,protection
+208,10071,44.05,monthly,habitat restoration
+1877,18491,83.52,monthly,breeding
+1780,1292,24.99,monthly,protection
+1346,14579,36.28,monthly,protection
+1059,11718,35.92,monthly,habitat restoration
+194,10044,99.0,quarterly,habitat restoration
+1136,27622,99.25,yearly,protection
+659,6055,72.73,monthly,habitat restoration
+733,12133,45.42,yearly,protection
+94,4879,34.4,monthly,habitat restoration
+1855,29149,65.45,yearly,protection
+992,4351,15.83,yearly,breeding
+1765,27771,87.51,yearly,habitat restoration
+1973,2894,24.16,yearly,breeding
+1801,20374,61.37,monthly,habitat restoration
+1161,17070,58.81,quarterly,habitat restoration
+1056,22549,14.23,quarterly,breeding
+717,17464,38.27,quarterly,habitat restoration
+1125,26721,73.81,monthly,habitat restoration
+107,26905,31.85,quarterly,protection
+1779,19051,64.12,monthly,protection
+851,12391,66.02,quarterly,habitat restoration
+285,28373,33.51,quarterly,breeding
+1891,18860,38.07,yearly,habitat restoration
+1906,18764,70.62,monthly,protection
+1400,5646,98.6,monthly,habitat restoration
+1418,1611,15.28,quarterly,breeding
+1366,7112,60.45,yearly,breeding
+1826,19144,78.67,yearly,protection
+767,20137,3.93,monthly,habitat restoration
+925,13288,15.47,monthly,habitat restoration
+1661,24837,11.16,quarterly,protection
+1282,26362,23.18,quarterly,protection
+652,4123,55.37,quarterly,habitat restoration
+1657,12066,96.5,quarterly,breeding
+640,7845,69.51,monthly,breeding
+329,18405,73.68,yearly,protection
+326,16245,53.31,monthly,protection
+1382,26964,69.42,quarterly,habitat restoration
+1013,16737,88.48,monthly,breeding
+1982,8237,99.75,monthly,habitat restoration
+1639,1483,5.2,quarterly,habitat restoration
+857,11173,27.22,yearly,protection
+1654,27058,66.36,yearly,protection
+997,18092,35.98,quarterly,breeding
+554,28978,32.31,monthly,protection
+1489,18121,34.09,monthly,habitat restoration
+576,28392,0.3,yearly,breeding
+4,24327,70.59,yearly,habitat restoration
+740,17318,5.16,quarterly,breeding
+572,25881,46.84,monthly,protection
+209,10215,31.23,yearly,protection
+1288,22244,21.51,quarterly,breeding
+934,29870,54.62,quarterly,habitat restoration
+1432,4188,90.45,yearly,protection
+1189,26456,70.98,quarterly,breeding
+1901,3180,80.37,yearly,breeding
+618,516,9.36,yearly,breeding
+1929,27770,83.74,quarterly,breeding
+120,2891,89.66,quarterly,habitat restoration
+1944,1562,43.16,yearly,habitat restoration
+763,17000,96.57,quarterly,breeding
+584,27901,24.88,monthly,breeding
+810,28079,74.65,quarterly,protection
+538,6377,84.14,monthly,breeding
+1005,5465,7.66,monthly,protection
+1599,6105,15.43,yearly,breeding
+741,10869,23.01,monthly,protection
+350,27697,84.69,quarterly,breeding
+920,25529,62.23,monthly,breeding
+788,29024,39.66,monthly,habitat restoration
+1438,19341,19.98,yearly,habitat restoration
+1376,1046,89.41,quarterly,protection
+1001,23261,1.28,quarterly,protection
+1726,4911,94.84,yearly,breeding
+133,6970,98.86,monthly,protection
+1690,7452,37.12,yearly,habitat restoration
+91,13128,66.19,yearly,breeding
+1570,27893,93.62,quarterly,habitat restoration
+850,16712,78.54,yearly,habitat restoration
+960,17849,50.42,quarterly,habitat restoration
+1848,25525,29.89,yearly,protection
+1524,4518,69.39,yearly,breeding
+1903,7066,68.94,monthly,protection
+1477,8853,64.27,yearly,breeding
+272,15976,61.4,quarterly,protection
+598,12482,36.72,monthly,habitat restoration
+718,5199,5.18,yearly,breeding
+1648,18021,47.43,quarterly,breeding
+829,3511,27.33,monthly,breeding
+1438,27722,68.17,monthly,protection
+1018,3562,59.76,quarterly,habitat restoration
+1941,22328,26.29,quarterly,breeding
+1015,7008,3.13,monthly,habitat restoration
+57,15444,86.01,yearly,protection
+761,6414,9.0,monthly,breeding
+621,22962,9.81,quarterly,protection
+1009,19745,45.8,monthly,habitat restoration
+568,17416,57.11,monthly,breeding
+1250,5704,59.03,monthly,breeding
+1081,2216,20.59,monthly,habitat restoration
+1385,29703,7.11,quarterly,breeding
+1944,20584,25.34,yearly,breeding
+1767,18488,63.81,monthly,protection
+1009,13108,41.44,quarterly,habitat restoration
+660,8139,82.21,yearly,breeding
+1583,20614,48.7,monthly,habitat restoration
+457,22124,21.92,yearly,breeding
+863,4869,59.97,quarterly,breeding
+568,12827,35.75,monthly,breeding
+221,21832,45.47,yearly,habitat restoration
+371,20741,77.07,yearly,breeding
+1870,21405,8.87,yearly,breeding
+1834,18897,0.63,quarterly,breeding
+459,15367,99.41,yearly,breeding
+377,27160,90.02,yearly,breeding
+1455,7043,19.64,yearly,breeding
+1808,12189,46.9,yearly,protection
+178,1465,22.54,monthly,protection
+436,10725,10.93,yearly,habitat restoration
+1620,8198,12.62,monthly,habitat restoration
+30,3245,18.0,monthly,protection
+753,27352,55.56,yearly,protection
+1991,14467,95.14,quarterly,protection
+1652,2174,61.09,yearly,habitat restoration
+1231,24022,92.84,yearly,breeding
+9,17369,27.0,yearly,breeding
+91,12678,45.24,monthly,protection
+452,25389,66.97,quarterly,habitat restoration
+1375,26396,70.18,monthly,protection
+1624,18994,75.42,monthly,breeding
+923,11393,89.27,yearly,habitat restoration
+1495,17274,62.87,yearly,habitat restoration
+112,11867,39.1,quarterly,habitat restoration
+495,19110,86.4,monthly,protection
+1114,15456,12.3,monthly,habitat restoration
+1291,28548,64.69,monthly,habitat restoration
+1689,1722,67.38,quarterly,habitat restoration
+945,13786,46.86,monthly,breeding
+223,15737,95.61,monthly,habitat restoration
+1893,21897,15.21,quarterly,protection
+1643,15330,89.52,monthly,protection
+698,728,16.83,yearly,habitat restoration
+1674,7342,66.29,monthly,breeding
+173,8782,52.78,quarterly,breeding
+850,27798,3.08,yearly,breeding
+1866,4570,26.69,monthly,breeding
+1343,17939,91.38,quarterly,protection
+1209,19947,25.6,monthly,breeding
+191,610,35.9,yearly,breeding
+1468,5778,32.87,quarterly,habitat restoration
+943,24764,57.08,yearly,habitat restoration
+1829,428,41.5,quarterly,habitat restoration
+1591,3424,39.8,quarterly,habitat restoration
+1172,13746,0.42,yearly,habitat restoration
+1524,26240,10.58,monthly,habitat restoration
+1128,8969,88.26,quarterly,habitat restoration
+1903,24866,38.85,monthly,habitat restoration
+1208,19506,45.89,quarterly,protection
+36,6722,85.41,yearly,habitat restoration
+476,14698,35.65,yearly,protection
+1950,21817,12.8,yearly,protection
+215,18048,35.99,yearly,breeding
+927,29648,40.02,monthly,breeding
+1415,7053,49.27,monthly,habitat restoration
+894,29513,70.32,monthly,breeding
+1418,16535,52.6,monthly,habitat restoration
+1769,29422,97.79,yearly,habitat restoration
+804,15348,29.91,yearly,protection
+259,26762,24.52,quarterly,habitat restoration
+1099,10625,24.16,yearly,protection
+868,8919,86.73,quarterly,breeding
+535,14529,89.34,monthly,habitat restoration
+140,12000,50.23,yearly,habitat restoration
+1454,9038,26.91,yearly,habitat restoration
+140,28655,88.94,quarterly,breeding
+284,12663,48.23,yearly,habitat restoration
+1778,15692,74.31,quarterly,protection
+1067,6210,8.86,yearly,habitat restoration
+1037,18217,32.16,quarterly,breeding
+808,18731,40.19,yearly,breeding
+1814,18894,75.38,monthly,breeding
+33,17843,92.42,monthly,habitat restoration
+1543,17499,49.69,quarterly,habitat restoration
+43,13619,79.18,yearly,habitat restoration
+58,18060,97.8,monthly,habitat restoration
+164,27398,1.13,quarterly,breeding
+1658,20400,32.57,yearly,breeding
+1233,19482,91.17,quarterly,protection
+1538,3278,61.65,yearly,habitat restoration
+1921,7637,96.06,yearly,breeding
+416,3654,14.62,yearly,breeding
+1099,18347,70.51,monthly,protection
+164,20466,81.46,quarterly,habitat restoration
+376,23392,21.06,monthly,breeding
+1751,27069,0.76,monthly,habitat restoration
+781,5463,83.67,quarterly,protection
+1851,17367,95.55,quarterly,protection
+1917,3402,2.61,yearly,breeding
+1467,23283,94.28,monthly,breeding
+6,14954,60.58,yearly,breeding
+1310,19682,55.93,yearly,habitat restoration
+582,11659,80.51,monthly,habitat restoration
+1164,8574,75.47,yearly,protection
+833,2250,8.9,yearly,protection
+335,29306,12.57,monthly,protection
+1514,6806,86.33,yearly,protection
+1761,20494,69.33,quarterly,breeding
+1233,15360,68.16,yearly,breeding
+431,1869,8.65,quarterly,breeding
+541,17574,12.45,monthly,breeding
+319,4221,15.63,quarterly,protection
+1273,10140,70.61,monthly,habitat restoration
+842,28934,70.63,quarterly,breeding
+832,17642,14.23,monthly,protection
+1870,19446,12.62,monthly,protection
+1880,10137,46.25,yearly,breeding
+509,17124,92.47,monthly,breeding
+1062,13467,15.97,yearly,protection
+719,173,31.83,yearly,habitat restoration
+294,27807,58.37,monthly,breeding
+1404,8091,62.69,monthly,breeding
+984,24627,88.09,monthly,breeding
+703,21973,23.54,quarterly,protection
+1249,2989,88.25,yearly,habitat restoration
+211,11118,16.7,monthly,protection
+1231,7020,52.62,monthly,protection
+1437,19167,66.32,monthly,breeding
+500,8272,4.43,yearly,habitat restoration
+311,22611,44.91,quarterly,habitat restoration
+369,27738,85.59,quarterly,habitat restoration
+1222,6536,28.73,monthly,habitat restoration
+1877,28938,92.65,yearly,protection
+298,1203,31.58,monthly,protection
+858,6530,37.1,monthly,protection
+1207,16440,14.62,monthly,breeding
+1139,810,21.76,monthly,breeding
+1920,28934,78.15,monthly,breeding
+1417,14219,42.6,quarterly,habitat restoration
+406,2201,25.14,monthly,habitat restoration
+794,2067,43.07,quarterly,habitat restoration
+542,27159,37.59,quarterly,habitat restoration
+1877,12724,43.89,yearly,habitat restoration
+1420,7015,1.01,quarterly,breeding
+205,12625,56.39,yearly,protection
+936,18213,59.5,yearly,habitat restoration
+695,25361,51.26,yearly,protection
+1512,22447,33.6,yearly,breeding
+246,25397,84.92,monthly,breeding
+1251,20756,57.76,monthly,protection
+773,17060,38.6,monthly,habitat restoration
+216,5865,79.47,yearly,protection
+1364,3609,65.33,yearly,protection
+188,29873,15.1,monthly,protection
+49,13881,35.11,yearly,protection
+998,14879,12.28,quarterly,breeding
+1247,9996,35.22,yearly,breeding
+1180,13056,75.09,monthly,protection
+546,19041,47.51,monthly,habitat restoration
+512,10721,1.51,yearly,protection
+443,8590,37.24,quarterly,breeding
+490,3836,48.1,quarterly,protection
+1359,22237,7.24,quarterly,protection
+105,25646,37.71,monthly,breeding
+1956,22388,98.09,quarterly,breeding
+173,25548,71.49,yearly,protection
+379,3833,94.05,monthly,breeding
+27,6612,47.34,quarterly,habitat restoration
+1896,8006,75.72,yearly,protection
+1813,25358,1.56,quarterly,breeding
+646,21139,37.5,quarterly,breeding
+213,28376,14.37,yearly,habitat restoration
+42,26462,42.69,monthly,protection
+244,24527,46.98,yearly,protection
+1530,27936,53.05,monthly,habitat restoration
+1037,28540,15.26,yearly,protection
+569,10979,39.62,yearly,habitat restoration
+610,15994,55.07,quarterly,protection
+1985,28327,3.86,monthly,breeding
+544,28573,60.64,monthly,breeding
+1741,22061,20.6,yearly,protection
+82,16114,81.64,quarterly,protection
+393,10939,46.15,monthly,habitat restoration
+259,20072,50.94,quarterly,habitat restoration
+1043,5431,41.69,quarterly,protection
+1361,3441,80.69,quarterly,habitat restoration
+1115,22477,34.93,quarterly,habitat restoration
+1732,722,31.89,quarterly,protection
+745,21671,11.9,monthly,habitat restoration
+1398,1320,33.06,quarterly,breeding
+1870,12314,84.42,monthly,protection
+400,1042,77.14,monthly,protection
+1164,21567,51.33,yearly,habitat restoration
+408,21191,11.22,monthly,habitat restoration
+1172,14883,8.36,monthly,habitat restoration
+721,9649,26.95,quarterly,protection
+609,26899,22.1,monthly,habitat restoration
+1352,23445,6.03,monthly,habitat restoration
+81,5767,10.22,monthly,protection
+1872,14462,85.42,monthly,breeding
+232,3187,96.3,quarterly,breeding
+473,26629,58.4,monthly,breeding
+1774,25799,32.83,quarterly,breeding
+306,24962,15.32,yearly,habitat restoration
+1221,25558,84.39,monthly,protection
+1244,16703,81.23,monthly,breeding
+280,15198,83.68,quarterly,protection
+42,8160,67.62,yearly,breeding
+267,4884,8.2,quarterly,protection
+1349,17699,49.89,quarterly,habitat restoration
+977,29670,60.01,monthly,protection
+16,15302,72.87,monthly,protection
+580,8194,19.13,monthly,habitat restoration
+46,6763,56.98,quarterly,protection
+418,5331,86.95,quarterly,habitat restoration
+1278,2394,25.8,yearly,protection
+708,8062,60.83,monthly,breeding
+1836,944,2.8,quarterly,protection
+1031,25837,38.09,monthly,habitat restoration
+1083,6690,60.56,yearly,breeding
+870,28318,86.02,yearly,breeding
+206,2414,12.59,quarterly,protection
+1361,8549,96.93,monthly,breeding
+111,12428,19.76,yearly,protection
+1360,17274,81.97,quarterly,protection
+180,15013,58.14,quarterly,habitat restoration
+569,235,24.15,monthly,protection
+55,676,44.55,yearly,habitat restoration
+690,27515,45.19,yearly,protection
+1749,25369,59.39,monthly,protection
+1052,24928,58.2,monthly,protection
+1558,21154,68.69,yearly,protection
+1853,12197,44.44,quarterly,habitat restoration
+1252,5530,75.86,yearly,habitat restoration
+1448,11778,6.63,monthly,habitat restoration
+1907,19501,78.4,yearly,protection
+1901,8475,84.47,quarterly,protection
+1846,9861,80.25,monthly,habitat restoration
+846,10486,78.9,monthly,breeding
+208,16521,58.26,yearly,protection
+1016,29789,22.12,quarterly,breeding
+369,19956,5.28,monthly,breeding
+344,8868,23.09,monthly,protection
+178,2904,79.16,yearly,protection
+1663,8880,88.38,quarterly,protection
+1692,28210,93.33,yearly,breeding
+313,8230,1.41,quarterly,breeding
+809,28621,26.87,quarterly,breeding
+695,9630,0.22,yearly,breeding
+133,11223,77.75,quarterly,protection
+1449,19285,60.28,yearly,protection
+1805,23014,91.46,quarterly,habitat restoration
+639,18336,85.51,monthly,breeding
+1312,29197,9.01,monthly,breeding
+1076,29705,84.31,monthly,breeding
+478,26327,29.72,monthly,habitat restoration
+1263,16469,8.94,yearly,protection
+1616,11030,96.84,yearly,habitat restoration
+756,20647,60.54,yearly,breeding
+782,22476,16.45,quarterly,breeding
+1170,21189,3.91,yearly,breeding
+1955,10683,16.04,monthly,protection
+454,13533,22.26,quarterly,breeding
+1698,11223,85.59,quarterly,habitat restoration
+1077,18304,71.68,monthly,protection
+801,2978,62.87,monthly,breeding
+1430,2884,9.57,monthly,habitat restoration
+470,15866,91.6,monthly,breeding
+474,2079,5.8,yearly,habitat restoration
+881,17460,37.76,monthly,breeding
+314,10234,84.44,yearly,habitat restoration
+32,26723,90.74,quarterly,protection
+1862,22673,58.44,quarterly,breeding
+916,2993,13.56,quarterly,protection
+99,19917,47.91,quarterly,breeding
+1599,28531,66.46,yearly,protection
+60,17118,65.34,quarterly,protection
+1670,20775,62.93,monthly,breeding
+652,17371,42.67,quarterly,habitat restoration
+1366,5855,16.1,monthly,habitat restoration
+207,19205,62.69,yearly,protection
+558,5821,56.89,monthly,habitat restoration
+1138,28896,33.93,yearly,breeding
+1101,476,23.61,quarterly,breeding
+263,767,63.06,monthly,protection
+284,13149,68.04,monthly,habitat restoration
+656,3153,12.93,yearly,protection
+983,23382,53.34,yearly,protection
+1063,24823,8.51,quarterly,protection
+775,5651,0.01,quarterly,habitat restoration
+1129,1930,68.16,yearly,habitat restoration
+1866,9121,17.6,monthly,protection
+1511,7943,28.94,yearly,breeding
+797,20720,19.19,yearly,protection
+1368,22238,54.07,quarterly,habitat restoration
+970,11006,1.3,yearly,protection
+1254,15724,67.64,yearly,protection
+424,20826,41.8,yearly,protection
+348,18457,67.55,quarterly,breeding
+855,15136,29.71,monthly,habitat restoration
+470,17161,19.53,monthly,protection
+777,3139,36.97,yearly,habitat restoration
+1459,24925,97.43,quarterly,habitat restoration
+1442,21968,58.95,monthly,habitat restoration
+1787,16978,79.4,quarterly,protection
+1449,27826,21.56,yearly,protection
+300,19196,25.67,yearly,breeding
+348,9866,13.09,yearly,habitat restoration
+1784,8556,24.18,monthly,habitat restoration
+603,8461,24.35,quarterly,habitat restoration
+84,820,92.83,yearly,protection
+60,17263,68.88,monthly,habitat restoration
+1291,407,53.49,monthly,breeding
+809,22430,70.63,quarterly,protection
+664,11998,65.32,quarterly,protection
+543,22127,67.49,quarterly,breeding
+438,27942,4.23,monthly,breeding
+1724,29482,26.17,yearly,protection
+1583,20874,57.31,yearly,breeding
+1732,17403,56.17,quarterly,protection
+199,4344,9.9,yearly,protection
+1769,15410,98.26,monthly,breeding
+1056,14293,65.37,quarterly,protection
+1149,1723,23.64,yearly,habitat restoration
+1664,24915,9.26,quarterly,protection
+1609,18346,88.2,monthly,protection
+469,21874,38.56,yearly,protection
+1330,16371,99.76,yearly,habitat restoration
+105,6512,73.83,monthly,breeding
+1557,6336,68.82,quarterly,protection
+1819,27287,93.16,quarterly,habitat restoration
+950,10613,19.57,yearly,habitat restoration
+849,24240,33.61,monthly,habitat restoration
+1147,18980,43.97,quarterly,protection
+1496,19589,85.7,yearly,habitat restoration
+987,22696,30.06,quarterly,protection
+690,29368,54.62,monthly,habitat restoration
+1128,21088,8.16,quarterly,protection
+1448,19953,65.2,monthly,protection
+995,4204,6.07,quarterly,protection
+196,15154,7.41,yearly,protection
+665,1555,4.15,yearly,protection
+1943,13273,46.67,quarterly,protection
+504,27987,13.4,yearly,habitat restoration
+646,27824,79.39,quarterly,habitat restoration
+948,17041,33.01,monthly,breeding
+1851,2583,12.11,monthly,breeding
+957,11837,77.79,monthly,breeding
+29,9170,4.4,quarterly,protection
+613,25391,49.81,monthly,protection
+1222,25710,34.65,quarterly,breeding
+1891,20194,73.39,quarterly,protection
+1680,8826,75.58,monthly,protection
+1322,27820,68.37,quarterly,protection
+641,13916,93.68,quarterly,breeding
+452,1234,54.53,quarterly,protection
+693,5351,55.1,quarterly,habitat restoration
+269,15214,48.79,monthly,habitat restoration
+1177,8247,92.99,quarterly,breeding
+181,12413,69.61,yearly,habitat restoration
+1128,28824,29.93,monthly,protection
+1562,29273,41.89,yearly,breeding
+1800,13299,96.49,quarterly,breeding
+596,28402,0.69,monthly,habitat restoration
+298,12083,68.9,yearly,habitat restoration
+307,28868,83.66,monthly,protection
+761,21051,79.46,quarterly,protection
+207,25450,54.28,yearly,protection
+1869,19339,20.82,quarterly,breeding
+66,23279,99.31,monthly,protection
+713,10200,22.17,yearly,protection
+1023,28404,3.6,quarterly,breeding
+146,2915,77.83,monthly,breeding
+1894,12748,31.91,yearly,habitat restoration
+1188,14738,11.3,yearly,protection
+1527,3282,26.51,monthly,protection
+1060,27178,15.81,yearly,breeding
+1164,19514,32.94,monthly,breeding
+536,13360,19.63,quarterly,habitat restoration
+785,27488,37.43,quarterly,habitat restoration
+1879,27067,41.34,monthly,habitat restoration
+49,17744,79.81,yearly,breeding
+1884,4506,50.96,quarterly,breeding
+822,23250,56.65,monthly,protection
+1669,12940,16.73,yearly,protection
+1677,14882,89.21,yearly,protection
+1284,1670,12.1,quarterly,habitat restoration
+1106,19569,76.15,yearly,breeding
+117,372,89.38,monthly,habitat restoration
+1731,13178,34.49,quarterly,habitat restoration
+846,8930,20.64,monthly,breeding
+887,17629,74.31,monthly,breeding
+844,4253,46.85,monthly,habitat restoration
+268,4129,81.92,yearly,habitat restoration
+475,1865,56.54,monthly,protection
+1340,6108,74.88,yearly,protection
+1164,5999,6.1,quarterly,habitat restoration
+1829,3543,95.05,quarterly,protection
+785,612,78.91,monthly,breeding
+1225,21879,22.64,yearly,breeding
+892,14071,72.66,yearly,breeding
+602,2082,18.89,yearly,habitat restoration
+23,23488,53.58,monthly,habitat restoration
+259,26580,74.29,monthly,habitat restoration
+1513,5290,3.98,monthly,breeding
+1902,12644,23.67,monthly,protection
+816,23314,66.55,yearly,habitat restoration
+477,29522,95.99,yearly,habitat restoration
+1600,25115,86.06,yearly,habitat restoration
+1874,20281,2.26,quarterly,protection
+263,7335,70.34,monthly,protection
+793,3006,93.2,monthly,protection
+262,23899,36.47,monthly,breeding
+1080,15974,60.8,quarterly,protection
+568,28534,67.45,monthly,breeding
+1440,27263,12.32,yearly,habitat restoration
+675,17069,15.94,quarterly,habitat restoration
+96,17483,4.13,yearly,habitat restoration
+158,3544,42.93,yearly,habitat restoration
+710,12473,90.48,yearly,breeding
+405,1352,11.51,yearly,protection
+258,9946,22.13,monthly,habitat restoration
+1280,15601,89.01,yearly,protection
+969,17718,48.87,yearly,habitat restoration
+1443,14333,11.27,quarterly,breeding
+602,3883,91.2,yearly,habitat restoration
+1281,860,99.35,monthly,habitat restoration
+129,29757,46.69,monthly,protection
+350,19582,58.76,monthly,breeding
+1765,22026,82.76,monthly,breeding
+806,4218,16.67,monthly,protection
+1911,11123,77.69,monthly,breeding
+1682,11176,65.09,yearly,habitat restoration
+1949,22875,83.22,monthly,breeding
+804,19837,42.69,quarterly,habitat restoration
+1457,16078,82.31,yearly,habitat restoration
+904,29080,87.05,yearly,habitat restoration
+39,29739,75.0,quarterly,protection
+1053,24694,79.03,yearly,breeding
+1013,18748,94.97,monthly,breeding
+302,4838,18.75,yearly,breeding
+738,23541,22.12,quarterly,habitat restoration
+463,17564,2.88,yearly,habitat restoration
+264,23378,34.62,monthly,protection
+1835,26780,46.13,monthly,protection
+437,22511,1.51,monthly,habitat restoration
+1268,25771,54.46,quarterly,protection
+721,25617,58.93,yearly,habitat restoration
+1024,11194,63.21,monthly,breeding
+408,22012,72.19,quarterly,habitat restoration
+1144,2469,91.9,quarterly,protection
+42,3387,60.91,monthly,breeding
+677,19244,55.93,quarterly,protection
+889,21780,28.65,yearly,breeding
+414,11583,8.55,monthly,habitat restoration
+1028,29106,39.28,yearly,protection
+1513,28553,9.66,yearly,habitat restoration
+1521,26313,10.84,monthly,habitat restoration
+667,4853,8.79,quarterly,protection
+1176,351,19.47,yearly,protection
+604,24924,45.22,quarterly,protection
+1189,3201,99.98,monthly,habitat restoration
+607,23985,87.15,quarterly,protection
+251,1103,63.11,monthly,protection
+460,6800,78.18,monthly,breeding
+1144,28141,86.27,yearly,habitat restoration
+1327,229,62.65,yearly,breeding
+1596,6749,60.6,monthly,habitat restoration
+173,26427,0.63,quarterly,habitat restoration
+1466,981,67.77,monthly,protection
+458,2082,29.93,quarterly,habitat restoration
+798,25915,98.37,yearly,breeding
+1129,16949,0.96,yearly,protection
+269,22640,66.25,monthly,protection
+1664,19739,32.74,quarterly,breeding
+1903,16238,21.46,quarterly,habitat restoration
+600,28806,57.11,quarterly,breeding
+791,17156,47.01,quarterly,protection
+1208,29626,28.91,quarterly,breeding
+1975,24718,66.71,monthly,protection
+1065,16392,92.36,monthly,breeding
+1726,12209,55.84,quarterly,breeding
+1473,12433,81.71,monthly,breeding
+1634,8774,95.31,monthly,protection
+1640,3899,98.41,yearly,breeding
+205,15183,12.91,quarterly,habitat restoration
+630,24607,47.76,quarterly,habitat restoration
+1903,2747,44.75,yearly,protection
+1442,746,89.84,quarterly,habitat restoration
+1309,14733,53.03,monthly,habitat restoration
+777,10382,69.14,yearly,breeding
+1947,26971,42.39,quarterly,habitat restoration
+1979,18041,85.48,quarterly,habitat restoration
+161,20978,41.18,yearly,protection
+324,14754,57.67,monthly,protection
+1194,3901,50.34,quarterly,breeding
+806,758,44.89,monthly,protection
+222,8117,3.48,quarterly,protection
+235,13879,15.31,yearly,habitat restoration
+965,18327,23.97,quarterly,habitat restoration
+854,26665,94.59,yearly,protection
+313,4062,78.05,yearly,breeding
+845,5188,58.47,yearly,breeding
+1063,4145,12.74,quarterly,protection
+1474,22307,43.23,quarterly,habitat restoration
+1870,301,52.54,yearly,habitat restoration
+1862,4034,74.91,yearly,protection
+60,7342,47.9,quarterly,habitat restoration
+963,22190,27.96,quarterly,habitat restoration
+600,2424,8.76,monthly,habitat restoration
+543,25008,0.21,yearly,breeding
+244,11991,68.2,quarterly,breeding
+1048,22438,94.27,monthly,habitat restoration
+1686,969,68.35,quarterly,protection
+254,5851,15.5,monthly,breeding
+1820,24212,80.21,yearly,protection
+749,22717,17.6,yearly,breeding
+1602,11512,77.43,yearly,habitat restoration
+495,21344,11.94,quarterly,protection
+961,25092,66.17,quarterly,protection
+701,5668,19.78,quarterly,protection
+1259,27710,61.48,yearly,protection
+148,22942,31.73,quarterly,habitat restoration
+324,22999,21.67,monthly,protection
+28,27384,85.76,yearly,breeding
+4,9588,72.27,quarterly,habitat restoration
+905,14879,7.01,monthly,breeding
+950,15738,58.25,monthly,habitat restoration
+1287,4652,57.34,quarterly,habitat restoration
+1981,24617,57.81,monthly,habitat restoration
+1334,1425,7.81,quarterly,habitat restoration
+417,22721,67.98,quarterly,protection
+4,12838,28.68,quarterly,protection
+378,17638,96.03,quarterly,breeding
+1799,19261,47.38,quarterly,protection
+230,27931,75.32,quarterly,protection
+682,22,39.82,yearly,habitat restoration
+874,4775,64.95,monthly,protection
+1604,23669,12.08,monthly,habitat restoration
+176,29010,33.82,yearly,breeding
+1002,28187,21.11,monthly,protection
+138,9128,22.18,monthly,habitat restoration
+1694,5555,23.58,quarterly,protection
+852,6099,83.19,monthly,breeding
+654,20367,66.67,quarterly,protection
+1210,23981,86.37,quarterly,protection
+1648,24479,84.17,monthly,habitat restoration
+1217,28454,88.7,yearly,habitat restoration
+865,4444,59.84,yearly,breeding
+980,11061,84.66,quarterly,habitat restoration
+1601,8885,98.19,quarterly,habitat restoration
+1366,27783,81.01,monthly,breeding
+1817,8896,80.8,quarterly,breeding
+939,21837,87.79,yearly,protection
+1249,20386,29.22,quarterly,protection
+178,7434,0.05,monthly,breeding
+1841,22888,79.8,quarterly,habitat restoration
+1064,10102,56.37,yearly,breeding
+1178,1960,88.34,yearly,breeding
+280,15164,48.58,quarterly,breeding
+679,27041,86.08,monthly,habitat restoration
+1960,10532,75.28,quarterly,protection
+1851,7580,86.12,monthly,habitat restoration
+1950,7990,57.93,quarterly,protection
+1934,8387,20.86,quarterly,protection
+1962,12348,7.13,quarterly,protection
+1566,19924,31.8,quarterly,breeding
+854,19824,9.05,quarterly,habitat restoration
+1271,19234,63.38,monthly,protection
+1703,22639,71.87,monthly,breeding
+588,1581,10.61,quarterly,habitat restoration
+961,9799,75.83,monthly,habitat restoration
+967,17556,72.73,quarterly,protection
+1400,23176,12.87,monthly,breeding
+1022,18244,43.26,monthly,habitat restoration
+335,5115,7.04,quarterly,habitat restoration
+1809,19534,48.02,yearly,protection
+1118,10060,15.16,quarterly,breeding
+597,13919,4.22,quarterly,habitat restoration
+1882,14969,11.48,yearly,habitat restoration
+257,23737,1.23,quarterly,protection
+1165,2761,26.59,yearly,habitat restoration
+286,21707,4.46,yearly,habitat restoration
+1279,29950,83.0,quarterly,protection
+1775,22140,19.36,yearly,breeding
+1689,21395,70.88,monthly,breeding
+128,12518,74.05,monthly,breeding
+1110,2973,43.7,quarterly,protection
+1242,27883,61.65,yearly,protection
+1117,12583,79.03,yearly,protection
+401,21156,46.74,yearly,protection
+275,26107,58.16,monthly,protection
+1556,12213,81.02,quarterly,habitat restoration
+141,22895,6.18,yearly,breeding
+768,29983,39.39,yearly,habitat restoration
+1363,2048,41.13,yearly,breeding
+982,20394,26.45,monthly,breeding
+333,25868,78.5,quarterly,protection
+457,1929,32.02,quarterly,breeding
+1790,23015,92.7,monthly,protection
+492,16338,8.66,monthly,protection
+1358,9416,83.65,yearly,habitat restoration
+1976,27592,70.96,monthly,protection
+914,5759,13.3,monthly,breeding
+19,28289,8.02,monthly,breeding
+1169,487,79.45,monthly,breeding
+1770,2120,70.68,monthly,breeding
+1843,10447,38.46,monthly,protection
+941,28841,30.38,yearly,habitat restoration
+1335,18353,70.07,monthly,protection
+13,23379,33.52,yearly,habitat restoration
+1157,16797,57.82,quarterly,habitat restoration
+107,25262,24.83,yearly,protection
+1320,6882,23.48,quarterly,breeding
+1355,29325,52.0,monthly,protection
+417,1867,44.56,quarterly,habitat restoration
+6,19676,40.39,yearly,breeding
+65,12261,4.09,monthly,habitat restoration
+999,14554,61.43,yearly,protection
+44,24620,10.67,quarterly,breeding
+1462,20221,45.37,monthly,habitat restoration
+1,7383,38.94,quarterly,habitat restoration
+951,12879,31.5,quarterly,breeding
+1895,9873,66.41,yearly,habitat restoration
+178,23936,51.49,monthly,habitat restoration
+1476,26295,86.79,monthly,protection
+139,21406,0.06,yearly,protection
+1712,20694,80.22,yearly,breeding
+167,16811,29.11,quarterly,protection
+1761,25587,2.95,monthly,habitat restoration
+1982,2987,50.47,yearly,habitat restoration
+849,9076,26.99,yearly,breeding
+449,5497,47.67,quarterly,habitat restoration
+1746,3640,83.22,yearly,breeding
+1638,17586,33.61,monthly,protection
+301,22869,56.49,yearly,breeding
+974,5860,33.9,quarterly,protection
+993,28417,17.72,yearly,habitat restoration
+1172,27383,35.94,monthly,breeding
+599,2091,16.31,yearly,protection
+1625,4440,22.91,monthly,breeding
+970,21804,0.6,monthly,habitat restoration
+479,6624,53.3,yearly,habitat restoration
+1120,18984,29.5,quarterly,breeding
+1611,18585,86.24,yearly,habitat restoration
+1454,20572,13.91,yearly,habitat restoration
+1490,15003,89.5,quarterly,habitat restoration
+1354,19850,62.32,quarterly,habitat restoration
+34,18214,25.96,yearly,protection
+1426,17328,20.19,yearly,habitat restoration
+1051,15702,91.5,quarterly,breeding
+711,7305,79.53,monthly,habitat restoration
+1781,25452,21.15,monthly,habitat restoration
+1983,22809,52.51,quarterly,protection
+921,14925,2.99,monthly,breeding
+485,26182,52.06,quarterly,habitat restoration
+1287,3133,30.91,monthly,habitat restoration
+107,25735,99.09,monthly,protection
+737,7507,86.38,quarterly,protection
+573,3032,81.46,quarterly,breeding
+131,19146,60.18,quarterly,protection
+825,1667,31.22,monthly,protection
+248,10782,24.41,quarterly,protection
+168,28086,76.01,monthly,protection
+1276,6821,94.01,yearly,protection
+148,29844,8.94,monthly,breeding
+638,27527,33.85,yearly,protection
+1149,17757,86.49,monthly,habitat restoration
+392,4933,96.61,monthly,breeding
+150,5976,93.05,quarterly,protection
+749,26906,76.0,yearly,protection
+1839,12200,96.84,yearly,habitat restoration
+1275,1077,22.48,quarterly,habitat restoration
+1145,29137,10.07,quarterly,protection
+1969,15998,47.63,quarterly,habitat restoration
+1319,22566,19.09,yearly,protection
+986,25539,75.05,monthly,protection
+1781,13199,61.84,yearly,habitat restoration
+1088,22526,34.76,monthly,protection
+1233,6188,54.86,quarterly,habitat restoration
+144,6159,58.5,monthly,breeding
+1441,15354,7.12,quarterly,protection
+1092,14281,5.79,quarterly,protection
+938,10249,38.68,yearly,protection
+107,14103,37.21,monthly,breeding
+510,25073,76.87,quarterly,breeding
+263,1007,0.49,monthly,habitat restoration
+1047,15837,15.72,yearly,breeding
+1723,22952,73.45,quarterly,protection
+1511,13222,62.95,yearly,habitat restoration
+997,17330,59.24,monthly,breeding
+1204,5453,71.56,yearly,habitat restoration
+1451,18464,70.83,yearly,habitat restoration
+1243,29225,57.88,yearly,protection
+1245,12767,96.67,quarterly,breeding
+1682,6757,92.21,monthly,habitat restoration
+1575,9252,43.99,yearly,habitat restoration
+1373,5853,26.39,quarterly,protection
+1644,24956,4.84,monthly,protection
+1514,20636,96.21,yearly,breeding
+351,6559,35.43,monthly,protection
+356,4939,6.88,monthly,habitat restoration
+287,517,4.09,quarterly,protection
+852,16277,43.46,yearly,breeding
+1639,21746,89.29,yearly,protection
+1494,9945,70.31,yearly,breeding
+485,22027,84.45,yearly,habitat restoration
+369,12104,32.48,yearly,breeding
+1962,28304,67.04,yearly,breeding
+1356,333,31.3,quarterly,breeding
+1271,19483,90.18,quarterly,protection
+700,11911,54.31,yearly,habitat restoration
+188,22827,75.44,monthly,breeding
+125,18942,71.98,monthly,protection
+524,7868,77.59,quarterly,breeding
+1076,13133,74.84,yearly,habitat restoration
+1607,8430,0.46,yearly,habitat restoration
+1756,974,64.23,monthly,habitat restoration
+73,18271,97.12,yearly,breeding
+1233,8897,95.59,yearly,protection
+325,10665,77.68,quarterly,breeding
+1814,29336,53.87,yearly,breeding
+1729,27540,86.8,monthly,breeding
+1563,24054,88.67,yearly,breeding
+70,23584,16.37,yearly,habitat restoration
+401,15796,54.98,yearly,habitat restoration
+96,5258,52.48,monthly,breeding
+831,2244,16.06,quarterly,habitat restoration
+419,11395,39.94,yearly,protection
+1632,27823,49.46,quarterly,breeding
+48,7179,6.93,monthly,breeding
+1334,1603,59.38,quarterly,habitat restoration
+1648,28967,92.26,monthly,habitat restoration
+1239,7151,73.1,yearly,protection
+1048,27678,64.76,quarterly,breeding
+850,8097,56.62,quarterly,habitat restoration
+1738,17359,55.34,monthly,habitat restoration
+593,8437,14.41,yearly,habitat restoration
+916,3773,53.45,yearly,protection
+1950,11200,86.38,yearly,protection
+762,5591,52.25,yearly,breeding
+870,10961,63.84,monthly,habitat restoration
+895,4117,8.89,yearly,protection
+1684,26278,97.12,monthly,breeding
+892,16855,59.9,monthly,breeding
+843,1115,25.9,quarterly,habitat restoration
+462,11920,13.2,quarterly,habitat restoration
+1931,26657,83.33,monthly,protection
+1153,12246,96.72,quarterly,breeding
+1961,21897,47.8,yearly,habitat restoration
+1557,17163,74.33,yearly,habitat restoration
+126,1631,46.44,yearly,breeding
+1013,28862,98.66,monthly,habitat restoration
+792,27132,90.11,monthly,breeding
+1182,20544,33.18,yearly,protection
+1484,5083,64.1,monthly,habitat restoration
+903,16974,5.89,yearly,protection
+484,14450,4.59,monthly,breeding
+1003,10729,83.5,monthly,habitat restoration
+351,10507,90.9,quarterly,breeding
+1137,12205,28.28,monthly,protection
+1332,17900,61.63,quarterly,habitat restoration
+1753,26214,74.47,monthly,habitat restoration
+1869,1975,10.87,monthly,protection
+607,910,47.05,yearly,protection
+1250,23063,80.84,monthly,protection
+1906,13824,80.04,quarterly,breeding
+716,26567,94.38,yearly,protection
+1096,28710,76.05,yearly,breeding
+390,21947,95.42,monthly,habitat restoration
+259,6214,49.57,quarterly,breeding
+1631,16942,48.49,monthly,protection
+1928,5210,89.71,quarterly,breeding
+1767,3767,58.46,yearly,breeding
+175,22064,46.93,yearly,breeding
+671,10670,30.68,quarterly,protection
+1853,10227,0.67,quarterly,habitat restoration
+1696,2099,87.31,quarterly,breeding
+1745,13244,80.44,monthly,habitat restoration
+798,11261,22.05,yearly,breeding
+1122,28294,63.37,monthly,habitat restoration
+1568,4822,59.83,yearly,habitat restoration
+1241,29120,91.76,monthly,protection
+1918,14892,63.36,yearly,protection
+882,9186,92.19,monthly,breeding
+776,25950,50.68,quarterly,habitat restoration
+813,6112,10.89,quarterly,protection
+873,26127,57.78,quarterly,habitat restoration
+1018,29985,72.21,yearly,habitat restoration
+662,8116,21.71,quarterly,habitat restoration
+797,11461,61.27,yearly,habitat restoration
+781,8763,85.75,yearly,habitat restoration
+402,850,98.06,yearly,habitat restoration
+85,22333,45.98,yearly,protection
+1561,4463,87.3,quarterly,breeding
+424,967,72.62,monthly,breeding
+562,4112,47.33,yearly,breeding
+1142,5067,17.92,quarterly,protection
+1040,21133,70.36,monthly,protection
+1996,8587,8.89,monthly,breeding
+1350,3037,84.46,monthly,habitat restoration
+537,6654,11.89,quarterly,breeding
+368,465,75.24,quarterly,habitat restoration
+1307,1112,12.41,yearly,protection
+1836,15552,17.1,yearly,habitat restoration
+1246,9027,97.66,monthly,protection
+407,28933,28.56,monthly,habitat restoration
+1020,23946,71.81,monthly,breeding
+955,3007,27.37,quarterly,protection
+707,14624,66.3,yearly,habitat restoration
+667,18803,13.69,monthly,breeding
+197,18568,8.33,monthly,habitat restoration
+960,24454,20.68,quarterly,habitat restoration
+84,17425,0.88,quarterly,habitat restoration
+506,8411,6.23,monthly,protection
+1272,14187,46.81,monthly,breeding
+135,25630,20.39,monthly,habitat restoration
+1642,27600,40.35,yearly,habitat restoration
+1560,11963,9.47,monthly,protection
+389,18698,84.57,quarterly,habitat restoration
+840,28647,96.84,yearly,breeding
+125,7967,81.07,yearly,habitat restoration
+385,13462,97.08,yearly,habitat restoration
+734,18684,62.46,monthly,breeding
+802,18160,91.76,quarterly,habitat restoration
+1437,21189,85.46,yearly,breeding
+1324,1159,17.53,yearly,breeding
+1448,29175,34.74,monthly,protection
+187,29176,94.91,quarterly,protection
+866,16898,49.17,yearly,protection
+1827,8990,16.43,monthly,habitat restoration
+1860,24397,84.09,quarterly,breeding
+296,25296,56.54,quarterly,protection
+533,25036,78.36,quarterly,protection
+1600,11483,42.31,quarterly,breeding
+1141,27564,94.98,quarterly,habitat restoration
+501,10634,59.03,monthly,protection
+910,19507,40.55,yearly,protection
+77,14936,19.13,monthly,habitat restoration
+1150,23052,30.61,monthly,protection
+171,20356,37.26,yearly,protection
+613,23979,33.22,yearly,protection
+1819,28369,42.71,monthly,habitat restoration
+1274,25467,62.45,quarterly,protection
+1130,20416,41.75,quarterly,protection
+1977,23756,85.71,monthly,protection
+1081,8238,35.38,monthly,breeding
+96,317,34.51,yearly,protection
+1211,25130,25.35,quarterly,breeding
+1005,14101,57.0,monthly,protection
+1251,4877,20.45,quarterly,breeding
+1160,9528,63.38,yearly,protection
+1835,2581,19.27,quarterly,habitat restoration
+1498,3468,85.28,yearly,protection
+834,17077,90.79,quarterly,breeding
+491,16059,30.19,yearly,protection
+909,1234,14.23,quarterly,protection
+1813,28852,20.98,yearly,breeding
+1454,10561,50.22,yearly,breeding
+88,3458,41.04,yearly,breeding
+1403,2170,50.09,yearly,breeding
+240,5758,75.39,yearly,protection
+1691,16217,61.49,yearly,protection
+1374,494,87.48,monthly,protection
+1228,14263,73.37,monthly,protection
+1834,15251,79.68,monthly,habitat restoration
+498,15450,72.11,quarterly,protection
+1631,15192,3.77,monthly,protection
+1937,29985,68.28,yearly,habitat restoration
+515,17053,41.06,monthly,protection
+133,29316,89.81,monthly,protection
+512,6230,48.84,yearly,habitat restoration
+600,15520,77.48,yearly,protection
+252,27046,62.6,quarterly,breeding
+547,995,96.34,quarterly,breeding
+1927,29225,1.75,quarterly,protection
+1889,792,44.7,yearly,habitat restoration
+1878,20258,1.96,yearly,breeding
+794,21497,9.69,quarterly,protection
+1476,1907,26.75,quarterly,breeding
+1786,21839,39.31,quarterly,habitat restoration
+1374,16453,73.97,yearly,habitat restoration
+1611,25447,37.96,monthly,breeding
+1485,3169,2.59,quarterly,habitat restoration
+1567,23586,20.89,yearly,breeding
+80,12519,61.45,monthly,habitat restoration
+1782,6081,53.51,quarterly,habitat restoration
+1536,26825,24.99,yearly,protection
+449,10319,61.64,quarterly,protection
+1166,7850,67.16,monthly,breeding
+1257,7728,71.38,yearly,habitat restoration
+573,8570,34.83,yearly,protection
+1240,27319,11.48,yearly,breeding
+1492,26343,72.08,monthly,habitat restoration
+486,9731,44.55,quarterly,protection
+155,14108,27.55,monthly,habitat restoration
+571,9119,40.83,quarterly,habitat restoration
+383,4751,8.24,yearly,habitat restoration
+43,9657,3.78,monthly,breeding
+136,19218,51.87,quarterly,breeding
+626,25012,42.0,yearly,habitat restoration
+1938,27566,40.65,yearly,protection
+1127,4482,49.59,yearly,protection
+1814,26951,22.58,yearly,breeding
+1697,10612,31.8,yearly,habitat restoration
+525,22242,43.78,monthly,habitat restoration
+1595,13942,41.81,monthly,protection
+59,27626,33.08,yearly,breeding
+716,18372,90.06,quarterly,habitat restoration
+1900,22370,63.41,yearly,protection
+1956,11785,82.21,yearly,breeding
+1624,1475,84.59,monthly,protection
+528,5103,20.59,quarterly,protection
+1335,23552,44.64,monthly,breeding
+246,7835,31.12,quarterly,protection
+886,5262,34.31,monthly,habitat restoration
+1184,4183,41.39,monthly,habitat restoration
+397,8928,9.8,quarterly,protection
+666,29276,42.31,yearly,protection
+957,3371,13.8,quarterly,breeding
+241,15786,29.43,yearly,protection
+1028,15254,51.03,monthly,breeding
+191,19161,67.02,monthly,breeding
+199,13068,92.85,quarterly,breeding
+1184,12532,35.89,quarterly,protection
+702,18069,80.21,quarterly,habitat restoration
+881,10598,36.78,monthly,habitat restoration
+537,19542,33.94,yearly,breeding
+1946,16812,35.71,yearly,breeding
+525,13452,82.76,yearly,protection
+936,1149,53.11,monthly,habitat restoration
+50,5301,73.87,monthly,protection
+828,5193,73.78,monthly,protection
+1683,5494,38.44,yearly,protection
+410,6308,91.18,yearly,protection
+1449,18495,0.24,quarterly,breeding
+1044,25356,14.07,quarterly,habitat restoration
+1219,288,78.57,yearly,breeding
+440,1950,16.41,quarterly,habitat restoration
+1612,2122,68.68,quarterly,protection
+1110,15316,51.29,yearly,habitat restoration
+616,21494,32.99,monthly,habitat restoration
+1327,22841,88.89,quarterly,breeding
+782,10839,58.28,monthly,protection
+486,20959,37.37,quarterly,habitat restoration
+1049,1622,27.68,yearly,habitat restoration
+273,28642,41.61,quarterly,habitat restoration
+138,20562,96.93,monthly,breeding
+1095,11140,62.73,monthly,breeding
+763,6764,77.76,monthly,habitat restoration
+733,22178,8.67,yearly,breeding
+1297,29111,84.21,yearly,habitat restoration
+1110,7998,60.57,yearly,habitat restoration
+1934,13656,14.93,quarterly,breeding
+1841,13782,51.58,quarterly,habitat restoration
+1411,5524,3.74,quarterly,breeding
+1870,16058,95.09,quarterly,habitat restoration
+1514,9520,88.67,monthly,breeding
+48,16434,84.44,monthly,breeding
+773,12102,85.09,yearly,habitat restoration
+1542,1290,42.96,quarterly,habitat restoration
+82,11046,36.76,quarterly,habitat restoration
+90,6490,89.79,quarterly,breeding
+140,29768,93.53,quarterly,breeding
+1763,25924,56.81,quarterly,breeding
+716,27751,29.21,quarterly,breeding
+1260,4629,17.65,yearly,habitat restoration
+1362,20079,12.18,yearly,habitat restoration
+1469,22608,32.7,monthly,protection
+898,12669,10.89,yearly,habitat restoration
+613,17828,62.3,monthly,breeding
+75,1605,38.84,yearly,protection
+1416,26833,89.59,quarterly,habitat restoration
+1849,6226,60.28,yearly,habitat restoration
+921,28179,6.54,yearly,habitat restoration
+1035,24421,93.08,monthly,protection
+610,17628,23.31,monthly,breeding
+1096,5052,91.69,quarterly,habitat restoration
+395,392,38.79,monthly,breeding
+100,26385,40.27,yearly,habitat restoration
+969,5370,86.78,quarterly,habitat restoration
+139,13486,41.33,quarterly,habitat restoration
+259,16187,62.84,monthly,protection
+1341,4303,16.35,yearly,breeding
+142,3755,19.31,monthly,protection
+936,29978,12.84,monthly,habitat restoration
+748,946,49.97,yearly,protection
+1662,21418,11.07,yearly,protection
+975,29576,40.91,yearly,protection
+963,266,1.05,yearly,breeding
+1320,25331,4.61,quarterly,habitat restoration
+1144,3545,87.58,quarterly,habitat restoration
+1709,22562,74.85,quarterly,habitat restoration
+907,21469,55.15,yearly,habitat restoration
+3,6118,45.88,quarterly,breeding
+1859,29973,33.47,yearly,habitat restoration
+1496,27463,43.04,yearly,protection
+1679,12291,52.41,quarterly,habitat restoration
+422,12175,0.68,yearly,habitat restoration
+1243,27158,10.76,quarterly,protection
+1957,25007,0.04,quarterly,protection
+847,16719,6.55,quarterly,habitat restoration
+720,17114,80.02,yearly,protection
+530,12146,99.82,yearly,habitat restoration
+756,21740,63.87,quarterly,protection
+1863,29770,10.05,quarterly,breeding
+660,6036,54.77,quarterly,habitat restoration
+242,21911,29.01,quarterly,breeding
+990,17372,63.87,quarterly,habitat restoration
+881,29265,94.19,quarterly,breeding
+98,21809,28.7,quarterly,breeding
+1536,19323,96.53,monthly,breeding
+1675,14965,59.22,quarterly,habitat restoration
+686,19438,50.1,yearly,breeding
+137,27939,60.85,yearly,protection
+1482,20059,14.76,monthly,breeding
+1493,3170,63.53,monthly,breeding
+1967,25837,31.52,yearly,breeding
+90,24072,92.18,yearly,breeding
+1673,18217,54.09,quarterly,habitat restoration
+1495,25618,10.18,monthly,protection
+952,28134,10.28,quarterly,breeding
+1425,8436,22.43,yearly,breeding
+1829,5912,9.55,yearly,habitat restoration
+142,5921,9.84,monthly,breeding
+436,23611,46.65,yearly,habitat restoration
+1679,20049,31.25,quarterly,habitat restoration
+56,9204,71.19,monthly,habitat restoration
+1171,28660,66.6,monthly,habitat restoration
+1532,17271,91.39,yearly,breeding
+1760,1657,12.65,yearly,breeding
+142,4485,83.11,monthly,habitat restoration
+516,20037,24.28,yearly,breeding
+1215,11833,91.26,yearly,breeding
+1797,23385,48.68,yearly,habitat restoration
+717,26626,98.28,quarterly,breeding
+227,24785,19.53,monthly,breeding
+1690,12020,79.52,quarterly,protection
+1424,23808,69.25,quarterly,habitat restoration
+1121,24010,59.54,quarterly,breeding
+1794,21736,75.67,yearly,protection
+1840,24699,9.0,quarterly,protection
+1836,2318,53.51,monthly,breeding
+1003,8567,88.55,yearly,habitat restoration
+833,5062,34.65,quarterly,habitat restoration
+766,4277,76.1,yearly,protection
+223,21513,44.81,monthly,protection
+1944,14155,49.36,monthly,breeding
+333,19862,42.06,monthly,protection
+138,26310,86.2,quarterly,protection
+594,28878,76.76,quarterly,breeding
+1758,2534,65.88,quarterly,breeding
+582,10059,28.62,monthly,protection
+546,9760,72.39,quarterly,breeding
+1054,11181,17.86,monthly,protection
+1840,29505,71.79,monthly,protection
+585,18616,84.05,yearly,protection
+1000,28278,43.3,quarterly,protection
+848,21014,73.02,yearly,habitat restoration
+726,19768,92.35,monthly,breeding
+54,22124,78.47,monthly,habitat restoration
+1677,9565,66.14,yearly,breeding
+144,26630,82.18,yearly,protection
+41,25915,57.47,monthly,habitat restoration
+1118,17175,87.19,yearly,habitat restoration
+341,28125,61.14,yearly,habitat restoration
+713,7640,7.69,yearly,protection
+222,22336,79.64,quarterly,breeding
+1817,952,58.13,monthly,breeding
+813,21360,90.22,quarterly,protection
+1670,22037,62.63,yearly,protection
+482,9339,86.02,monthly,protection
+157,28564,85.15,yearly,breeding
+596,18172,92.4,monthly,breeding
+1065,15183,14.78,quarterly,breeding
+17,27371,27.37,yearly,breeding
+1081,20749,77.7,yearly,habitat restoration
+1546,26278,53.98,monthly,habitat restoration
+540,28351,5.75,quarterly,protection
+1497,7790,60.89,yearly,habitat restoration
+340,25385,82.33,yearly,habitat restoration
+334,27885,84.33,monthly,protection
+741,22202,28.02,quarterly,protection
+728,23330,13.42,yearly,breeding
+1867,20974,38.2,yearly,protection
+942,3601,61.5,monthly,habitat restoration
+713,21754,68.3,monthly,habitat restoration
+319,26151,66.15,monthly,protection
+243,17217,57.63,quarterly,protection
+31,10449,40.71,monthly,protection
+1951,17771,26.88,yearly,habitat restoration
+545,6858,10.81,quarterly,breeding
+1831,4391,6.56,yearly,habitat restoration
+1918,6377,65.44,quarterly,breeding
+412,28981,81.7,monthly,habitat restoration
+1239,3698,88.93,monthly,protection
+1947,3954,1.04,yearly,habitat restoration
+55,13038,48.55,monthly,breeding
+924,16777,32.41,quarterly,protection
+1497,19506,32.57,yearly,habitat restoration
+1796,5388,5.14,quarterly,breeding
+385,21595,62.97,yearly,breeding
+325,26899,3.13,yearly,habitat restoration
+1216,2400,14.56,monthly,habitat restoration
+1984,25128,2.8,quarterly,breeding
+125,25377,79.34,quarterly,protection
+980,13230,85.57,yearly,protection
+267,17240,9.78,quarterly,breeding
+1895,6138,55.56,monthly,protection
+1798,1348,58.4,monthly,breeding
+1056,89,66.41,monthly,habitat restoration
+457,4461,14.7,monthly,breeding
+499,11783,97.34,yearly,protection
+887,7184,65.05,quarterly,breeding
+1516,29659,13.35,monthly,breeding
+908,16856,42.69,quarterly,breeding
+1910,15724,80.77,yearly,breeding
+1506,12709,60.06,monthly,habitat restoration
+289,14572,20.78,quarterly,protection
+140,9748,5.16,monthly,habitat restoration
+150,26797,13.19,yearly,protection
+103,16213,38.42,monthly,habitat restoration
+1365,14489,63.55,monthly,protection
+1429,8575,47.16,monthly,protection
+1095,17663,86.31,yearly,breeding
+18,23672,56.86,monthly,protection
+1390,15825,1.25,monthly,habitat restoration
+684,26092,84.92,yearly,habitat restoration
+1021,25926,51.09,quarterly,breeding
+1413,28116,18.1,yearly,breeding
+99,10389,38.43,yearly,habitat restoration
+325,12248,11.81,quarterly,protection
+849,13027,18.69,yearly,protection
+1362,27550,92.33,quarterly,protection
+1622,8543,81.6,yearly,protection
+964,26217,95.26,monthly,protection
+510,22734,0.57,monthly,habitat restoration
+1885,22777,66.63,quarterly,habitat restoration
+45,8119,39.7,quarterly,breeding
+218,15545,94.82,yearly,breeding
+1335,22791,21.41,quarterly,breeding
+242,13792,44.5,yearly,protection
+327,759,44.52,yearly,habitat restoration
+688,18138,72.57,monthly,habitat restoration
+1355,24712,88.67,yearly,breeding
+1721,12434,49.33,yearly,protection
+464,7364,51.94,quarterly,breeding
+488,9708,18.53,monthly,protection
+66,20189,8.83,quarterly,protection
+951,27019,94.14,quarterly,habitat restoration
+1415,6672,37.14,monthly,habitat restoration
+1598,27193,69.41,quarterly,habitat restoration
+1051,10004,18.54,quarterly,breeding
+75,2740,7.46,monthly,breeding
+1195,14316,79.59,quarterly,breeding
+1044,12687,91.2,monthly,habitat restoration
+561,14605,64.11,yearly,habitat restoration
+1704,11023,45.19,quarterly,breeding
+1574,2621,18.1,monthly,breeding
+217,3658,88.45,quarterly,breeding
+1733,28452,82.21,quarterly,habitat restoration
+1731,16904,70.11,yearly,protection
+396,9235,73.38,yearly,habitat restoration
+21,4874,88.57,yearly,breeding
+133,12228,75.91,monthly,breeding
+1637,23841,58.14,quarterly,breeding
+1392,7763,30.36,quarterly,protection
+1900,26576,44.07,quarterly,breeding
+662,3219,72.23,monthly,habitat restoration
+1419,5683,44.75,yearly,habitat restoration
+790,10029,71.39,monthly,breeding
+220,22695,86.83,yearly,habitat restoration
+267,12490,23.91,yearly,protection
+81,26030,2.5,quarterly,habitat restoration
+1472,2064,37.44,monthly,protection
+1736,9118,74.43,quarterly,protection
+419,14133,80.69,yearly,habitat restoration
+1748,12950,99.36,yearly,protection
+1066,3861,56.26,yearly,habitat restoration
+214,23089,16.82,yearly,breeding
+1079,16672,81.52,yearly,habitat restoration
+1565,4044,16.3,quarterly,habitat restoration
+277,28204,19.38,yearly,protection
+1659,1935,45.86,monthly,habitat restoration
+91,14475,9.8,yearly,habitat restoration
+730,20120,13.29,yearly,habitat restoration
+1354,9704,23.78,yearly,protection
+144,22270,17.47,quarterly,habitat restoration
+333,7535,98.93,monthly,protection
+1762,15872,78.47,quarterly,habitat restoration
+429,7507,51.53,yearly,habitat restoration
+1145,11965,70.43,quarterly,habitat restoration
+142,21493,32.28,yearly,protection
+1570,12408,37.76,yearly,habitat restoration
+228,18873,87.56,monthly,breeding
+267,5946,20.56,quarterly,breeding
+217,22143,21.6,quarterly,protection
+593,22310,68.98,monthly,protection
+1230,8757,55.92,quarterly,breeding
+834,8741,49.93,quarterly,breeding
+1801,15779,61.07,monthly,habitat restoration
+634,352,68.96,monthly,breeding
+1558,6941,15.17,yearly,breeding
+66,1839,65.82,yearly,protection
+1637,18458,25.12,yearly,protection
+549,4254,63.33,yearly,breeding
+532,12366,26.67,quarterly,habitat restoration
+886,29629,89.73,yearly,habitat restoration
+1844,18219,13.95,yearly,breeding
+206,27342,60.85,yearly,breeding
+1487,7122,4.85,monthly,habitat restoration
+442,3188,84.38,monthly,breeding
+732,25550,90.98,yearly,protection
+1665,27193,45.16,yearly,habitat restoration
+285,11126,2.68,monthly,protection
+1955,28929,11.05,monthly,breeding
+589,18819,70.4,monthly,habitat restoration
+73,19985,51.95,yearly,habitat restoration
+396,24008,62.07,yearly,habitat restoration
+555,18710,61.84,quarterly,breeding
+1253,4004,68.52,yearly,protection
+255,24224,86.9,quarterly,protection
+742,16144,24.53,yearly,habitat restoration
+510,7419,10.38,quarterly,protection
+483,25301,96.9,yearly,breeding
+348,6691,11.16,monthly,protection
+1241,13674,74.15,yearly,habitat restoration
+336,15137,17.65,monthly,protection
+1052,21617,6.09,yearly,habitat restoration
+1784,24402,53.9,quarterly,breeding
+627,11783,48.65,monthly,breeding
+490,23230,36.07,yearly,habitat restoration
+1857,8464,32.85,yearly,habitat restoration
+1886,2727,3.34,quarterly,protection
+1826,8722,92.18,quarterly,breeding
+1601,979,48.48,monthly,habitat restoration
+1659,5386,83.62,monthly,breeding
+580,24603,48.23,monthly,breeding
+176,8485,94.12,yearly,habitat restoration
+1537,23924,76.25,monthly,protection
+1844,14200,44.49,monthly,breeding
+1812,26920,86.44,yearly,protection
+1405,22579,7.95,quarterly,breeding
+183,6603,0.64,quarterly,breeding
+1373,12988,71.81,quarterly,protection
+223,29369,88.47,yearly,protection
+563,18066,20.6,quarterly,protection
+826,7856,9.29,monthly,habitat restoration
+1005,6586,63.18,monthly,habitat restoration
+619,28121,31.48,quarterly,protection
+322,22102,81.92,monthly,habitat restoration
+912,8372,8.98,yearly,habitat restoration
+895,19307,63.22,quarterly,habitat restoration
+1388,2920,24.16,quarterly,protection
+1295,22350,63.82,quarterly,breeding
+1310,15790,37.39,quarterly,protection
+124,2637,98.18,monthly,habitat restoration
+1429,1451,1.79,monthly,breeding
+849,16011,53.9,monthly,breeding
+97,23274,4.99,yearly,breeding
+1665,29249,7.18,monthly,protection
+977,25186,6.66,yearly,protection
+1618,26130,69.11,monthly,habitat restoration
+942,24407,81.6,quarterly,habitat restoration
+1301,8806,20.26,monthly,protection
+586,3550,45.72,quarterly,breeding
+1468,26094,3.59,monthly,habitat restoration
+43,22152,44.07,yearly,habitat restoration
+829,2344,33.4,monthly,protection
+1988,6542,23.15,quarterly,protection
+1444,17391,37.94,monthly,breeding
+624,23929,60.42,monthly,protection
+1832,13063,60.92,quarterly,protection
+1597,25163,1.66,monthly,breeding
+575,26762,73.03,monthly,protection
+1831,921,29.56,monthly,breeding
+1995,6426,33.5,quarterly,protection
+287,6083,32.33,quarterly,protection
+658,6376,84.99,yearly,habitat restoration
+1564,19641,56.04,monthly,protection
+985,24102,70.73,quarterly,breeding
+1154,11990,43.83,quarterly,protection
+902,13658,52.64,quarterly,breeding
+1540,11478,28.87,quarterly,protection
+92,16962,98.91,yearly,protection
+580,7606,17.64,quarterly,protection
+499,5031,94.32,yearly,breeding
+429,23207,16.53,yearly,habitat restoration
+1016,28294,1.0,quarterly,habitat restoration
+97,24295,54.24,yearly,protection
+1735,20151,47.27,monthly,breeding
+921,5742,68.29,yearly,protection
+1560,19112,79.81,monthly,habitat restoration
+395,27378,73.59,quarterly,breeding
+463,18648,41.94,yearly,protection
+424,14253,10.78,monthly,habitat restoration
+1289,6579,20.85,monthly,habitat restoration
+1325,21610,44.33,yearly,habitat restoration
+1981,27198,40.8,monthly,habitat restoration
+1923,7585,1.41,monthly,breeding
+1643,16872,14.22,monthly,habitat restoration
+1764,22632,51.2,quarterly,habitat restoration
+51,1629,87.32,yearly,breeding
+26,21056,86.11,monthly,breeding
+1154,24661,42.62,quarterly,breeding
+1006,11450,13.62,quarterly,protection
+1746,4491,77.54,monthly,protection
+376,27969,16.69,quarterly,breeding
+988,11020,15.02,monthly,breeding
+416,6640,90.56,monthly,protection
+186,28818,99.93,yearly,breeding
+466,26859,2.69,quarterly,protection
+1939,28708,15.53,yearly,protection
+631,3124,24.77,yearly,protection
+545,18671,80.15,yearly,breeding
+1820,4804,32.14,yearly,habitat restoration
+772,18375,1.28,quarterly,breeding
+1730,19142,17.0,yearly,protection
+1986,21352,36.34,yearly,breeding
+1613,20353,91.67,quarterly,habitat restoration
+1678,11393,10.72,quarterly,protection
+732,20947,74.8,yearly,habitat restoration
+1670,20370,30.51,monthly,breeding
+1379,20777,77.05,yearly,breeding
+1779,17087,98.21,yearly,protection
+1274,25929,67.73,yearly,breeding
+1982,18845,47.56,monthly,breeding
+290,10864,78.9,yearly,habitat restoration
+969,5759,66.26,yearly,protection
+189,7709,43.57,monthly,protection
+1853,9041,46.24,yearly,habitat restoration
+520,1382,1.17,yearly,habitat restoration
+148,6442,58.71,quarterly,protection
+750,25362,53.38,yearly,protection
+1859,799,12.79,quarterly,breeding
+497,9211,45.63,yearly,habitat restoration
+1070,12072,62.5,monthly,habitat restoration
+1397,604,76.87,yearly,habitat restoration
+1734,29893,65.82,monthly,habitat restoration
+1377,19348,61.8,quarterly,habitat restoration
+1360,19049,84.33,monthly,habitat restoration
+1779,26860,63.06,monthly,breeding
+74,29904,18.86,yearly,breeding
+1067,433,82.29,quarterly,breeding
+1022,23220,45.37,monthly,habitat restoration
+582,15781,68.61,monthly,breeding
+380,966,84.72,yearly,breeding
+136,9429,36.85,yearly,breeding
+289,3315,70.06,quarterly,protection
+52,4308,74.39,monthly,protection
+8,12979,26.18,monthly,protection
+1774,7509,76.81,yearly,habitat restoration
+95,4048,4.42,monthly,breeding
+699,18540,24.48,monthly,breeding
+1692,17887,0.36,quarterly,breeding
+361,10717,29.88,monthly,protection
+543,16132,67.01,quarterly,habitat restoration
+967,26702,13.56,quarterly,breeding
+686,24746,85.52,monthly,protection
+823,15508,38.39,quarterly,protection
+1210,14343,89.35,quarterly,protection
+460,4337,91.37,quarterly,protection
+998,11567,77.57,quarterly,breeding
+345,14168,46.61,yearly,protection
+1322,24177,46.78,yearly,breeding
+197,7046,80.69,quarterly,protection
+877,6217,10.08,yearly,protection
+560,22201,9.76,yearly,protection
+744,25880,5.79,quarterly,protection
+67,16139,93.59,quarterly,breeding
+733,26590,26.83,yearly,habitat restoration
+578,27,66.86,quarterly,habitat restoration
+117,10780,31.99,monthly,protection
+1100,27585,67.97,quarterly,habitat restoration
+1534,23099,1.99,quarterly,protection
+302,4364,84.96,yearly,protection
+974,26348,94.11,monthly,breeding
+1132,29938,15.0,yearly,habitat restoration
+1748,9789,70.96,quarterly,habitat restoration
+247,19271,89.49,quarterly,protection
+1282,6604,92.43,yearly,habitat restoration
+82,11618,17.69,quarterly,habitat restoration
+1498,7190,40.12,monthly,protection
+581,18766,69.23,quarterly,habitat restoration
+1313,9704,20.23,quarterly,breeding
+775,6523,32.3,quarterly,breeding
+539,19932,8.16,quarterly,protection
+1482,26521,11.83,monthly,breeding
+403,18917,28.61,quarterly,habitat restoration
+1890,8605,71.03,monthly,breeding
+290,1857,43.23,quarterly,breeding
+310,12688,18.63,yearly,protection
+1587,15857,49.48,monthly,protection
+582,11012,52.55,monthly,habitat restoration
+1310,13600,67.99,quarterly,protection
+383,14361,55.75,quarterly,habitat restoration
+1952,21663,69.75,yearly,protection
+1631,9171,60.81,yearly,habitat restoration
+1084,24206,68.42,monthly,habitat restoration
+1781,26443,70.11,quarterly,habitat restoration
+1348,4912,19.37,yearly,habitat restoration
+700,26358,94.18,quarterly,protection
+1134,2739,13.55,quarterly,breeding
+903,12440,70.59,yearly,protection
+657,28616,73.09,quarterly,breeding
+1835,5509,53.37,monthly,habitat restoration
+376,5316,67.04,yearly,habitat restoration
+1990,14371,76.98,yearly,breeding
+303,24502,33.48,yearly,protection
+1288,3195,59.06,quarterly,protection
+1675,27303,15.66,monthly,protection
+107,1734,67.6,quarterly,protection
+1731,17263,89.49,yearly,habitat restoration
+1261,8216,77.27,yearly,breeding
+1461,7262,64.49,quarterly,habitat restoration
+93,11090,61.36,monthly,protection
+1184,1181,63.68,monthly,habitat restoration
+577,5862,40.01,quarterly,breeding
+1337,21606,95.35,monthly,protection
+1905,11013,48.01,yearly,habitat restoration
+925,29862,19.42,quarterly,breeding
+1627,1559,14.19,quarterly,breeding
+585,26121,26.72,monthly,breeding
+1559,2595,11.41,yearly,breeding
+1751,20685,46.22,yearly,protection
+877,21652,50.32,quarterly,protection
+1405,28522,40.93,monthly,breeding
+808,10808,63.49,monthly,protection
+850,29091,30.91,monthly,protection
+1209,28823,85.78,yearly,habitat restoration
+1954,12716,14.56,quarterly,habitat restoration
+687,5109,3.83,quarterly,breeding
+1376,12164,44.91,yearly,protection
+844,10183,60.68,yearly,habitat restoration
+603,26000,40.71,yearly,habitat restoration
+361,14163,2.46,monthly,habitat restoration
+498,20812,64.14,quarterly,habitat restoration
+1754,21055,27.5,quarterly,protection
+400,8085,45.13,monthly,protection
+133,28568,53.82,yearly,habitat restoration
+1086,10745,76.14,yearly,habitat restoration
+92,7449,67.82,quarterly,protection
+331,23401,2.88,yearly,habitat restoration
+1838,15171,22.55,quarterly,protection
+1649,4934,54.28,yearly,protection
+1505,17334,7.62,quarterly,breeding
+222,4619,14.75,yearly,protection
+1774,28184,46.53,yearly,breeding
+825,27701,46.01,monthly,breeding
+572,29105,15.21,yearly,habitat restoration
+1915,1646,20.56,monthly,habitat restoration
+1831,8980,35.0,monthly,habitat restoration
+917,28005,98.68,yearly,habitat restoration
+1781,9314,90.54,quarterly,habitat restoration
+381,497,71.88,quarterly,breeding
+1729,11728,93.46,yearly,protection
+1471,28478,52.1,monthly,breeding
+97,3343,53.52,monthly,breeding
+518,6395,86.71,monthly,breeding
+1118,14531,19.01,quarterly,protection
+600,17826,23.73,quarterly,protection
+210,24462,99.28,yearly,protection
+602,5797,67.3,quarterly,protection
+571,10164,73.2,quarterly,habitat restoration
+441,10254,73.8,yearly,protection
+995,8121,25.19,quarterly,breeding
+700,14243,71.28,monthly,breeding
+1266,23592,36.7,monthly,breeding
+1884,12669,38.02,monthly,habitat restoration
+837,10607,99.25,monthly,breeding
+947,2568,96.35,quarterly,habitat restoration
+1612,29370,80.71,monthly,breeding
+476,23345,29.5,quarterly,habitat restoration
+1441,9681,64.28,yearly,habitat restoration
+118,835,41.51,yearly,habitat restoration
+885,20796,24.04,yearly,habitat restoration
+1268,26281,15.58,quarterly,habitat restoration
+1096,3840,46.1,yearly,protection
+361,6573,60.96,quarterly,breeding
+1953,18052,39.33,monthly,protection
+35,28624,24.17,monthly,breeding
+1417,17415,32.85,yearly,breeding
+1701,13230,76.37,quarterly,breeding
+939,20175,45.59,yearly,habitat restoration
+121,17572,36.63,monthly,breeding
+561,21986,80.35,monthly,habitat restoration
+1911,15683,89.4,yearly,breeding
+398,27959,48.81,monthly,protection
+1790,10264,25.93,quarterly,protection
+1236,20743,41.89,quarterly,habitat restoration
+920,29803,28.35,monthly,protection
+1538,15290,68.94,yearly,protection
+27,9467,33.34,yearly,breeding
+1240,15728,17.73,yearly,protection
+372,10185,9.09,quarterly,breeding
+1816,2722,9.72,monthly,breeding
+435,11332,66.96,monthly,breeding
+1130,29123,51.66,yearly,protection
+516,29825,57.76,quarterly,habitat restoration
+444,16940,92.21,monthly,protection
+120,23063,63.62,yearly,habitat restoration
+1287,18362,31.41,quarterly,habitat restoration
+464,17886,27.14,quarterly,breeding
+1405,889,77.88,monthly,habitat restoration
+258,19232,51.89,monthly,breeding
+356,28769,95.49,monthly,protection
+308,17574,76.91,quarterly,protection
+384,15050,56.53,quarterly,habitat restoration
+61,1723,72.44,quarterly,habitat restoration
+1486,25231,52.84,quarterly,habitat restoration
+1073,511,64.35,monthly,habitat restoration
+729,3000,89.89,monthly,breeding
+775,16005,95.91,yearly,protection
+298,7600,89.07,yearly,protection
+1094,6293,99.99,yearly,protection
+866,13913,16.67,yearly,breeding
+1268,8122,78.94,quarterly,habitat restoration
+1157,8978,19.98,yearly,breeding
+1200,5797,79.67,yearly,breeding
+1056,19730,64.87,quarterly,habitat restoration
+486,18509,53.08,quarterly,habitat restoration
+551,7639,27.54,monthly,breeding
+1494,28618,90.11,monthly,habitat restoration
+469,12234,22.66,yearly,protection
+1241,28805,92.43,quarterly,protection
+549,16183,49.05,monthly,habitat restoration
+843,342,48.15,yearly,habitat restoration
+693,12882,45.16,quarterly,protection
+289,20665,34.65,monthly,breeding
+1079,24698,64.72,quarterly,habitat restoration
+393,12344,75.98,quarterly,habitat restoration
+24,29660,29.05,quarterly,habitat restoration
+379,22814,67.53,monthly,habitat restoration
+1858,5940,38.62,monthly,protection
+683,24039,78.0,yearly,breeding
+931,12365,52.09,yearly,protection
+1838,56,58.88,quarterly,protection
+1820,13881,20.53,monthly,habitat restoration
+1934,4381,5.71,monthly,breeding
+1459,25796,77.85,yearly,protection
+1713,25183,24.03,monthly,breeding
+1697,816,6.45,yearly,habitat restoration
+142,27183,50.1,quarterly,habitat restoration
+1554,29969,50.21,yearly,protection
+465,28554,91.25,quarterly,protection
+532,27749,78.02,quarterly,protection
+1184,4664,80.77,quarterly,habitat restoration
+444,12505,79.36,yearly,breeding
+1323,10588,78.4,yearly,protection
+721,10472,56.75,monthly,protection
+145,12375,50.06,yearly,habitat restoration
+467,26507,55.26,yearly,breeding
+599,4688,84.95,yearly,protection
+1777,16783,65.04,yearly,breeding
+880,23867,39.67,yearly,breeding
+1027,3361,17.37,monthly,breeding
+995,20800,52.78,quarterly,habitat restoration
+1291,4348,94.18,monthly,breeding
+1634,22372,47.17,yearly,protection
+577,15104,55.18,monthly,breeding
+988,20006,27.19,monthly,protection
+1062,22282,46.76,monthly,protection
+1581,4357,33.59,monthly,breeding
+1556,14076,31.7,yearly,protection
+1796,7714,96.05,quarterly,breeding
+1760,3806,38.34,quarterly,habitat restoration
+1618,3633,31.85,yearly,protection
+1276,21882,35.25,yearly,habitat restoration
+1347,16833,11.22,quarterly,habitat restoration
+525,1376,38.72,monthly,protection
+1843,24766,26.74,yearly,breeding
+1888,22477,91.5,yearly,habitat restoration
+1278,8625,66.08,yearly,breeding
+1241,12297,27.19,monthly,breeding
+903,17873,17.35,quarterly,protection
+525,10029,57.62,quarterly,habitat restoration
+563,20613,38.75,yearly,protection
+1661,5167,86.34,monthly,habitat restoration
+949,26976,80.03,quarterly,protection
+1245,16124,29.3,monthly,habitat restoration
+1857,19626,16.69,quarterly,habitat restoration
+1968,29076,53.37,monthly,habitat restoration
+1063,14567,72.59,yearly,breeding
+1903,14812,2.24,quarterly,protection
+1188,26964,23.32,monthly,habitat restoration
+1673,19462,48.63,quarterly,breeding
+1052,3368,74.58,monthly,breeding
+706,26265,72.24,monthly,habitat restoration
+652,11060,8.59,quarterly,breeding
+1295,12288,17.29,quarterly,breeding
+407,28382,72.23,quarterly,protection
+1895,5715,2.52,monthly,breeding
+532,27677,58.54,yearly,breeding
+1487,24239,53.68,monthly,protection
+1222,7507,90.11,monthly,protection
+1113,29842,59.36,quarterly,breeding
+723,10069,29.18,yearly,breeding
+389,7543,42.73,quarterly,protection
+1894,6173,67.47,quarterly,breeding
+948,9416,62.89,monthly,habitat restoration
+309,22963,81.04,quarterly,protection
+1215,14091,72.73,quarterly,breeding
+779,5140,49.33,yearly,protection
+1796,15943,68.6,quarterly,protection
+1758,26747,90.28,quarterly,breeding
+1388,23082,16.48,monthly,protection
+1967,11843,46.4,quarterly,protection
+634,24092,31.27,quarterly,breeding
+1697,10483,43.02,yearly,breeding
+1607,16147,97.71,yearly,habitat restoration
+1987,12937,50.81,yearly,breeding
+1983,28518,74.08,monthly,protection
+1907,22539,18.27,quarterly,breeding
+314,22613,69.04,monthly,breeding
+116,18665,90.81,quarterly,protection
+626,27856,36.88,monthly,habitat restoration
+734,10613,23.51,monthly,protection
+1164,2614,41.34,yearly,habitat restoration
+383,25052,22.21,monthly,protection
+1464,20743,69.15,yearly,breeding
+1315,15266,61.21,yearly,breeding
+1110,16161,24.48,quarterly,protection
+981,9343,35.21,yearly,habitat restoration
+1931,940,72.77,monthly,breeding
+1873,2225,73.88,monthly,breeding
+1101,16776,67.64,monthly,breeding
+875,2294,40.22,monthly,breeding
+396,2135,94.13,monthly,habitat restoration
+469,21907,15.17,monthly,breeding
+170,20265,76.86,monthly,protection
+1867,16795,32.68,yearly,protection
+570,12253,11.01,monthly,protection
+1657,6310,12.06,monthly,protection
+1834,7385,15.57,monthly,protection
+1484,299,63.93,monthly,habitat restoration
+1965,17463,27.71,monthly,protection
+821,17119,61.82,monthly,habitat restoration
+879,21004,15.37,monthly,habitat restoration
+595,22288,34.23,quarterly,breeding
+866,23607,74.44,yearly,breeding
+605,2971,57.63,yearly,breeding
+757,16271,62.96,yearly,protection
+744,27792,92.25,yearly,breeding
+1765,15370,86.81,yearly,breeding
+1438,20601,61.27,monthly,protection
+1078,11719,78.92,monthly,protection
+1949,7759,9.25,yearly,habitat restoration
+1536,2691,20.73,yearly,protection
+762,6803,42.68,monthly,protection
+980,16491,81.28,yearly,breeding
+1850,17534,43.26,quarterly,protection
+1197,24940,65.15,quarterly,breeding
+640,4495,26.61,quarterly,protection
+789,7326,18.19,monthly,protection
+1965,12459,83.93,quarterly,habitat restoration
+1397,16559,76.68,yearly,breeding
+282,1466,85.24,monthly,habitat restoration
+973,11972,25.65,quarterly,protection
+1339,11185,82.58,quarterly,breeding
+136,19876,2.59,quarterly,breeding
+525,25762,26.09,quarterly,breeding
+52,2695,71.97,monthly,protection
+400,10974,35.4,quarterly,breeding
+472,4990,91.97,quarterly,breeding
+1236,17992,30.35,monthly,habitat restoration
+1825,19772,24.21,yearly,protection
+108,20906,89.34,quarterly,breeding
+213,5771,66.8,monthly,protection
+583,27292,42.81,yearly,habitat restoration
+1060,19862,50.98,yearly,protection
+1355,27902,88.88,yearly,protection
+736,18890,28.96,monthly,habitat restoration
+1082,26645,99.59,monthly,breeding
+1340,6111,24.83,quarterly,breeding
+1710,22318,45.41,yearly,breeding
+1429,9476,52.94,yearly,habitat restoration
+1588,19960,65.87,monthly,protection
+387,7143,81.94,monthly,protection
+987,27754,39.95,yearly,breeding
+1215,3209,71.31,quarterly,habitat restoration
+1265,9255,90.08,monthly,protection
+1827,15443,60.72,quarterly,protection
+1081,4301,74.28,quarterly,habitat restoration
+1897,23726,39.87,monthly,protection
+269,13639,92.91,monthly,protection
+865,26122,32.79,monthly,protection
+559,22738,68.26,monthly,protection
+1979,21762,39.5,monthly,habitat restoration
+14,1535,0.75,quarterly,breeding
+9,28052,3.75,monthly,breeding
+444,8002,81.74,yearly,protection
+1330,25510,89.87,yearly,breeding
+1306,23535,92.97,yearly,protection
+418,24747,49.32,quarterly,protection
+1867,29103,64.77,yearly,habitat restoration
+940,29041,95.37,yearly,breeding
+15,5306,53.31,monthly,breeding
+539,6029,19.49,quarterly,habitat restoration
+290,26823,80.95,quarterly,protection
+967,16344,57.48,monthly,habitat restoration
+198,23726,17.74,monthly,protection
+1003,3746,88.88,quarterly,breeding
+147,24484,76.94,monthly,habitat restoration
+653,27909,68.38,yearly,habitat restoration
+1643,1988,64.03,monthly,protection
+1245,17821,43.05,yearly,protection
+536,19778,81.96,yearly,breeding
+1272,4254,91.28,monthly,habitat restoration
+210,18992,86.35,yearly,habitat restoration
+810,15466,29.78,yearly,breeding
+1404,27852,14.19,yearly,habitat restoration
+1246,3006,25.72,yearly,breeding
+843,3464,92.53,monthly,protection
+1727,2888,32.4,yearly,breeding
+1787,22438,12.98,yearly,protection
+1382,18201,28.27,quarterly,protection
+164,22378,76.13,yearly,breeding
+1490,19912,62.02,monthly,protection
+678,22828,60.02,monthly,habitat restoration
+1377,4537,20.06,quarterly,protection
+1103,25827,3.9,monthly,habitat restoration
+1033,16868,90.33,yearly,habitat restoration
+1057,23362,66.86,monthly,breeding
+227,2948,1.03,monthly,breeding
+1939,740,79.44,yearly,breeding
+18,23067,25.61,quarterly,breeding
+1633,14487,78.9,yearly,breeding
+1031,14205,70.46,yearly,breeding
+1551,11536,70.12,monthly,habitat restoration
+1374,23349,17.76,quarterly,breeding
+1310,10238,53.14,quarterly,habitat restoration
+1224,12025,64.26,quarterly,protection
+1681,1516,82.78,monthly,breeding
+1379,6893,38.0,monthly,habitat restoration
+173,10729,58.97,yearly,habitat restoration
+1854,14629,8.95,yearly,breeding
+1327,16149,97.17,monthly,breeding
+1763,15602,65.82,yearly,breeding
+1667,15554,14.66,yearly,habitat restoration
+393,19289,85.36,monthly,protection
+981,9131,9.14,quarterly,breeding
+818,5124,87.48,yearly,breeding
+1815,16869,90.23,monthly,habitat restoration
+613,11381,36.37,yearly,breeding
+586,18216,3.91,quarterly,habitat restoration
+1002,27423,31.34,quarterly,breeding
+1632,18591,98.0,yearly,protection
+182,15446,43.83,monthly,breeding
+1985,10025,12.39,monthly,habitat restoration
+381,23600,84.05,yearly,breeding
+1110,24848,31.11,monthly,habitat restoration
+410,1239,41.39,yearly,habitat restoration
+1058,4432,67.67,yearly,breeding
+1772,20531,52.16,monthly,breeding
+1709,19813,24.65,quarterly,breeding
+1071,1085,87.04,yearly,breeding
+915,1653,91.53,monthly,habitat restoration
+94,8160,26.52,quarterly,breeding
+207,18813,2.58,yearly,protection
+917,28880,71.03,monthly,protection
+626,10382,14.61,yearly,protection
+1284,2351,62.9,quarterly,protection
+219,4587,33.06,quarterly,habitat restoration
+188,6216,13.35,quarterly,breeding
+193,24408,78.43,yearly,habitat restoration
+1356,439,16.5,monthly,breeding
+1616,18135,58.84,yearly,habitat restoration
+1012,24071,57.6,monthly,protection
+81,15689,37.85,quarterly,habitat restoration
+289,3732,90.91,yearly,breeding
+1150,5392,16.72,yearly,habitat restoration
+65,10658,87.97,quarterly,breeding
+456,1239,97.82,quarterly,habitat restoration
+1837,7213,53.33,monthly,habitat restoration
+139,7788,49.55,monthly,breeding
+1070,11301,27.63,yearly,protection
+1722,24060,20.44,quarterly,habitat restoration
+290,16444,2.36,quarterly,habitat restoration
+996,11894,22.18,monthly,breeding
+1562,22177,19.89,monthly,breeding
+403,842,88.2,monthly,habitat restoration
+431,37,92.03,monthly,habitat restoration
+369,12455,24.03,monthly,breeding
+1918,8199,84.45,quarterly,breeding
+245,6767,74.92,yearly,protection
+871,4727,42.05,monthly,habitat restoration
+1802,24827,55.87,yearly,breeding
+1428,7043,99.25,yearly,breeding
+292,21483,37.41,yearly,breeding
+996,1984,42.45,yearly,protection
+6,11834,56.32,quarterly,protection
+543,21766,63.74,monthly,habitat restoration
+265,17820,70.19,monthly,breeding
+734,24142,74.73,quarterly,protection
+1136,7996,82.7,yearly,protection
+1399,15638,18.22,yearly,habitat restoration
+1145,27225,28.84,yearly,protection
+1747,7365,54.95,yearly,breeding
+76,24388,88.85,quarterly,protection
+1945,17553,48.55,yearly,breeding
+1946,3375,42.41,yearly,protection
+554,26855,42.98,quarterly,breeding
+216,16908,16.28,quarterly,protection
+1602,25428,68.01,monthly,protection
+595,18235,95.25,quarterly,protection
+1722,20605,38.44,yearly,protection
+987,6006,40.34,yearly,protection
+1195,17070,15.36,quarterly,protection
+1686,12339,48.5,yearly,protection
+888,22551,98.82,yearly,breeding
+1403,4264,1.54,yearly,protection
+1512,20543,90.27,yearly,protection
+1515,2090,29.49,yearly,habitat restoration
+623,23508,69.0,quarterly,habitat restoration
+121,26896,29.61,monthly,breeding
+31,7877,20.61,yearly,habitat restoration
+344,17463,10.11,yearly,habitat restoration
+1581,21703,10.81,monthly,breeding
+1724,2524,12.06,yearly,habitat restoration
+1897,16977,71.76,quarterly,protection
+1991,18009,21.09,quarterly,protection
+477,17967,11.99,monthly,protection
+1864,10391,31.48,monthly,protection
+1291,3561,38.95,yearly,habitat restoration
+575,24408,38.04,yearly,breeding
+227,21849,52.83,quarterly,protection
+1423,883,25.53,quarterly,protection
+97,9918,96.82,quarterly,protection
+1971,267,12.65,yearly,habitat restoration
+1747,28396,98.0,yearly,protection
+1041,29315,63.3,quarterly,protection
+1619,9543,3.83,quarterly,habitat restoration
+1977,5187,44.05,yearly,protection
+378,16000,25.18,yearly,habitat restoration
+1876,24313,44.63,quarterly,protection
+1683,18537,32.14,quarterly,breeding
+576,3457,97.12,monthly,protection
+571,17315,73.72,yearly,protection
+846,14642,26.51,monthly,protection
+267,2566,85.69,quarterly,protection
+858,187,46.97,monthly,protection
+1068,28459,74.45,quarterly,protection
+1553,14167,22.71,quarterly,breeding
+1806,9030,60.42,yearly,breeding
+404,7235,10.4,yearly,habitat restoration
+530,12325,44.03,monthly,habitat restoration
+1173,20709,16.99,yearly,protection
+405,27825,79.69,monthly,breeding
+1429,8655,64.45,yearly,protection
+1028,27362,86.3,yearly,breeding
+1204,28798,93.48,quarterly,protection
+1265,19058,29.77,quarterly,protection
+413,27713,69.83,monthly,protection
+1554,10899,28.16,yearly,protection
+458,15394,82.05,yearly,breeding
+432,21726,46.87,yearly,breeding
+595,15517,39.9,monthly,breeding
+1851,29250,63.62,quarterly,protection
+1877,23790,25.29,quarterly,breeding
+1542,22857,43.81,monthly,breeding
+892,7045,22.89,monthly,breeding
+729,11430,0.36,yearly,habitat restoration
+1129,5944,78.19,monthly,habitat restoration
+1827,7943,7.15,quarterly,habitat restoration
+518,6303,50.76,quarterly,protection
+1690,1626,9.68,monthly,breeding
+1427,2355,23.92,monthly,habitat restoration
+846,28719,45.92,yearly,protection
+40,27228,14.78,yearly,habitat restoration
+963,18686,31.85,yearly,breeding
+1764,8316,49.22,monthly,protection
+1109,23708,9.19,monthly,breeding
+928,5788,95.79,monthly,habitat restoration
+1132,6487,86.94,quarterly,habitat restoration
+808,20802,34.09,monthly,protection
+640,4152,98.87,quarterly,protection
+1546,834,71.66,monthly,protection
+932,14795,26.7,quarterly,breeding
+1983,2177,23.45,quarterly,breeding
+1279,17490,80.82,yearly,habitat restoration
+177,20129,98.08,quarterly,breeding
+497,23436,54.77,yearly,protection
+647,25458,20.24,monthly,habitat restoration
+264,11769,81.77,monthly,habitat restoration
+1547,6203,56.7,monthly,breeding
+1802,13879,61.77,monthly,protection
+1483,7977,14.8,quarterly,habitat restoration
+977,20137,92.28,quarterly,habitat restoration
+269,1391,72.97,monthly,protection
+270,28781,63.54,yearly,habitat restoration
+89,24710,14.65,yearly,breeding
+966,11587,83.44,quarterly,protection
+1331,9337,44.64,yearly,protection
+191,6546,59.18,monthly,habitat restoration
+515,11127,31.41,monthly,habitat restoration
+1004,24484,51.66,monthly,habitat restoration
+1892,7327,62.7,monthly,breeding
+938,8988,59.9,monthly,habitat restoration
+61,22390,56.83,yearly,habitat restoration
+208,6356,22.72,yearly,breeding
+516,2014,48.86,monthly,protection
+1099,27160,18.01,quarterly,breeding
+1149,13894,3.69,yearly,breeding
+1498,26779,26.89,monthly,habitat restoration
+1312,22131,28.04,monthly,protection
+1407,22729,96.99,yearly,breeding
+1351,18594,55.49,quarterly,breeding
+563,24002,58.19,monthly,breeding
+755,3778,34.85,quarterly,habitat restoration
+87,9553,8.78,monthly,breeding
+163,10788,47.65,yearly,protection
+1192,25204,21.15,quarterly,habitat restoration
+258,25759,9.93,quarterly,breeding
+1187,15853,24.3,quarterly,protection
+693,20594,2.66,yearly,breeding
+398,20346,57.55,quarterly,breeding
+1094,11501,30.58,quarterly,habitat restoration
+1871,19473,24.91,monthly,habitat restoration
+1649,17722,73.03,yearly,breeding
+98,15476,51.19,yearly,protection
+920,29731,31.37,monthly,protection
+1103,21403,87.07,quarterly,protection
+1259,3466,60.98,monthly,breeding
+2000,16472,14.35,yearly,habitat restoration
+785,29948,4.78,quarterly,habitat restoration
+174,12377,95.31,yearly,habitat restoration
+474,7925,44.94,quarterly,breeding
+1520,5897,53.71,monthly,breeding
+1598,21216,29.23,monthly,breeding
+976,10212,32.15,quarterly,breeding
+974,10256,72.18,yearly,breeding
+977,14294,98.07,quarterly,breeding
+600,24847,24.71,yearly,habitat restoration
+1407,27637,57.55,quarterly,breeding
+1667,2952,98.19,monthly,breeding
+1633,9052,19.6,yearly,breeding
+823,9791,34.94,yearly,protection
+1363,13738,32.01,quarterly,habitat restoration
+1910,5884,11.85,yearly,protection
+1520,20111,11.06,quarterly,habitat restoration
+462,2271,69.47,yearly,protection
+869,15919,15.61,monthly,breeding
+470,10027,6.21,yearly,breeding
+915,16239,57.9,monthly,protection
+1628,19523,14.83,quarterly,habitat restoration
+1594,26709,64.43,monthly,habitat restoration
+834,28621,6.7,quarterly,breeding
+986,7721,78.67,quarterly,protection
+1555,10892,29.63,yearly,breeding
+525,27388,69.04,quarterly,breeding
+490,11987,74.93,yearly,habitat restoration
+168,26776,94.33,quarterly,protection
+1868,4285,29.0,quarterly,breeding
+1175,16897,95.1,monthly,breeding
+1929,4934,56.6,yearly,breeding
+905,22994,86.38,monthly,breeding
+1105,14164,83.49,quarterly,breeding
+1101,13804,24.35,yearly,breeding
+1263,5608,59.22,quarterly,breeding
+1420,26125,19.87,yearly,breeding
+1231,6307,35.61,quarterly,breeding
+510,13458,43.11,monthly,protection
+326,16233,45.73,yearly,habitat restoration
+825,1959,17.56,monthly,habitat restoration
+796,28384,61.34,yearly,protection
+146,25536,14.4,monthly,breeding
+976,16973,38.24,quarterly,breeding
+1787,27787,68.97,yearly,habitat restoration
+1729,16638,88.28,monthly,habitat restoration
+160,23622,35.6,quarterly,habitat restoration
+1964,1224,47.98,yearly,protection
+471,26344,81.63,quarterly,habitat restoration
+1806,23686,91.73,monthly,habitat restoration
+609,7131,76.13,yearly,breeding
+339,10656,45.76,monthly,breeding
+1464,15675,45.84,monthly,breeding
+1423,26035,88.25,monthly,protection
+1377,24175,33.31,yearly,protection
+955,11664,49.88,quarterly,habitat restoration
+40,22655,98.68,quarterly,breeding
+822,26642,78.13,yearly,breeding
+1062,4717,11.16,yearly,protection
+1917,25795,80.69,quarterly,protection
+645,23976,48.35,monthly,habitat restoration
+7,28388,71.44,quarterly,protection
+1766,13938,79.88,yearly,habitat restoration
+628,25960,60.28,monthly,breeding
+488,7518,14.51,monthly,breeding
+1011,15064,67.64,yearly,protection
+374,23821,77.47,quarterly,breeding
+1790,6227,81.05,monthly,protection
+341,19579,89.67,monthly,breeding
+1840,6090,4.5,yearly,breeding
+1635,19757,71.96,yearly,breeding
+589,274,16.0,yearly,breeding
+1886,19912,60.31,yearly,habitat restoration
+414,5831,67.91,yearly,breeding
+9,17845,22.37,yearly,protection
+156,1084,24.77,yearly,breeding
+927,26385,23.19,yearly,breeding
+689,20600,21.14,quarterly,breeding
+1192,15329,4.95,monthly,habitat restoration
+1634,8554,49.59,yearly,habitat restoration
+599,28381,13.98,monthly,protection
+1736,24069,58.25,yearly,habitat restoration
+937,4002,55.43,yearly,protection
+853,2365,70.04,yearly,habitat restoration
+495,8050,39.99,monthly,habitat restoration
+468,8514,99.99,yearly,breeding
+534,19321,82.06,quarterly,breeding
+308,12810,30.34,yearly,protection
+305,29064,74.69,quarterly,protection
+741,5215,39.36,quarterly,habitat restoration
+34,6679,69.4,monthly,breeding
+1361,1734,68.1,yearly,protection
+584,10194,75.71,yearly,habitat restoration
+1815,7847,65.07,yearly,breeding
+281,3022,96.42,yearly,breeding
+522,26192,17.72,monthly,habitat restoration
+132,11436,54.84,quarterly,breeding
+1876,24321,6.28,quarterly,habitat restoration
+1928,6496,23.28,quarterly,breeding
+933,22590,0.42,yearly,protection
+191,2685,8.85,quarterly,habitat restoration
+102,3702,13.55,quarterly,habitat restoration
+225,29043,1.69,quarterly,breeding
+1037,24231,33.48,monthly,breeding
+490,11845,69.76,monthly,breeding
+1759,15788,3.07,yearly,breeding
+79,11476,30.62,quarterly,habitat restoration
+1179,11823,73.0,quarterly,habitat restoration
+1194,24065,12.6,yearly,habitat restoration
+447,16501,87.9,monthly,habitat restoration
+1621,2110,2.13,quarterly,protection
+692,11056,16.84,monthly,breeding
+606,9930,83.47,monthly,protection
+1624,20180,20.34,yearly,breeding
+1296,23819,81.89,monthly,habitat restoration
+1593,25874,69.02,yearly,protection
+1773,9723,71.94,monthly,protection
+684,15907,22.78,yearly,protection
+549,8957,63.65,yearly,habitat restoration
+506,8193,27.63,monthly,protection
+899,569,57.74,quarterly,breeding
+1428,27089,97.29,yearly,habitat restoration
+1469,11227,24.21,quarterly,breeding
+1406,29872,15.59,monthly,habitat restoration
+1040,15806,20.64,yearly,breeding
+1441,21215,82.48,yearly,breeding
+647,29415,20.82,quarterly,breeding
+1235,29647,42.08,quarterly,protection
+530,11626,78.76,monthly,protection
+1166,28207,41.33,yearly,breeding
+728,26836,35.71,monthly,protection
+953,20101,34.61,yearly,breeding
+1396,9593,79.62,quarterly,habitat restoration
+683,11524,15.22,yearly,habitat restoration
+490,13820,5.28,monthly,breeding
+1231,23479,44.41,quarterly,breeding
+1882,25393,61.41,monthly,habitat restoration
+1059,9725,12.74,monthly,protection
+1057,18577,55.08,yearly,habitat restoration
+273,28361,49.19,monthly,habitat restoration
+1187,26359,81.4,monthly,habitat restoration
+1054,63,6.89,quarterly,habitat restoration
+240,13352,91.49,yearly,protection
+185,23109,81.53,quarterly,habitat restoration
+1560,13071,8.56,yearly,habitat restoration
+157,5068,92.92,quarterly,breeding
+1314,23717,31.33,quarterly,protection
+2,24225,91.53,quarterly,protection
+811,4729,6.81,monthly,protection
+977,20535,6.86,monthly,habitat restoration
+1363,8476,99.63,monthly,breeding
+974,25990,41.63,quarterly,protection
+1669,9121,19.31,yearly,breeding
+1115,24860,82.44,yearly,protection
+618,9311,79.74,quarterly,habitat restoration
+1670,28997,94.42,monthly,protection
+343,27185,10.56,quarterly,habitat restoration
+2,9234,40.32,monthly,breeding
+287,8998,32.75,quarterly,protection
+210,27523,90.84,monthly,habitat restoration
+1953,27873,71.05,monthly,protection
+1759,16888,18.24,monthly,breeding
+1480,6891,12.13,monthly,protection
+7,14291,84.41,quarterly,habitat restoration
+567,11419,7.14,monthly,breeding
+885,19438,40.93,yearly,protection
+163,353,73.19,quarterly,habitat restoration
+1188,2844,84.25,monthly,habitat restoration
+1585,9697,44.81,quarterly,protection
+280,23243,3.96,monthly,breeding
+218,15716,64.07,monthly,habitat restoration
+1215,24394,37.72,quarterly,protection
+588,19116,65.27,monthly,protection
+374,28466,75.74,yearly,protection
+1542,21195,85.73,monthly,breeding
+1561,1002,99.8,yearly,habitat restoration
+1070,19215,76.27,monthly,habitat restoration
+117,29273,94.87,quarterly,protection
+613,26279,94.26,yearly,protection
+1946,22898,61.74,monthly,breeding
+1045,26534,7.42,yearly,habitat restoration
+1600,11044,81.75,yearly,habitat restoration
+1675,5975,78.05,yearly,protection
+579,15307,2.16,monthly,habitat restoration
+749,17176,55.79,monthly,breeding
+718,10082,97.39,yearly,protection
+375,25560,99.34,monthly,protection
+363,2514,62.49,monthly,breeding
+1096,25852,70.39,monthly,breeding
+1263,24833,45.32,yearly,protection
+1041,1449,93.45,monthly,habitat restoration
+848,20286,14.83,yearly,habitat restoration
+33,26821,19.2,monthly,habitat restoration
+1696,8657,98.94,yearly,breeding
+1182,20052,52.29,quarterly,habitat restoration
+195,12057,97.41,yearly,habitat restoration
+1963,974,7.28,quarterly,protection
+97,17129,94.6,quarterly,habitat restoration
+951,28133,33.88,monthly,habitat restoration
+1980,27505,33.89,yearly,habitat restoration
+620,16780,54.64,quarterly,habitat restoration
+1714,26167,22.93,monthly,breeding
+352,9267,98.36,yearly,breeding
+795,24212,68.52,quarterly,habitat restoration
+1697,14451,34.12,monthly,habitat restoration
+361,25270,83.02,monthly,breeding
+31,26562,30.92,quarterly,breeding
+536,16197,9.71,yearly,breeding
+1847,16917,67.94,quarterly,habitat restoration
+582,29297,77.1,monthly,breeding
+199,19183,0.26,quarterly,protection
+1195,28433,2.58,yearly,breeding
+1760,24196,90.96,yearly,protection
+369,17316,19.96,yearly,habitat restoration
+898,25784,27.22,yearly,breeding
+1653,25989,0.56,quarterly,breeding
+206,6179,88.79,yearly,breeding
+72,27132,73.34,quarterly,habitat restoration
+146,6790,90.82,yearly,habitat restoration
+1934,5323,56.77,yearly,habitat restoration
+108,25249,6.69,monthly,protection
+107,28577,47.3,monthly,habitat restoration
+28,23690,33.64,yearly,protection
+612,18421,96.6,quarterly,protection
+1750,21039,39.57,yearly,protection
+388,2263,52.64,quarterly,breeding
+699,552,57.12,quarterly,breeding
+1928,21253,77.27,quarterly,protection
+1236,5887,73.2,monthly,habitat restoration
+1707,21532,22.71,yearly,habitat restoration
+1960,24791,53.46,yearly,habitat restoration
+437,4225,80.66,monthly,habitat restoration
+463,26458,56.63,monthly,breeding
+1184,24408,32.2,yearly,breeding
+477,28760,56.37,quarterly,habitat restoration
+196,9301,51.63,yearly,protection
+67,22938,77.36,yearly,breeding
+1016,16948,8.87,monthly,habitat restoration
+1174,3692,96.88,monthly,breeding
+1228,13623,61.5,yearly,breeding
+93,21305,30.97,monthly,breeding
+211,10065,98.75,quarterly,protection
+1913,8051,51.74,monthly,breeding
+308,10507,58.38,quarterly,protection
+1638,23215,49.56,yearly,habitat restoration
+1404,8061,48.42,yearly,breeding
+1003,25084,2.72,quarterly,breeding
+1278,25714,39.41,yearly,breeding
+785,2502,95.3,quarterly,habitat restoration
+1817,27772,73.95,yearly,protection
+846,8148,39.22,yearly,breeding
+757,25657,36.21,yearly,protection
+1134,1782,77.25,yearly,protection
+19,16017,19.56,yearly,protection
+59,1331,36.3,yearly,habitat restoration
+1863,27248,51.4,quarterly,protection
+1623,7651,7.72,yearly,habitat restoration
+239,20956,7.89,monthly,breeding
+170,17499,90.56,quarterly,protection
+1967,14938,84.54,quarterly,habitat restoration
+132,25933,60.13,monthly,protection
+1010,12066,48.59,quarterly,breeding
+491,26555,93.81,monthly,habitat restoration
+1513,368,44.38,quarterly,breeding
+1541,97,71.34,quarterly,habitat restoration
+1313,19700,77.82,quarterly,breeding
+100,6189,32.59,monthly,habitat restoration
+1989,25226,66.12,yearly,habitat restoration
+142,20206,10.03,quarterly,breeding
+963,4655,8.04,quarterly,protection
+839,608,33.23,monthly,protection
+1999,1860,97.18,yearly,protection
+109,7668,30.63,yearly,habitat restoration
+605,4044,62.65,monthly,breeding
+652,11543,71.39,monthly,habitat restoration
+590,29177,8.51,quarterly,protection
+665,2883,58.9,monthly,breeding
+241,18347,29.48,yearly,habitat restoration
+536,16400,24.32,monthly,protection
+365,12637,89.62,yearly,habitat restoration
+1629,3173,29.74,quarterly,protection
+849,9782,77.76,monthly,protection
+729,16535,57.19,quarterly,protection
+454,12227,96.9,monthly,protection
+923,9969,30.29,monthly,habitat restoration
+1706,18800,58.89,monthly,protection
+964,19069,66.24,quarterly,protection
+1771,28426,40.16,quarterly,breeding
+466,679,36.91,yearly,breeding
+1794,28366,73.39,monthly,protection
+237,18102,87.76,quarterly,breeding
+282,29858,13.2,monthly,protection
+749,1953,49.07,quarterly,protection
+1005,26860,68.82,yearly,protection
+392,8346,59.3,yearly,breeding
+1485,19536,21.64,yearly,protection
+195,2115,92.16,quarterly,habitat restoration
+679,23897,49.55,yearly,breeding
+948,12197,17.3,yearly,breeding
+334,21082,7.17,yearly,protection
+843,10691,55.38,monthly,protection
+1876,17290,13.25,yearly,habitat restoration
+1770,14072,95.63,yearly,protection
+656,15744,5.89,monthly,breeding
+1982,13873,49.76,yearly,protection
+1075,8687,42.87,yearly,breeding
+1239,25613,52.34,quarterly,breeding
+1124,780,29.11,yearly,breeding
+1839,12556,78.85,monthly,habitat restoration
+1286,16335,28.7,monthly,protection
+687,18117,93.31,quarterly,breeding
+909,18087,17.99,monthly,habitat restoration
+1863,6300,56.96,yearly,habitat restoration
+1266,761,77.76,monthly,protection
+763,4219,64.04,monthly,protection
+1001,29065,64.92,quarterly,habitat restoration
+1103,28692,50.86,yearly,breeding
+911,7898,47.5,quarterly,breeding
+339,25296,98.75,monthly,protection
+851,15093,5.14,monthly,protection
+770,16240,84.61,quarterly,breeding
+1312,9302,17.49,monthly,breeding
+1643,3227,64.49,monthly,protection
+567,4130,87.34,monthly,habitat restoration
+1727,12746,32.75,yearly,breeding
+314,18036,23.89,monthly,protection
+1124,23341,26.12,monthly,breeding
+1813,17311,77.79,quarterly,habitat restoration
+454,9252,22.86,quarterly,protection
+553,12717,77.22,quarterly,breeding
+1664,19869,38.09,monthly,breeding
+1734,12204,20.57,quarterly,protection
+1237,28016,45.38,monthly,protection
+1215,27900,62.73,yearly,breeding
+1436,15245,30.58,yearly,protection
+1199,17939,46.75,quarterly,habitat restoration
+173,4170,28.96,yearly,habitat restoration
+1728,10943,98.74,quarterly,habitat restoration
+1049,21926,40.79,yearly,protection
+838,1772,72.74,yearly,habitat restoration
+21,17346,87.54,yearly,habitat restoration
+624,1082,57.92,monthly,protection
+1066,5294,27.34,monthly,habitat restoration
+92,11118,24.94,yearly,breeding
+552,6828,91.96,quarterly,habitat restoration
+326,19959,57.16,quarterly,habitat restoration
+877,9683,84.08,quarterly,protection
+212,1978,89.18,monthly,habitat restoration
+1019,14485,78.23,monthly,habitat restoration
+698,22855,12.76,quarterly,breeding
+965,26967,90.2,quarterly,breeding
+1937,4277,22.01,quarterly,breeding
+356,26424,81.07,yearly,habitat restoration
+1704,7910,99.18,quarterly,breeding
+1366,3285,46.98,yearly,breeding
+828,20654,77.13,quarterly,breeding
+987,26949,60.49,yearly,protection
+104,3002,55.88,quarterly,breeding
+1677,26739,58.14,monthly,breeding
+1395,18964,98.21,monthly,breeding
+825,15464,55.1,monthly,protection
+497,4954,98.83,quarterly,habitat restoration
+453,19465,64.26,yearly,habitat restoration
+1952,18956,53.34,monthly,habitat restoration
+1543,29799,96.5,quarterly,protection
+1670,12168,12.55,yearly,protection
+43,5695,17.85,yearly,breeding
+1178,28443,42.15,yearly,breeding
+848,18020,57.3,monthly,habitat restoration
+1357,2027,98.8,yearly,breeding
+932,28784,82.87,yearly,breeding
+6,16649,63.53,yearly,habitat restoration
+530,14615,68.34,monthly,breeding
+527,5029,9.24,monthly,habitat restoration
+1286,2209,65.8,quarterly,habitat restoration
+499,11633,83.87,monthly,protection
+1602,3924,92.28,monthly,breeding
+569,28962,99.21,quarterly,protection
+301,12331,69.52,yearly,habitat restoration
+682,11675,82.11,quarterly,breeding
+576,19401,86.87,quarterly,breeding
+46,3967,39.34,quarterly,protection
+1857,26,29.49,yearly,habitat restoration
+1182,29693,36.51,yearly,breeding
+841,21637,15.43,quarterly,protection
+1683,6148,56.98,monthly,breeding
+89,29651,59.67,quarterly,habitat restoration
+1885,5195,62.62,monthly,habitat restoration
+63,18644,2.69,monthly,breeding
+672,9018,60.96,monthly,habitat restoration
+508,16578,95.05,yearly,breeding
+339,13903,63.6,monthly,breeding
+1978,5616,91.58,quarterly,protection
+1782,1270,96.66,quarterly,habitat restoration
+1838,21986,91.89,quarterly,breeding
+1805,12909,54.13,quarterly,habitat restoration
+561,2771,18.8,yearly,protection
+1154,18568,31.27,yearly,protection
+1066,9817,95.08,monthly,breeding
+1081,23809,17.22,yearly,protection
+1778,15505,54.33,yearly,habitat restoration
+696,9761,75.24,quarterly,breeding
+1367,15077,85.22,yearly,protection
+338,21817,74.97,quarterly,breeding
+379,18800,29.86,quarterly,breeding
+349,12818,65.63,monthly,breeding
+1490,12807,5.3,monthly,protection
+1255,15658,44.84,quarterly,protection
+300,20394,26.97,quarterly,habitat restoration
+1577,10384,48.06,quarterly,habitat restoration
+1093,10651,92.34,quarterly,habitat restoration
+375,18044,39.1,yearly,habitat restoration
+904,11901,77.14,quarterly,protection
+1994,4849,59.76,quarterly,habitat restoration
+1259,1123,99.48,yearly,protection
+924,23593,40.46,monthly,protection
+1191,26768,52.11,quarterly,habitat restoration
+906,21282,75.11,quarterly,protection
+1611,26897,31.02,monthly,breeding
+397,26582,38.45,monthly,habitat restoration
+1290,23907,90.54,yearly,breeding
+657,24150,49.23,monthly,protection
+565,10429,49.31,quarterly,breeding
+1957,5863,79.41,quarterly,breeding
+1770,24017,60.97,yearly,protection
+618,2726,55.59,yearly,habitat restoration
+429,10554,30.89,quarterly,habitat restoration
+427,15024,52.25,monthly,breeding
+979,8786,87.46,quarterly,protection
+780,22015,96.26,quarterly,breeding
+1128,6893,76.43,yearly,protection
+1121,360,49.6,quarterly,habitat restoration
+1705,17623,16.03,monthly,habitat restoration
+1362,14504,18.72,yearly,breeding
+1169,27499,34.06,quarterly,breeding
+983,14859,54.54,monthly,breeding
+424,13809,74.02,quarterly,breeding
+293,2722,15.89,yearly,breeding
+1275,24972,53.07,yearly,habitat restoration
+426,3930,13.52,yearly,habitat restoration
+1385,22788,48.65,monthly,breeding
+1600,5339,58.24,quarterly,protection
+1065,5021,40.3,quarterly,protection
+1558,24191,57.02,monthly,protection
+1592,22271,36.73,quarterly,breeding
+1200,28586,27.28,yearly,protection
+1794,11124,72.8,quarterly,protection
+494,15935,15.51,monthly,habitat restoration
+1476,24017,54.99,yearly,protection
+1091,13174,80.67,monthly,breeding
+78,683,2.22,quarterly,breeding
+99,13821,0.62,monthly,habitat restoration
+1348,17475,11.06,quarterly,protection
+236,21183,16.56,monthly,protection
+1971,24358,85.92,monthly,breeding
+1355,20592,37.48,yearly,habitat restoration
+662,1215,23.02,yearly,habitat restoration
+412,15448,48.94,monthly,breeding
+200,29326,67.36,yearly,habitat restoration
+690,18218,36.97,quarterly,habitat restoration
+1458,10845,57.13,quarterly,habitat restoration
+1961,16740,5.33,monthly,breeding
+1356,10307,23.72,yearly,breeding
+1155,29534,8.34,monthly,habitat restoration
+1984,21031,85.72,monthly,protection
+1760,13160,94.21,yearly,protection
+1537,5324,84.54,yearly,protection
+1739,2665,88.4,quarterly,protection
+1885,5657,25.36,yearly,breeding
+1556,379,55.72,quarterly,habitat restoration
+351,4036,66.59,yearly,habitat restoration
+555,29885,95.62,monthly,habitat restoration
+1661,16511,30.98,monthly,protection
+349,28383,59.44,quarterly,breeding
+1115,16135,9.58,monthly,habitat restoration
+1631,23077,67.65,quarterly,protection
+911,17168,21.03,monthly,protection
+1584,8487,2.68,yearly,breeding
+430,290,47.23,monthly,protection
+1732,24389,35.12,yearly,protection
+1041,12039,11.61,yearly,habitat restoration
+271,13599,55.94,quarterly,habitat restoration
+334,23844,8.44,monthly,protection
+1004,4271,82.64,monthly,protection
+1283,9453,64.49,monthly,habitat restoration
+200,3698,60.04,quarterly,breeding
+1481,3263,82.25,monthly,habitat restoration
+1070,17967,27.21,quarterly,breeding
+1492,2112,46.8,quarterly,protection
+722,22207,45.3,monthly,breeding
+923,6879,67.52,yearly,protection
+1181,7332,32.9,quarterly,habitat restoration
+1114,17338,10.76,quarterly,habitat restoration
+115,10275,75.14,yearly,habitat restoration
+1394,10223,20.0,yearly,habitat restoration
+1026,8173,2.6,yearly,habitat restoration
+131,10333,51.92,quarterly,protection
+966,14091,43.03,quarterly,breeding
+1370,28102,72.33,quarterly,habitat restoration
+143,2241,15.87,yearly,breeding
+877,16637,86.02,quarterly,breeding
+1661,22407,64.79,yearly,habitat restoration
+615,14389,10.28,monthly,breeding
+1358,3729,73.66,quarterly,protection
+686,12935,61.62,quarterly,breeding
+925,28262,36.8,yearly,habitat restoration
+717,6762,72.15,quarterly,habitat restoration
+1551,25790,18.32,quarterly,breeding
+493,20913,7.88,monthly,breeding
+1245,1317,33.09,monthly,protection
+578,25213,67.62,monthly,breeding
+1835,11197,68.49,yearly,protection
+781,28362,40.09,monthly,protection
+1085,19401,7.54,quarterly,habitat restoration
+719,27202,99.69,monthly,breeding
+1666,21817,88.91,quarterly,habitat restoration
+672,28614,47.92,yearly,protection
+1258,10189,78.81,yearly,habitat restoration
+131,2162,24.8,yearly,breeding
+1837,19750,20.69,monthly,breeding
+1306,10104,74.83,monthly,protection
+1251,17710,68.49,yearly,protection
+731,15534,91.39,yearly,breeding
+622,3260,35.75,monthly,protection
+1767,11037,93.48,monthly,protection
+1859,16232,27.93,yearly,breeding
+1342,29641,64.27,monthly,habitat restoration
+971,9187,47.48,monthly,habitat restoration
+1141,6206,16.01,monthly,breeding
+871,1646,59.4,quarterly,habitat restoration
+1929,18876,81.07,monthly,protection
+1379,20781,86.17,monthly,protection
+1187,19824,92.43,quarterly,habitat restoration
+186,25131,18.36,monthly,habitat restoration
+1810,4641,88.29,quarterly,protection
+447,21654,54.22,yearly,protection
+1909,853,56.21,yearly,habitat restoration
+1219,4797,76.63,monthly,breeding
+874,3334,74.53,yearly,protection
+705,7757,93.09,quarterly,breeding
+824,27694,86.54,yearly,breeding
+961,16752,28.4,quarterly,habitat restoration
+1932,22068,44.75,yearly,protection
+30,20766,33.48,quarterly,breeding
+622,15215,0.7,monthly,habitat restoration
+767,6982,49.11,yearly,breeding
+1996,27636,13.43,yearly,protection
+922,20275,44.97,monthly,habitat restoration
+1124,11022,64.36,monthly,protection
+1675,1029,78.41,yearly,breeding
+1588,27664,90.95,monthly,protection
+989,23918,68.22,yearly,protection
+1721,24937,93.59,quarterly,protection
+1251,16393,10.65,yearly,habitat restoration
+231,1303,33.47,yearly,breeding
+299,17610,76.94,yearly,protection
+542,3181,6.66,quarterly,breeding
+1933,22750,68.99,monthly,protection
+1365,11467,50.92,quarterly,protection
+479,7637,35.36,yearly,breeding
+120,16196,27.48,yearly,habitat restoration
+1588,4059,57.63,quarterly,breeding
+553,20771,96.26,monthly,protection
+119,20253,44.77,monthly,breeding
+1489,13796,24.01,monthly,habitat restoration
+1550,4032,93.88,yearly,protection
+173,19213,61.94,yearly,protection
+1786,16455,1.95,quarterly,habitat restoration
+858,16418,4.84,yearly,breeding
+1551,7393,12.32,yearly,protection
+1120,18259,4.61,monthly,habitat restoration
+1518,10401,59.71,monthly,breeding
+1132,18630,97.48,yearly,habitat restoration
+975,28708,35.14,yearly,habitat restoration
+268,29572,80.3,quarterly,habitat restoration
+240,28198,84.72,yearly,breeding
+1543,26994,2.39,monthly,habitat restoration
+943,13461,34.76,quarterly,protection
+197,9233,73.87,monthly,breeding
+1084,1166,65.86,monthly,habitat restoration
+1966,23708,59.53,quarterly,breeding
+1420,19393,85.92,monthly,habitat restoration
+955,1520,10.82,monthly,protection
+434,19360,10.19,quarterly,habitat restoration
+629,14780,12.1,quarterly,habitat restoration
+1455,29457,3.25,yearly,habitat restoration
+1390,4133,79.7,monthly,breeding
+1259,13010,98.39,quarterly,breeding
+1403,28433,48.56,yearly,breeding
+1309,26513,69.9,quarterly,breeding
+401,22462,72.43,quarterly,habitat restoration
+331,20783,81.78,quarterly,breeding
+1862,2842,39.79,monthly,breeding
+590,14361,42.82,monthly,breeding
+270,27314,46.33,yearly,habitat restoration
+42,2461,79.64,monthly,habitat restoration
+816,5765,23.37,monthly,habitat restoration
+1902,7823,96.01,quarterly,protection
+992,16170,94.79,quarterly,habitat restoration
+1546,15951,94.51,quarterly,protection
+337,4338,19.55,yearly,habitat restoration
+397,3850,2.33,monthly,breeding
+669,9299,86.71,quarterly,protection
+921,15614,30.67,yearly,breeding
+50,3807,60.91,monthly,protection
+903,28398,93.14,yearly,habitat restoration
+1953,25086,7.25,yearly,habitat restoration
+109,15644,24.13,monthly,habitat restoration
+912,10171,31.65,quarterly,breeding
+24,6185,90.38,quarterly,protection
+1536,13503,89.27,yearly,protection
+648,27667,18.88,monthly,habitat restoration
+897,20451,51.64,monthly,habitat restoration
+618,934,35.48,yearly,habitat restoration
+720,4489,96.2,yearly,habitat restoration
+300,17884,2.66,quarterly,protection
+512,1231,85.01,quarterly,habitat restoration
+434,22447,44.72,quarterly,breeding
+1918,26301,95.33,yearly,protection
+214,14080,88.46,quarterly,habitat restoration
+734,4351,92.08,monthly,habitat restoration
+462,8949,88.48,monthly,habitat restoration
+74,12906,82.2,quarterly,habitat restoration
+1894,13840,20.91,yearly,protection
+560,7045,1.54,quarterly,breeding
+800,29848,39.6,quarterly,breeding
+1067,12222,4.6,quarterly,habitat restoration
+152,1403,39.38,yearly,breeding
+1155,16297,51.13,yearly,habitat restoration
+1407,24342,85.24,yearly,breeding
+829,15813,96.32,yearly,habitat restoration
+1965,19268,29.17,monthly,habitat restoration
+158,23537,30.8,monthly,protection
+1329,12619,86.19,yearly,habitat restoration
+1267,161,73.25,quarterly,habitat restoration
+695,10932,35.68,monthly,protection
+1267,22411,85.93,monthly,habitat restoration
+844,10160,31.91,monthly,breeding
+1513,4743,12.95,yearly,breeding
+1916,21706,2.62,yearly,protection
+990,69,91.81,monthly,protection
+1830,3935,48.42,monthly,breeding
+950,29563,81.47,monthly,breeding
+1296,7490,48.8,yearly,breeding
+1507,1942,21.19,yearly,habitat restoration
+910,26780,86.41,quarterly,protection
+1985,20853,23.99,monthly,breeding
+422,22973,87.07,quarterly,protection
+208,12829,96.4,monthly,breeding
+931,17947,29.18,monthly,breeding
+1673,20121,86.02,monthly,habitat restoration
+1864,15941,75.57,quarterly,protection
+470,6718,3.9,monthly,habitat restoration
+111,18575,11.47,yearly,habitat restoration
+842,26205,14.42,monthly,habitat restoration
+1295,18902,74.62,yearly,breeding
+468,17298,1.72,quarterly,protection
+1861,7959,56.71,monthly,breeding
+457,913,81.97,monthly,breeding
+725,15818,71.36,yearly,habitat restoration
+1097,21955,52.64,yearly,breeding
+695,26526,62.39,yearly,breeding
+1625,434,96.68,yearly,protection
+412,29716,21.83,quarterly,protection
+640,22805,96.37,yearly,habitat restoration
+444,27982,63.07,quarterly,protection
+1776,28407,1.87,monthly,habitat restoration
+551,29445,84.7,monthly,breeding
+860,13966,83.14,quarterly,protection
+1530,17500,11.64,quarterly,habitat restoration
+1972,11493,19.88,quarterly,breeding
+421,17641,4.1,yearly,protection
+760,29892,60.89,yearly,breeding
+634,13501,40.95,monthly,habitat restoration
+1258,8608,20.0,monthly,protection
+1987,4655,67.37,yearly,protection
+1857,4598,84.1,monthly,habitat restoration
+848,8869,7.21,monthly,habitat restoration
+1123,11133,87.07,yearly,protection
+344,28265,97.67,yearly,protection
+655,19276,86.14,yearly,breeding
+203,14760,10.03,yearly,habitat restoration
+245,3774,22.56,quarterly,breeding
+555,21294,12.07,quarterly,protection
+1679,15179,99.41,monthly,breeding
+2000,15883,40.4,yearly,breeding
+638,29226,57.67,yearly,habitat restoration
+717,27036,2.52,monthly,breeding
+1154,24422,29.0,monthly,breeding
+1667,17780,49.55,monthly,breeding
+395,23413,53.06,monthly,habitat restoration
+902,20594,55.13,quarterly,habitat restoration
+1412,11017,95.87,quarterly,breeding
+1697,1721,45.01,monthly,habitat restoration
+298,23210,71.61,quarterly,breeding
+392,8444,74.35,monthly,protection
+1687,4559,66.29,monthly,breeding
+448,7678,39.65,yearly,breeding
+1962,2221,70.0,monthly,habitat restoration
+93,23708,81.15,monthly,breeding
+101,1680,92.24,yearly,habitat restoration
+415,17447,88.03,quarterly,breeding
+89,8919,53.42,yearly,protection
+1286,13289,53.06,yearly,protection
+1877,24470,29.65,monthly,habitat restoration
+847,22526,75.12,monthly,breeding
+1861,3796,84.63,monthly,protection
+1783,9947,60.53,monthly,protection
+1991,4020,96.95,quarterly,protection
+1850,27389,88.62,yearly,breeding
+1670,274,59.67,quarterly,breeding
+1228,14074,93.93,quarterly,protection
+452,681,26.07,monthly,protection
+1890,13138,87.7,quarterly,protection
+1353,23712,69.16,monthly,breeding
+1002,5224,46.66,monthly,habitat restoration
+9,9844,42.95,monthly,habitat restoration
+1973,907,26.99,yearly,protection
+78,4834,76.32,yearly,protection
+1121,12207,53.34,monthly,habitat restoration
+1699,14163,60.29,monthly,habitat restoration
+671,6405,98.55,quarterly,habitat restoration
+583,26797,36.25,yearly,protection
+1780,8178,69.35,yearly,habitat restoration
+1876,17498,7.81,quarterly,protection
+69,29263,46.22,monthly,habitat restoration
+782,1333,49.48,yearly,breeding
+433,4829,37.47,quarterly,habitat restoration
+693,25478,1.45,quarterly,breeding
+941,29631,43.74,yearly,protection
+538,20139,93.15,monthly,habitat restoration
+249,21241,42.85,monthly,habitat restoration
+505,28120,78.92,quarterly,protection
+769,21453,94.48,quarterly,habitat restoration
+979,1979,5.9,yearly,protection
+1186,11189,44.58,quarterly,breeding
+1653,9909,11.7,quarterly,habitat restoration
+465,23390,44.52,monthly,protection
+1870,21335,27.16,monthly,protection
+1116,2271,70.77,monthly,breeding
+790,1819,32.62,yearly,protection
+672,22605,56.01,quarterly,habitat restoration
+283,3148,91.32,quarterly,breeding
+895,7795,47.17,monthly,habitat restoration
+412,4615,93.89,yearly,protection
+221,28271,94.06,yearly,protection
+1916,9534,19.95,yearly,habitat restoration
+92,25866,10.44,quarterly,protection
+1611,6326,76.43,quarterly,protection
+1045,1865,21.17,monthly,habitat restoration
+914,6803,76.7,quarterly,habitat restoration
+235,24788,61.87,yearly,protection
+1661,29978,41.16,yearly,habitat restoration
+1599,501,7.63,monthly,habitat restoration
+1125,28393,75.49,yearly,breeding
+555,9633,59.26,yearly,protection
+725,26639,69.6,yearly,habitat restoration
+867,15062,20.93,quarterly,habitat restoration
+246,9535,92.76,quarterly,breeding
+1400,26589,7.69,yearly,breeding
+1492,26438,46.52,monthly,habitat restoration
+1554,9509,31.48,quarterly,habitat restoration
+775,3998,82.58,yearly,habitat restoration
+871,27458,29.53,quarterly,protection
+98,14382,43.67,yearly,habitat restoration
+119,27174,45.53,yearly,habitat restoration
+827,17216,15.52,monthly,habitat restoration
+1891,8651,35.46,yearly,breeding
+1127,8022,4.83,yearly,habitat restoration
+1700,2793,98.94,yearly,protection
+822,8223,41.34,monthly,habitat restoration
+658,3165,96.58,monthly,habitat restoration
+853,11739,25.33,quarterly,breeding
+1738,8375,51.61,yearly,habitat restoration
+1363,28096,60.02,quarterly,breeding
+731,17889,93.28,quarterly,breeding
+364,20908,77.01,monthly,habitat restoration
+1023,1749,29.46,monthly,protection
+867,13620,67.61,quarterly,habitat restoration
+400,1651,53.23,yearly,protection
+636,12255,46.99,yearly,protection
+1071,6028,36.48,quarterly,breeding
+1637,27144,24.75,monthly,breeding
+571,12502,2.7,yearly,habitat restoration
+1509,28216,97.09,quarterly,breeding
+133,26812,68.95,yearly,habitat restoration
+1059,10082,84.35,quarterly,protection
+1992,19960,70.25,quarterly,protection
+224,29477,61.83,monthly,habitat restoration
+1579,29781,10.31,quarterly,breeding
+1147,21890,32.36,monthly,breeding
+1992,9079,93.7,yearly,protection
+1065,7411,36.79,yearly,habitat restoration
+1078,19585,73.63,yearly,breeding
+1417,6988,15.14,quarterly,habitat restoration
+507,20053,34.15,yearly,breeding
+1773,707,73.45,yearly,breeding
+1502,5609,85.86,monthly,habitat restoration
+875,17322,27.53,quarterly,protection
+586,15852,67.61,monthly,breeding
+1484,3324,3.7,monthly,breeding
+1096,24704,79.66,yearly,habitat restoration
+1628,7706,66.34,yearly,habitat restoration
+1783,4813,76.45,quarterly,breeding
+1650,22561,37.21,monthly,breeding
+188,28856,71.72,monthly,habitat restoration
+733,23665,46.64,quarterly,habitat restoration
+686,19065,81.18,quarterly,habitat restoration
+1867,6130,1.23,yearly,habitat restoration
+1069,19096,95.18,monthly,habitat restoration
+1037,14528,43.26,yearly,breeding
+336,10485,46.52,quarterly,breeding
+1542,25508,19.59,yearly,breeding
+1163,29274,73.42,monthly,breeding
+1088,2446,45.11,monthly,protection
+326,1806,81.76,monthly,habitat restoration
+739,22994,89.6,quarterly,habitat restoration
+540,16465,13.25,yearly,protection
+686,29876,34.3,quarterly,protection
+1831,28264,17.1,monthly,breeding
+668,27458,51.53,monthly,breeding
+434,22245,84.26,yearly,breeding
+862,23724,78.95,quarterly,breeding
+1822,20355,84.24,quarterly,breeding
+790,16009,5.63,yearly,breeding
+716,13726,20.02,quarterly,breeding
+96,27894,25.67,quarterly,breeding
+1034,23313,21.06,monthly,habitat restoration
+1319,29220,24.75,yearly,breeding
+1407,5431,70.18,quarterly,breeding
+1319,5795,83.76,yearly,breeding
+1308,5390,92.23,quarterly,habitat restoration
+1234,29437,91.95,quarterly,habitat restoration
+1094,8003,70.57,yearly,breeding
+90,24574,42.1,monthly,breeding
+442,13672,42.59,yearly,breeding
+1230,17048,42.7,quarterly,habitat restoration
+1670,22753,83.76,quarterly,habitat restoration
+895,27633,85.39,yearly,habitat restoration
+1365,16413,46.15,quarterly,habitat restoration
+1971,3951,99.73,yearly,breeding
+1827,1790,99.43,monthly,protection
+643,25820,65.16,quarterly,habitat restoration
+653,17334,12.18,yearly,protection
+515,1811,68.1,monthly,protection
+1472,16709,99.77,monthly,breeding
+493,2489,19.04,yearly,habitat restoration
+1942,22077,34.72,quarterly,habitat restoration
+1237,25633,92.93,yearly,breeding
+705,15101,45.44,quarterly,protection
+902,5,35.13,monthly,habitat restoration
+810,7988,47.59,monthly,protection
+1062,3264,98.14,quarterly,breeding
+818,4723,15.02,quarterly,protection
+712,23365,8.84,yearly,habitat restoration
+823,11382,15.08,monthly,protection
+1291,6753,9.02,monthly,protection
+850,9461,12.99,yearly,breeding
+1437,12837,14.78,monthly,breeding
+1125,22283,39.51,yearly,protection
+120,2528,97.44,quarterly,protection
+1685,6542,76.14,yearly,breeding
+13,6298,30.04,monthly,breeding
+1978,28787,5.56,monthly,breeding
+1997,14548,98.35,yearly,habitat restoration
+338,12319,24.25,quarterly,habitat restoration
+178,29870,16.66,quarterly,breeding
+14,2128,95.12,monthly,habitat restoration
+633,14202,31.84,quarterly,protection
+564,1562,70.19,quarterly,habitat restoration
+155,26812,0.2,yearly,protection
+259,7085,22.77,quarterly,protection
+1586,25888,48.81,yearly,habitat restoration
+824,5520,37.36,monthly,breeding
+1098,22331,44.62,quarterly,protection
+874,27115,1.0,quarterly,habitat restoration
+771,6907,50.6,monthly,breeding
+690,5774,36.68,yearly,protection
+527,25910,60.34,yearly,breeding
+1203,17629,81.04,monthly,breeding
+527,21561,39.89,yearly,habitat restoration
+1108,14112,30.81,monthly,protection
+648,29310,49.4,monthly,habitat restoration
+1999,10270,92.44,quarterly,breeding
+1924,29767,24.53,monthly,breeding
+682,29556,51.36,quarterly,habitat restoration
+885,10370,10.66,yearly,breeding
+1899,13003,27.39,monthly,breeding
+1764,21464,44.81,monthly,protection
+515,11209,39.66,quarterly,habitat restoration
+1810,19881,52.98,quarterly,protection
+946,14999,30.92,monthly,breeding
+865,22521,85.6,yearly,habitat restoration
+441,29601,42.41,yearly,habitat restoration
+501,27754,68.4,yearly,habitat restoration
+1214,3865,51.73,yearly,breeding
+1684,19570,44.51,yearly,protection
+1686,12513,37.29,quarterly,protection
+350,22623,81.97,yearly,breeding
+1676,20964,33.04,monthly,breeding
+198,9498,78.48,monthly,breeding
+349,2758,53.62,monthly,protection
+836,9846,85.61,monthly,habitat restoration
+696,27415,33.74,yearly,habitat restoration
+1233,29323,33.98,monthly,protection
+712,2707,14.73,yearly,breeding
+1391,8900,82.98,yearly,habitat restoration
+908,12054,34.64,monthly,breeding
+904,2583,66.17,yearly,breeding
+1596,5605,45.05,monthly,breeding
+1681,29234,5.9,quarterly,protection
+951,29529,67.22,monthly,habitat restoration
+1594,6819,17.92,monthly,habitat restoration
+1447,20967,4.6,quarterly,breeding
+1921,6845,81.9,monthly,breeding
+1607,25548,88.53,quarterly,breeding
+1781,5664,0.47,monthly,breeding
+1312,29311,94.74,quarterly,protection
+558,18832,65.79,quarterly,habitat restoration
+367,26748,88.31,yearly,habitat restoration
+1292,4043,54.4,monthly,protection
+1564,10136,97.08,yearly,habitat restoration
+706,1739,8.06,monthly,breeding
+1268,16255,66.14,monthly,protection
+1466,137,47.42,monthly,habitat restoration
+1849,22731,59.75,quarterly,breeding
+1805,20458,79.94,quarterly,breeding
+1643,23810,97.45,yearly,habitat restoration
+892,20588,92.11,quarterly,protection
+1423,4207,23.63,quarterly,habitat restoration
+1812,20718,50.31,monthly,habitat restoration
+530,13754,97.16,yearly,protection
+959,15922,35.47,yearly,habitat restoration
+1107,27209,36.13,yearly,protection
+730,19026,72.85,monthly,protection
+419,16693,3.39,quarterly,protection
+441,12060,70.38,monthly,habitat restoration
+815,23943,79.87,yearly,breeding
+531,22966,96.53,yearly,protection
+1414,27313,28.9,monthly,habitat restoration
+50,10902,40.46,quarterly,habitat restoration
+711,18783,42.03,monthly,habitat restoration
+1542,2999,76.24,monthly,protection
+763,15572,15.71,yearly,breeding
+1608,8487,9.39,monthly,habitat restoration
+626,28227,63.81,monthly,breeding
+942,21135,76.08,monthly,breeding
+1579,25911,79.46,monthly,protection
+1767,9227,19.97,yearly,habitat restoration
+677,4882,53.62,monthly,protection
+69,11927,17.83,quarterly,breeding
+954,12547,65.5,yearly,protection
+1644,20388,27.27,monthly,breeding
+1587,2161,32.75,quarterly,breeding
+1262,4361,6.12,yearly,breeding
+1488,6829,27.63,yearly,protection
+1895,26633,89.56,quarterly,habitat restoration
+876,10244,39.67,quarterly,protection
+542,6341,81.51,monthly,habitat restoration
+515,24146,23.62,yearly,habitat restoration
+709,8820,60.65,quarterly,protection
+52,16347,97.5,yearly,habitat restoration
+563,28868,24.15,monthly,protection
+826,28190,58.52,quarterly,habitat restoration
+170,11875,89.77,quarterly,protection
+1356,2071,23.66,quarterly,breeding
+1122,16351,21.02,yearly,protection
+1647,12264,16.11,yearly,habitat restoration
+266,27034,25.22,monthly,habitat restoration
+1888,21738,77.54,quarterly,breeding
+1399,960,45.68,quarterly,protection
+1508,14393,68.3,yearly,habitat restoration
+1519,22629,43.9,quarterly,protection
+242,5045,19.05,monthly,protection
+155,3318,55.4,monthly,breeding
+455,7537,78.7,yearly,habitat restoration
+1425,16374,43.0,quarterly,breeding
+1474,11896,58.87,yearly,habitat restoration
+1548,23051,27.15,quarterly,protection
+1561,5246,94.71,monthly,breeding
+1887,29070,56.82,quarterly,breeding
+380,5159,43.99,monthly,habitat restoration
+886,21317,14.46,quarterly,habitat restoration
+1223,19186,71.1,quarterly,breeding
+1112,27963,5.82,yearly,habitat restoration
+1906,8752,8.3,quarterly,breeding
+1991,4586,52.43,yearly,habitat restoration
+1295,7480,61.65,quarterly,protection
+976,21574,5.02,yearly,breeding
+1585,25031,53.92,monthly,breeding
+122,26337,4.28,monthly,protection
+1106,6088,45.34,monthly,protection
+1261,11186,47.04,yearly,protection
+484,20202,55.03,quarterly,habitat restoration
+532,15306,44.08,quarterly,habitat restoration
+1755,332,60.91,monthly,breeding
+981,18552,5.65,quarterly,protection
+27,21921,81.54,quarterly,habitat restoration
+1375,10961,72.91,monthly,protection
+275,14688,82.16,quarterly,breeding
+25,15141,18.24,quarterly,protection
+1324,11804,27.88,quarterly,habitat restoration
+975,5220,71.88,monthly,protection
+420,6112,57.27,quarterly,protection
+1214,18187,26.18,monthly,protection
+3,29018,86.06,quarterly,habitat restoration
+115,26959,58.13,quarterly,protection
+1262,8578,97.05,quarterly,protection
+1803,19408,63.33,yearly,habitat restoration
+968,12198,4.17,monthly,habitat restoration
+725,26309,25.68,quarterly,habitat restoration
+1450,39,90.08,yearly,habitat restoration
+1938,17988,41.39,monthly,breeding
+539,10320,18.9,monthly,protection
+1173,15948,83.81,yearly,breeding
+205,8827,17.32,monthly,protection
+1570,6228,1.97,quarterly,protection
+1778,22437,24.07,yearly,protection
+1178,1759,78.86,yearly,habitat restoration
+1611,9033,54.83,monthly,habitat restoration
+573,17826,55.42,yearly,breeding
+785,28138,5.45,quarterly,breeding
+55,5452,1.55,yearly,protection
+876,17633,29.7,quarterly,habitat restoration
+1153,22317,94.63,monthly,breeding
+1308,26903,69.05,monthly,protection
+142,20354,72.76,yearly,breeding
+949,29215,32.11,quarterly,habitat restoration
+84,23556,91.55,quarterly,habitat restoration
+841,4777,20.9,monthly,habitat restoration
+1620,1789,40.86,yearly,protection
+457,3998,75.82,yearly,habitat restoration
+26,5884,50.65,quarterly,breeding
+818,18759,44.76,monthly,habitat restoration
+723,29837,31.02,yearly,protection
+256,21507,56.92,quarterly,habitat restoration
+1234,14652,79.66,quarterly,protection
+1261,9501,1.17,quarterly,protection
+22,24696,29.17,quarterly,protection
+492,7684,72.14,quarterly,habitat restoration
+1032,5868,21.87,quarterly,protection
+477,22605,48.55,monthly,breeding
+1737,22455,43.09,monthly,protection
+595,15774,28.83,quarterly,habitat restoration
+1845,8231,24.57,monthly,breeding
+650,16586,54.91,yearly,breeding
+351,12213,22.06,monthly,protection
+87,12682,14.12,monthly,habitat restoration
+1626,2234,55.73,monthly,habitat restoration
+682,22327,89.76,quarterly,protection
+1676,29907,34.22,yearly,habitat restoration
+1083,12008,5.03,yearly,habitat restoration
+864,5958,20.54,yearly,protection
+448,26019,98.26,monthly,breeding
+1190,6685,42.77,monthly,habitat restoration
+1099,3406,20.33,monthly,breeding
+1707,2440,35.63,yearly,breeding
+1315,7592,80.37,quarterly,protection
+495,702,77.36,quarterly,breeding
+1486,9893,67.74,quarterly,habitat restoration
+1283,13492,16.14,yearly,habitat restoration
+472,28119,98.85,monthly,protection
+1985,7765,70.06,quarterly,breeding
+416,21436,38.69,quarterly,breeding
+1220,13981,39.51,quarterly,protection
+1891,13676,68.85,quarterly,habitat restoration
+364,4531,97.56,yearly,breeding
+986,3989,37.41,quarterly,protection
+1094,3914,55.26,quarterly,protection
+613,26423,43.14,quarterly,breeding
+1170,17335,84.13,quarterly,breeding
+270,17993,0.16,yearly,habitat restoration
+957,28469,97.55,monthly,breeding
+1370,10652,40.69,quarterly,protection
+929,13792,15.6,quarterly,protection
+1147,27027,69.38,monthly,habitat restoration
+1038,24306,47.01,monthly,habitat restoration
+1388,3338,97.1,yearly,habitat restoration
+1104,19803,12.19,monthly,habitat restoration
+1308,22939,45.63,quarterly,habitat restoration
+1397,2320,55.82,quarterly,breeding
+1747,29394,5.44,quarterly,breeding
+197,13953,6.3,yearly,protection
+176,3240,55.16,quarterly,breeding
+927,26829,93.73,quarterly,protection
+1193,13710,93.09,quarterly,breeding
+952,10248,1.04,quarterly,breeding
+1338,15515,88.13,quarterly,breeding
+988,21683,6.73,monthly,habitat restoration
+714,22568,5.4,monthly,breeding
+379,13509,67.76,monthly,protection
+1986,10306,64.93,quarterly,breeding
+495,13243,29.71,monthly,breeding
+1564,1428,11.65,quarterly,breeding
+1895,20678,78.79,monthly,habitat restoration
+1744,24565,5.92,quarterly,breeding
+734,28662,86.51,quarterly,habitat restoration
+1167,4911,72.15,yearly,protection
+510,12824,70.21,quarterly,habitat restoration
+367,27672,37.5,quarterly,protection
+1973,25308,56.97,monthly,protection

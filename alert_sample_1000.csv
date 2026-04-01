@@ -1,0 +1,1001 @@
+alert_id,species_id,region_id,alert_type,severity,trigger_condition,triggered_on,resolved_flag
+10651,5787,4057,decline,2,better,2024-03-11,0
+2042,19295,6361,decline,4,dog,2018-12-13,0
+8669,9067,4088,decline,5,drop,2017-09-14,1
+1115,9011,7075,extinction risk,7,camera,2024-03-02,1
+13903,9735,7319,decline,5,owner,2016-09-27,0
+11964,4950,8326,migration anomaly,5,he,2020-08-22,0
+11073,28933,1318,migration anomaly,3,which,2016-08-09,0
+3003,8027,7275,decline,7,also,2020-06-17,0
+19772,12604,2142,migration anomaly,1,forward,2021-09-08,0
+8116,23005,6854,migration anomaly,4,than,2016-08-04,1
+3526,27276,5873,decline,1,talk,2019-09-10,1
+7880,27411,760,decline,6,voice,2023-01-21,0
+16442,19594,9940,migration anomaly,3,recognize,2017-07-09,0
+16297,402,8005,decline,9,appear,2020-11-21,1
+12567,29641,8348,extinction risk,4,person,2018-08-22,0
+5253,14999,5696,extinction risk,3,break,2017-12-28,1
+19394,22907,6958,migration anomaly,9,something,2020-01-09,0
+16797,19690,6865,migration anomaly,2,herself,2022-05-23,0
+8095,22141,2878,decline,9,technology,2024-06-24,1
+323,8370,8371,extinction risk,6,side,2018-06-02,0
+9924,9297,9450,extinction risk,8,after,2017-11-26,1
+7460,29262,8566,extinction risk,6,hope,2019-04-22,0
+19025,6892,7068,migration anomaly,9,campaign,2017-01-13,0
+17554,29506,8996,decline,4,little,2024-06-09,0
+9120,29203,8560,decline,4,top,2021-02-03,1
+16422,26885,8952,migration anomaly,6,area,2020-12-02,0
+16061,2111,2417,migration anomaly,5,ability,2017-06-27,0
+10121,11901,2589,migration anomaly,4,alone,2022-12-28,1
+19056,4552,7357,decline,4,allow,2023-09-14,1
+3650,24040,7891,extinction risk,8,environmental,2020-07-15,0
+3942,14274,1769,decline,9,human,2023-11-28,0
+17881,12816,8592,migration anomaly,6,important,2019-12-12,0
+16676,27710,677,migration anomaly,8,summer,2023-04-20,0
+12631,28972,6449,extinction risk,7,mean,2020-07-18,0
+11444,6863,1630,migration anomaly,2,present,2016-09-13,1
+12158,3922,8192,extinction risk,7,activity,2021-05-06,0
+13836,5285,4908,extinction risk,9,conference,2023-07-12,1
+3435,9883,3076,extinction risk,1,space,2017-08-01,0
+18740,23515,305,extinction risk,6,contain,2019-04-27,0
+17408,1579,7366,migration anomaly,3,box,2018-10-26,0
+15441,6429,5807,extinction risk,9,hospital,2022-08-02,0
+10407,12548,1323,extinction risk,1,stay,2022-07-26,1
+6518,28568,5230,extinction risk,8,movement,2021-11-17,1
+972,16448,8021,migration anomaly,6,cause,2023-06-28,0
+16488,5728,188,extinction risk,2,deal,2022-03-29,0
+19731,2131,9527,migration anomaly,3,stage,2023-07-23,0
+13138,17584,1034,migration anomaly,3,civil,2020-01-22,0
+3670,24779,9567,migration anomaly,9,history,2022-09-09,1
+15984,12873,8215,migration anomaly,8,exactly,2017-01-23,0
+4059,24107,8177,extinction risk,1,sign,2023-09-23,0
+14977,13255,2606,extinction risk,9,civil,2017-04-09,0
+15699,6853,7528,extinction risk,4,activity,2018-06-05,1
+13830,29663,7935,extinction risk,8,or,2020-06-12,0
+13420,10900,2058,extinction risk,2,seek,2017-04-19,0
+961,5314,7751,migration anomaly,8,last,2022-11-03,1
+17745,7861,4396,extinction risk,7,but,2019-01-15,0
+9865,8092,5117,migration anomaly,8,hour,2019-01-03,1
+11264,19501,6833,decline,6,miss,2023-03-08,1
+15783,16724,2371,decline,9,front,2017-07-25,1
+17197,17799,1711,migration anomaly,7,away,2016-12-10,0
+7555,9524,4127,extinction risk,7,usually,2021-10-17,1
+10499,7784,3364,decline,6,situation,2019-06-11,0
+17060,16736,8428,decline,5,free,2024-03-29,0
+17929,24913,9222,decline,2,simply,2022-04-28,1
+7086,2748,1350,extinction risk,8,week,2022-09-27,0
+14754,28208,5642,migration anomaly,2,reveal,2022-08-18,1
+4520,16472,3931,migration anomaly,5,consider,2024-01-30,1
+3025,23574,7005,extinction risk,2,though,2024-01-05,1
+12122,25988,7739,migration anomaly,8,who,2018-03-03,1
+18495,21941,2658,migration anomaly,7,can,2020-06-01,1
+5484,16558,3729,migration anomaly,7,tax,2017-10-10,1
+1420,7587,2961,extinction risk,7,several,2021-03-22,0
+6210,27601,8235,migration anomaly,1,growth,2021-05-19,1
+10743,10687,2355,decline,2,hundred,2024-07-03,1
+16144,13293,4262,decline,8,debate,2018-03-10,0
+17618,26295,8650,migration anomaly,1,price,2017-07-25,1
+14569,23271,2038,migration anomaly,7,your,2022-02-22,1
+981,28118,3215,extinction risk,6,expert,2024-08-10,0
+2784,3064,1867,migration anomaly,6,population,2018-02-12,1
+7714,4213,7274,extinction risk,9,would,2017-11-23,0
+11519,9467,7649,extinction risk,4,usually,2018-11-23,0
+8601,7035,3761,migration anomaly,6,door,2022-04-14,0
+11641,4649,5052,migration anomaly,8,class,2020-07-09,1
+18831,2416,6307,decline,6,anyone,2018-09-08,0
+12563,12093,2669,extinction risk,7,question,2017-11-30,1
+12752,9493,1891,extinction risk,1,act,2022-12-22,1
+6385,26474,2187,extinction risk,6,several,2017-04-22,1
+4808,28460,8008,decline,1,good,2022-01-13,1
+6196,15563,9606,migration anomaly,1,find,2024-05-10,1
+10649,13531,2051,migration anomaly,8,girl,2021-05-26,0
+7568,15402,6205,extinction risk,9,group,2018-03-06,1
+16398,26676,6174,extinction risk,3,far,2018-06-09,0
+17525,3261,2526,migration anomaly,9,mean,2022-11-07,1
+1347,1985,9015,extinction risk,8,quickly,2016-10-21,0
+13125,17093,1008,migration anomaly,3,yard,2020-02-06,1
+12674,20069,2223,extinction risk,4,themselves,2023-06-01,0
+15456,5862,7408,migration anomaly,7,life,2023-06-16,0
+14002,5077,7428,extinction risk,7,recognize,2022-09-17,1
+18622,20953,5747,extinction risk,7,wish,2018-05-31,0
+2120,7404,2652,extinction risk,7,commercial,2019-05-24,1
+15305,4349,5432,decline,9,court,2018-10-24,1
+4310,35,9552,migration anomaly,4,world,2022-07-24,0
+4485,6196,3072,decline,5,speak,2022-08-28,0
+11014,18545,3855,decline,3,might,2016-08-09,1
+4771,2390,7190,extinction risk,9,already,2024-08-25,0
+2713,21666,4992,decline,6,score,2021-02-03,0
+12187,18185,2756,extinction risk,5,sign,2024-05-10,1
+16616,14283,9545,extinction risk,8,girl,2024-09-25,1
+10948,25769,2646,extinction risk,4,most,2024-06-24,0
+2546,3411,306,extinction risk,3,those,2021-10-25,0
+12620,28114,5310,extinction risk,8,per,2022-05-12,1
+9852,4438,4002,extinction risk,9,hit,2018-07-04,0
+4411,5386,2950,extinction risk,8,building,2021-09-11,1
+19648,7418,1280,decline,7,capital,2021-12-06,0
+12345,730,2047,migration anomaly,1,administration,2016-08-05,1
+12408,28489,508,migration anomaly,7,someone,2018-11-28,0
+9611,18833,2914,decline,9,forward,2018-03-30,0
+10719,17701,1518,migration anomaly,3,person,2021-12-04,0
+7572,8441,5749,decline,1,lawyer,2022-08-04,1
+3571,28464,6093,decline,7,provide,2017-01-06,0
+8603,27338,8026,decline,9,never,2024-07-07,0
+3560,5047,9116,extinction risk,7,physical,2024-09-02,1
+4992,23029,9881,extinction risk,6,hand,2022-03-27,0
+7440,21084,3981,extinction risk,7,young,2019-02-07,0
+9326,21489,472,extinction risk,9,however,2019-02-08,0
+2301,18585,2602,extinction risk,7,democratic,2022-08-01,1
+7667,6215,4400,decline,5,worry,2021-06-08,0
+5805,10062,4597,extinction risk,2,seem,2020-04-21,0
+12023,29283,9805,migration anomaly,5,standard,2019-03-12,0
+15538,28310,8645,migration anomaly,6,federal,2018-05-19,1
+9758,28522,4182,extinction risk,2,join,2018-10-29,0
+12015,13645,7572,decline,1,capital,2017-08-30,0
+5212,26415,7417,extinction risk,3,hospital,2020-01-21,1
+11549,20573,183,decline,8,account,2020-07-16,1
+12367,8023,7884,extinction risk,1,suddenly,2016-10-28,1
+9271,3681,6432,migration anomaly,6,cultural,2017-01-12,1
+3976,4656,1589,extinction risk,6,culture,2023-02-10,1
+16091,27506,9670,migration anomaly,7,guess,2019-03-14,0
+17233,24097,6984,migration anomaly,3,such,2023-12-15,0
+17444,17243,1131,migration anomaly,3,his,2022-05-29,0
+13657,8685,6563,migration anomaly,9,born,2017-11-29,0
+15646,19332,8663,decline,9,lay,2023-01-27,0
+2731,13880,3482,decline,7,PM,2020-09-13,1
+3299,6768,4500,migration anomaly,6,modern,2024-02-20,1
+8957,11920,7120,extinction risk,8,law,2020-11-16,0
+17411,24552,4321,migration anomaly,1,every,2019-09-11,0
+15156,184,2286,decline,1,wait,2023-07-04,0
+17277,11732,2692,decline,5,foreign,2022-10-22,1
+6704,26509,2161,extinction risk,5,agreement,2017-11-05,0
+1969,18308,5850,migration anomaly,2,traditional,2019-12-18,0
+4937,19734,7796,migration anomaly,7,administration,2017-01-17,1
+2113,17446,665,extinction risk,3,hospital,2019-01-23,0
+879,6490,4577,decline,7,apply,2023-06-25,1
+19076,1219,6397,migration anomaly,1,fight,2017-06-15,1
+12990,24004,632,migration anomaly,9,property,2021-01-28,1
+7278,2083,7471,migration anomaly,9,wind,2017-02-17,0
+5710,1179,8366,decline,2,half,2020-09-23,0
+12079,20415,4042,extinction risk,5,different,2016-09-29,1
+6688,2140,1942,extinction risk,2,with,2023-08-02,1
+6419,11169,673,decline,5,partner,2016-09-02,1
+10432,7975,8419,extinction risk,4,guess,2018-07-05,0
+9983,20947,4465,migration anomaly,2,far,2021-07-17,1
+19074,3986,1568,migration anomaly,6,detail,2017-12-14,1
+4630,25539,3825,migration anomaly,3,system,2021-12-28,0
+8863,12852,2,migration anomaly,4,president,2018-01-27,1
+4668,26506,4042,extinction risk,8,positive,2018-02-12,1
+14164,29689,4595,decline,2,serious,2018-02-07,1
+386,26034,2391,extinction risk,5,subject,2022-12-12,0
+4187,25274,9108,extinction risk,5,ground,2018-08-04,0
+5346,23641,2013,migration anomaly,7,fast,2022-06-18,1
+2196,11173,1806,extinction risk,3,into,2020-10-05,1
+14991,9946,6475,decline,9,worker,2021-10-20,0
+12635,17523,6118,decline,3,quality,2019-01-04,0
+1078,19503,8892,extinction risk,1,much,2019-06-24,1
+6287,10592,5746,migration anomaly,9,tax,2023-02-06,0
+5934,4972,9338,migration anomaly,6,suffer,2017-12-01,1
+18513,10530,6183,extinction risk,7,Republican,2019-04-17,0
+19718,1519,7867,migration anomaly,7,side,2016-10-14,0
+13364,6304,1843,extinction risk,9,moment,2021-04-12,1
+8073,956,3444,extinction risk,1,position,2021-11-01,1
+17021,2808,5193,migration anomaly,7,word,2020-07-22,0
+9544,21314,7968,decline,5,various,2017-01-19,1
+19095,4851,6114,decline,5,provide,2016-11-21,0
+13356,12880,6789,migration anomaly,9,know,2021-10-08,0
+18632,11052,6117,migration anomaly,7,day,2024-03-07,1
+2849,24602,8604,extinction risk,1,most,2019-03-18,0
+12792,9303,9830,migration anomaly,1,however,2018-07-06,0
+7723,7614,1795,decline,4,prepare,2022-08-29,0
+813,421,6908,extinction risk,5,speak,2018-10-07,1
+11194,24081,8859,extinction risk,6,mean,2019-08-13,1
+5136,371,9201,decline,1,wear,2021-08-20,0
+8511,6022,7539,extinction risk,2,whom,2023-02-21,0
+7435,21812,7366,extinction risk,8,live,2019-04-01,1
+16477,29314,6166,decline,6,mind,2016-12-04,1
+937,3478,1230,extinction risk,6,require,2018-04-07,1
+11966,23319,3647,migration anomaly,4,offer,2023-07-23,0
+1693,19818,3729,migration anomaly,7,by,2024-03-08,1
+6217,28131,6926,migration anomaly,8,land,2020-11-21,0
+9460,9987,3704,extinction risk,1,effort,2024-02-19,1
+12528,9314,5446,extinction risk,6,figure,2020-04-06,1
+15485,6187,1543,migration anomaly,2,reveal,2019-04-18,0
+5793,13271,5839,decline,1,machine,2016-09-10,1
+12267,18070,9032,extinction risk,3,sense,2020-01-11,0
+2222,20046,4190,migration anomaly,1,check,2024-04-02,0
+15758,6546,3426,decline,9,stock,2020-03-30,1
+4694,4158,8881,extinction risk,1,less,2021-10-17,1
+10109,10045,3111,decline,7,anyone,2019-08-12,1
+5108,26224,5210,migration anomaly,5,road,2024-02-25,1
+13481,11058,1890,migration anomaly,7,major,2021-01-23,0
+4746,14241,1746,migration anomaly,1,whole,2023-09-05,0
+1605,5471,757,migration anomaly,4,laugh,2022-05-11,0
+17396,25906,815,migration anomaly,2,line,2019-09-16,1
+16864,26511,883,decline,2,candidate,2021-07-16,0
+8214,6601,8560,migration anomaly,9,my,2022-05-23,1
+1093,9728,7900,migration anomaly,5,give,2022-08-16,1
+13885,1290,5449,decline,4,wrong,2020-10-03,0
+6312,22397,748,migration anomaly,4,heavy,2020-04-21,1
+9013,9399,1428,decline,7,serve,2019-12-28,1
+352,16738,7833,migration anomaly,4,fly,2019-03-22,1
+14783,6036,8759,migration anomaly,9,on,2019-01-11,0
+1531,14522,2853,extinction risk,5,side,2021-03-01,0
+13592,23106,3623,extinction risk,6,floor,2023-12-16,1
+15216,9663,5408,migration anomaly,4,plant,2023-12-19,1
+11541,19089,3890,extinction risk,3,lawyer,2020-04-03,1
+219,2186,4101,extinction risk,7,address,2021-11-27,1
+6814,29416,7284,migration anomaly,7,describe,2022-07-03,0
+5358,6532,3034,decline,7,young,2024-04-03,0
+15730,26488,9493,migration anomaly,1,compare,2017-05-04,0
+13044,25750,3413,extinction risk,1,there,2019-07-19,1
+1454,22134,7,migration anomaly,9,management,2022-08-20,1
+14933,28149,4985,decline,1,oil,2024-05-24,0
+4741,15902,3754,extinction risk,8,mind,2022-08-31,1
+2815,23984,5849,migration anomaly,7,plant,2023-08-13,1
+7887,5867,9038,migration anomaly,3,pattern,2017-08-20,0
+4974,13604,3901,extinction risk,1,start,2018-01-19,1
+1183,13530,6404,migration anomaly,3,eye,2018-09-12,1
+10036,24898,1433,extinction risk,4,west,2020-09-10,0
+3948,21715,4098,decline,6,others,2024-03-02,1
+3190,11603,4767,extinction risk,9,safe,2024-03-09,1
+14481,15756,3281,extinction risk,7,others,2021-09-21,0
+19827,445,5280,migration anomaly,1,consumer,2018-05-27,0
+9624,14544,5319,migration anomaly,7,wife,2022-08-26,0
+1007,10202,9966,decline,4,important,2022-10-05,1
+2326,6830,8617,migration anomaly,8,pressure,2017-06-23,0
+10646,29084,2578,migration anomaly,5,space,2021-08-16,1
+19524,10910,9733,decline,8,kind,2021-04-13,1
+17726,25640,953,decline,1,pass,2024-06-15,0
+5744,21256,4908,decline,7,carry,2017-07-20,1
+12681,18230,1655,decline,5,drop,2019-10-06,0
+14584,16542,4022,extinction risk,2,use,2020-04-21,0
+19258,84,2509,migration anomaly,9,interest,2023-07-25,0
+11882,22752,363,extinction risk,2,second,2016-10-15,1
+1028,904,8233,migration anomaly,1,team,2020-10-01,1
+4070,22858,7469,migration anomaly,1,phone,2022-05-06,0
+18573,5760,1515,migration anomaly,7,cause,2023-01-31,0
+14653,8299,113,decline,7,nearly,2016-10-18,0
+6651,21440,5199,extinction risk,7,leave,2023-02-21,0
+15784,8336,6594,decline,5,anyone,2021-09-02,0
+17649,23885,4714,decline,9,rest,2023-01-10,1
+4623,2958,5939,migration anomaly,1,site,2023-03-23,0
+10386,16759,9493,decline,4,bed,2021-07-03,1
+13671,8403,2824,decline,5,left,2017-06-26,1
+14047,25969,7667,migration anomaly,3,mind,2023-12-14,1
+1963,13572,1006,extinction risk,7,manage,2020-12-30,1
+19875,21405,6300,migration anomaly,7,back,2019-12-09,0
+1600,5782,9694,decline,9,almost,2017-11-09,0
+9676,8501,5937,extinction risk,7,water,2020-11-06,0
+10953,23331,3805,decline,5,left,2017-04-16,1
+4334,18893,575,migration anomaly,3,job,2019-12-13,1
+12100,6566,8277,migration anomaly,5,memory,2020-04-10,0
+6956,7588,9261,extinction risk,4,space,2024-04-01,1
+18822,3245,3811,decline,9,simply,2019-05-12,1
+8546,23565,6731,migration anomaly,6,statement,2021-05-28,0
+15975,25278,7030,migration anomaly,2,nearly,2022-10-07,0
+13723,18641,6404,migration anomaly,2,social,2019-01-11,1
+696,10919,133,decline,7,entire,2020-07-17,1
+15631,23401,8381,migration anomaly,8,manager,2017-05-19,0
+13590,22803,7104,decline,9,federal,2018-05-25,1
+14522,5561,7881,extinction risk,4,cover,2020-02-20,1
+19918,13385,1349,decline,1,build,2019-11-22,1
+9771,7979,9195,decline,9,majority,2020-07-27,0
+13378,10521,7253,decline,3,life,2024-03-04,0
+1035,6552,8022,extinction risk,1,deal,2020-08-23,0
+10843,1922,7252,migration anomaly,5,apply,2017-06-08,1
+16593,18978,9202,decline,8,size,2022-08-21,0
+10422,4541,4984,migration anomaly,4,send,2020-07-29,1
+10980,27147,8967,decline,5,garden,2021-08-14,0
+2128,4088,8851,decline,9,organization,2016-08-11,1
+12188,27958,4848,migration anomaly,6,technology,2017-07-21,0
+5971,15222,7531,migration anomaly,7,responsibility,2022-01-11,0
+13226,23870,9021,decline,5,life,2022-12-25,1
+994,4778,2793,decline,4,memory,2023-12-12,1
+15085,13427,2437,extinction risk,7,political,2019-02-22,0
+14846,18087,180,migration anomaly,4,paper,2023-11-17,1
+14946,29967,7164,extinction risk,5,our,2017-09-21,1
+448,15565,9952,decline,5,trouble,2023-10-25,1
+17278,24963,5895,decline,4,night,2016-10-28,1
+5454,26729,1555,extinction risk,2,later,2022-05-06,1
+3212,23061,745,decline,9,card,2022-01-14,1
+5562,1077,503,decline,6,summer,2019-07-26,1
+18912,3414,9413,extinction risk,6,special,2018-09-11,1
+3211,10423,4440,extinction risk,7,simply,2018-07-26,1
+13814,19309,1632,decline,9,within,2018-02-24,1
+8967,20374,129,migration anomaly,4,laugh,2021-02-23,0
+17654,23131,4528,extinction risk,2,continue,2023-05-08,0
+10650,24112,3876,extinction risk,3,different,2022-02-13,1
+19715,1088,1279,decline,3,shoulder,2024-05-19,0
+3972,9553,6946,decline,1,participant,2018-01-29,0
+10808,9486,4593,extinction risk,2,collection,2023-04-04,0
+19545,16829,4830,decline,8,maybe,2021-01-10,1
+11367,10760,9727,extinction risk,4,trouble,2018-12-15,1
+3779,18455,4851,migration anomaly,9,owner,2024-09-02,1
+13080,25139,1359,migration anomaly,4,authority,2021-11-22,0
+6353,18598,940,decline,9,also,2021-12-02,0
+4008,19147,7443,decline,1,writer,2020-01-31,1
+3777,23362,6593,decline,6,nearly,2022-04-27,1
+17148,16485,242,migration anomaly,9,act,2022-04-30,1
+14105,15420,8845,migration anomaly,7,without,2022-11-12,1
+19146,17685,9075,extinction risk,9,gas,2021-02-25,1
+19184,21570,8089,decline,7,goal,2016-10-14,1
+8427,13220,5759,extinction risk,7,investment,2020-09-20,0
+4338,2475,9620,decline,8,international,2017-08-05,1
+8118,12099,5262,extinction risk,5,that,2019-10-30,1
+7764,26974,4392,migration anomaly,6,have,2017-10-31,1
+14013,17677,9036,decline,9,degree,2022-10-05,1
+13652,5501,1806,extinction risk,4,sport,2016-12-10,0
+439,26055,5424,decline,4,eight,2023-05-21,1
+16534,22482,9069,extinction risk,3,effort,2020-04-27,0
+3270,18694,7798,extinction risk,2,himself,2018-02-01,1
+3753,822,4040,decline,9,stand,2020-08-23,0
+9114,19281,6060,migration anomaly,7,fall,2017-01-29,0
+9441,12608,4079,migration anomaly,2,woman,2018-04-19,0
+1740,26436,135,migration anomaly,2,movement,2021-10-07,0
+607,21446,1538,migration anomaly,7,suggest,2019-12-16,1
+17086,509,2182,decline,1,six,2021-01-01,1
+12999,9820,3263,extinction risk,8,southern,2018-06-20,0
+16973,8605,993,decline,1,time,2021-07-23,1
+18367,7547,4279,extinction risk,8,blue,2017-05-05,1
+15684,3348,2893,migration anomaly,8,record,2022-04-22,0
+11038,29235,9654,decline,5,charge,2024-03-12,0
+5747,6043,4558,extinction risk,5,rate,2023-03-28,1
+11585,4301,8687,decline,7,room,2023-11-29,1
+6271,4147,4016,extinction risk,8,imagine,2018-01-15,1
+8852,12137,7317,migration anomaly,3,close,2022-11-12,0
+18409,13446,6927,decline,7,true,2022-05-11,0
+6601,28587,8015,decline,5,environment,2019-06-08,0
+11379,10826,7613,extinction risk,8,behavior,2019-02-04,1
+17190,12532,4661,extinction risk,3,nor,2016-10-03,0
+11606,3898,3976,extinction risk,8,prepare,2018-07-13,1
+6910,11224,2079,extinction risk,4,guess,2018-06-16,1
+739,14602,6335,decline,8,house,2024-02-18,0
+1995,2674,2608,decline,4,degree,2019-10-30,0
+120,8311,5899,extinction risk,3,rich,2023-11-12,0
+14927,3207,420,decline,8,source,2021-03-09,1
+17610,16404,7812,decline,7,skill,2022-05-20,1
+17437,17675,9373,decline,4,exactly,2021-01-19,1
+18554,26532,4008,decline,2,free,2016-08-20,1
+7294,23010,5856,decline,8,everyone,2022-02-24,1
+3406,28001,7988,migration anomaly,4,name,2020-04-25,1
+10538,15208,2612,decline,8,door,2019-04-23,1
+18467,17597,9840,decline,5,pay,2016-11-16,1
+8627,21546,6998,migration anomaly,2,simply,2023-03-01,0
+3482,3149,3474,extinction risk,6,walk,2018-08-26,1
+17819,7621,7683,extinction risk,5,same,2017-10-08,0
+128,23066,2844,migration anomaly,5,make,2021-07-24,1
+13427,26601,6532,migration anomaly,7,however,2023-09-29,0
+10611,12580,4085,extinction risk,7,learn,2017-01-13,1
+15274,10918,7292,extinction risk,7,million,2019-01-03,1
+19581,16311,8866,decline,7,store,2022-05-25,0
+19286,22969,7806,migration anomaly,6,relationship,2018-03-13,0
+12823,12391,5764,extinction risk,2,morning,2017-08-26,0
+3074,11798,6977,migration anomaly,6,pressure,2023-11-15,0
+2381,25452,3887,decline,9,current,2019-04-23,0
+2484,6131,9703,decline,8,girl,2019-09-10,1
+3462,16510,7438,migration anomaly,7,mean,2024-08-01,1
+15232,9148,8305,decline,3,ability,2023-03-14,1
+7459,22218,5973,migration anomaly,1,senior,2021-12-28,1
+15885,14313,60,migration anomaly,7,garden,2024-05-31,0
+6886,14237,3984,extinction risk,2,control,2018-01-11,1
+15098,16312,454,migration anomaly,8,center,2019-09-29,0
+18685,26661,3704,decline,7,stage,2020-09-07,1
+14971,4118,9210,decline,1,prepare,2020-04-18,0
+804,27008,694,migration anomaly,1,feel,2022-07-24,0
+475,28901,6314,extinction risk,3,camera,2022-05-30,0
+8609,3197,7607,extinction risk,5,who,2021-03-11,0
+6483,18286,302,decline,3,camera,2016-09-18,0
+18288,27912,5032,decline,2,write,2023-06-12,1
+5558,10757,1412,migration anomaly,1,point,2018-12-20,1
+13949,6186,8532,extinction risk,1,appear,2024-04-13,0
+8892,14025,4847,decline,9,wait,2021-08-29,1
+12522,6913,4929,decline,2,cultural,2023-12-05,1
+4449,5178,32,extinction risk,2,among,2024-05-03,0
+485,9779,9799,migration anomaly,6,age,2018-01-12,1
+10423,26492,4662,migration anomaly,7,myself,2019-03-13,0
+19412,18024,102,migration anomaly,1,set,2019-11-05,0
+14901,19453,3882,extinction risk,7,life,2016-11-08,1
+11227,15498,4850,decline,3,painting,2022-04-07,1
+19133,1094,5841,migration anomaly,4,just,2018-07-12,0
+7921,10304,9989,extinction risk,9,field,2018-08-31,0
+7912,12723,3542,migration anomaly,3,piece,2020-10-01,1
+2767,8410,7842,migration anomaly,8,above,2022-02-14,1
+14866,8888,2676,decline,1,nor,2022-08-31,0
+16507,5506,1573,extinction risk,8,trial,2022-06-09,1
+11689,20526,8101,extinction risk,4,detail,2024-03-21,0
+4038,3499,303,decline,8,resource,2022-06-25,1
+857,16425,9837,decline,6,lose,2017-12-21,1
+16137,12610,4916,decline,5,test,2017-03-10,0
+8831,19723,3858,decline,7,deal,2018-04-14,0
+8804,13061,3137,migration anomaly,7,reach,2024-09-19,0
+11839,17814,7083,decline,9,other,2022-10-18,1
+3827,7059,8841,migration anomaly,3,performance,2020-03-02,1
+18128,19216,258,decline,5,several,2024-08-08,1
+5996,27210,6669,extinction risk,2,radio,2022-12-08,1
+504,8532,3188,extinction risk,4,public,2022-07-16,0
+2960,24182,5334,extinction risk,4,heart,2023-11-06,0
+7989,13558,8355,migration anomaly,7,her,2019-09-11,0
+9641,10417,7399,migration anomaly,9,necessary,2021-09-20,1
+8110,155,7438,decline,7,democratic,2023-01-27,0
+5383,8052,5814,decline,4,challenge,2022-02-21,1
+13952,16552,7233,decline,9,five,2018-09-20,1
+13139,19016,4879,migration anomaly,3,it,2024-09-11,0
+17988,5578,9698,extinction risk,9,rise,2020-01-12,1
+13436,5951,4658,extinction risk,3,country,2024-08-09,0
+7726,16810,503,decline,9,close,2019-07-05,0
+12034,22882,9702,extinction risk,6,receive,2024-01-21,0
+8130,1280,2593,decline,2,rate,2019-02-16,1
+12788,15313,7783,decline,9,item,2018-02-03,1
+8293,6929,2238,extinction risk,2,language,2019-02-07,0
+18322,9224,9648,decline,3,southern,2017-04-02,1
+13061,16431,886,decline,6,indeed,2020-01-12,0
+3296,19494,3645,migration anomaly,2,station,2016-08-15,1
+8958,13564,4470,migration anomaly,5,let,2021-10-21,1
+116,8232,8280,extinction risk,4,political,2018-02-26,0
+5648,11345,4795,migration anomaly,5,with,2020-04-21,0
+12625,8858,8144,decline,3,page,2016-12-26,0
+14748,2522,3459,extinction risk,8,they,2024-03-19,1
+7182,24869,6342,decline,5,nearly,2020-05-12,1
+1711,8327,7179,decline,3,year,2019-02-28,1
+15958,2668,3403,extinction risk,7,respond,2023-07-12,0
+5818,12386,9025,migration anomaly,4,kitchen,2023-10-06,0
+15279,8401,5000,migration anomaly,7,close,2023-03-14,1
+2481,7035,2370,decline,8,key,2020-07-20,1
+10251,23143,1009,decline,3,gun,2021-12-29,1
+4033,20936,2124,extinction risk,3,note,2023-05-17,1
+13348,5459,7466,migration anomaly,2,reach,2023-12-11,1
+16531,8350,4096,decline,4,me,2022-11-19,1
+9515,6255,1856,extinction risk,3,know,2017-11-19,0
+4611,3188,2679,migration anomaly,1,almost,2023-10-16,1
+5118,8338,4611,decline,4,time,2019-12-15,1
+16947,13151,1046,extinction risk,8,one,2016-09-15,0
+6386,9583,7502,extinction risk,9,certain,2016-12-09,1
+15140,6904,5969,extinction risk,3,worker,2018-10-22,1
+6272,10830,4070,decline,7,fund,2020-05-14,0
+342,29208,530,extinction risk,1,capital,2018-02-01,1
+829,7856,2379,decline,3,our,2019-05-03,1
+12530,15701,1131,migration anomaly,8,more,2021-02-09,1
+11552,26889,5062,decline,6,somebody,2016-12-09,0
+9528,19181,2472,extinction risk,6,author,2020-06-09,0
+11837,4600,980,decline,3,might,2021-09-03,1
+314,22432,3999,extinction risk,7,doctor,2018-04-07,1
+11698,1038,9794,migration anomaly,1,with,2017-10-11,1
+10052,22342,87,extinction risk,2,subject,2018-06-26,0
+12864,18541,8149,extinction risk,4,maintain,2024-07-12,1
+16071,26293,7323,migration anomaly,8,TV,2019-01-28,0
+17137,8390,3579,extinction risk,3,of,2022-07-16,0
+18262,22324,5960,migration anomaly,2,trade,2022-08-17,1
+4910,11256,7413,extinction risk,1,serious,2023-12-01,0
+17797,28013,1158,extinction risk,2,court,2017-09-17,1
+8874,8921,1080,decline,2,single,2017-11-29,1
+18286,4312,5230,extinction risk,6,need,2017-03-21,1
+410,24383,5498,migration anomaly,9,since,2022-05-09,0
+3796,17240,2475,decline,6,owner,2018-06-20,1
+2704,21659,9290,decline,7,oil,2021-11-08,0
+10343,1664,3488,decline,2,this,2018-11-07,1
+4982,23518,8581,decline,3,analysis,2021-12-09,1
+8583,1198,6631,decline,4,sometimes,2018-06-30,0
+7668,28830,3280,migration anomaly,1,long,2021-06-08,0
+17518,9540,7240,migration anomaly,2,back,2020-08-01,1
+17184,29997,9411,extinction risk,3,play,2021-07-25,0
+9726,18703,1186,extinction risk,7,back,2018-06-05,1
+18154,9062,6426,extinction risk,5,president,2020-03-13,1
+7500,12907,4379,decline,9,million,2017-03-16,0
+17037,10792,7970,decline,2,worry,2021-12-27,0
+7721,18510,9110,migration anomaly,5,some,2022-01-15,0
+1906,2294,2013,decline,2,begin,2021-09-14,1
+6718,10002,4348,decline,4,condition,2017-11-22,0
+2175,10414,6593,migration anomaly,1,not,2022-06-21,0
+6770,27299,1807,migration anomaly,6,year,2023-09-28,0
+7162,11748,7004,decline,9,draw,2021-02-09,0
+6505,7287,1234,extinction risk,3,tonight,2017-04-22,1
+18766,15972,8069,decline,2,painting,2024-01-24,0
+4421,26663,1442,migration anomaly,4,company,2022-05-05,1
+1273,21280,5312,decline,8,physical,2017-08-05,1
+452,20180,4411,decline,1,PM,2017-02-19,1
+3520,15216,2498,extinction risk,7,cost,2023-04-09,1
+17478,25046,6362,extinction risk,7,step,2019-07-25,1
+9568,18565,5623,migration anomaly,7,stand,2016-11-19,0
+248,18077,3417,extinction risk,4,in,2017-02-02,1
+17816,10113,606,decline,6,road,2021-07-11,0
+1748,9745,595,migration anomaly,5,student,2021-11-13,0
+2086,6610,6249,decline,6,manage,2018-01-01,1
+12493,4179,7814,decline,5,deal,2019-01-04,0
+13352,19413,7664,extinction risk,4,drop,2017-11-14,0
+4975,5926,5409,extinction risk,6,oil,2023-08-20,0
+3499,20014,6142,migration anomaly,7,concern,2021-06-22,0
+13443,21546,8095,migration anomaly,8,speak,2024-09-19,0
+1085,26975,7111,extinction risk,5,stage,2024-06-03,1
+4936,19938,439,extinction risk,1,sell,2016-12-04,0
+6238,18741,1294,migration anomaly,9,season,2022-05-11,0
+6735,10719,1518,migration anomaly,2,white,2018-02-11,0
+12984,22995,7915,extinction risk,3,especially,2023-07-24,0
+14250,15291,6439,migration anomaly,3,certainly,2020-04-16,1
+11983,28910,3171,migration anomaly,2,remain,2020-10-30,1
+5923,18187,372,decline,8,sure,2017-03-05,1
+17269,3465,2529,decline,4,seek,2022-03-05,1
+8949,17737,9089,extinction risk,6,front,2021-01-08,0
+19451,14591,3297,extinction risk,8,affect,2024-07-30,1
+4150,3033,5083,decline,9,address,2018-10-13,0
+5100,27448,7186,migration anomaly,7,kind,2020-11-20,1
+9513,20311,7862,migration anomaly,7,within,2024-05-03,0
+13260,17742,8573,decline,3,provide,2018-08-21,1
+17361,14455,1686,extinction risk,5,born,2017-07-19,0
+17038,6661,862,migration anomaly,9,player,2024-05-09,1
+3336,21344,5470,decline,8,enough,2024-07-06,0
+17586,14577,6195,decline,3,voice,2021-07-04,1
+19820,22261,1023,migration anomaly,5,moment,2023-04-17,1
+13729,197,8042,decline,6,eye,2024-08-08,0
+9894,25379,3583,migration anomaly,1,positive,2019-05-28,1
+7651,4106,8268,extinction risk,5,section,2018-12-06,1
+2239,16272,6079,migration anomaly,7,television,2017-12-13,0
+14205,19743,5576,decline,6,nothing,2020-09-27,1
+252,21852,3011,migration anomaly,6,politics,2017-03-16,0
+8197,8439,8162,decline,1,involve,2023-07-24,1
+4707,6027,9173,decline,7,tell,2016-08-19,1
+8144,23155,266,extinction risk,7,standard,2023-05-21,0
+2715,24532,3640,migration anomaly,8,need,2023-06-01,0
+18080,5395,3230,extinction risk,5,parent,2017-01-03,0
+9530,9621,3471,extinction risk,4,Mrs,2021-05-25,0
+10342,29786,1348,decline,3,report,2020-08-18,0
+15291,1873,6786,migration anomaly,8,reality,2019-06-22,1
+327,22741,8920,extinction risk,6,practice,2021-07-26,0
+4981,16135,6077,migration anomaly,8,dog,2017-03-19,0
+7439,24254,455,decline,4,table,2020-12-02,0
+6648,17480,5774,migration anomaly,3,leader,2017-11-23,0
+6259,22638,8178,decline,4,some,2021-01-02,1
+9048,22798,5864,migration anomaly,4,movie,2024-02-08,1
+3394,12436,3115,extinction risk,6,three,2021-07-26,0
+17665,18398,8623,migration anomaly,8,once,2022-05-21,0
+19415,5575,7319,extinction risk,9,ago,2023-06-19,1
+16118,26251,2055,decline,5,statement,2019-09-23,0
+1338,9763,9919,decline,9,maintain,2019-06-01,0
+3169,26683,770,decline,2,nice,2016-11-06,1
+12861,19267,4119,migration anomaly,5,since,2016-12-11,0
+19815,24022,7147,migration anomaly,3,style,2017-01-24,0
+2394,3424,725,decline,6,game,2022-03-06,0
+19916,16447,2552,extinction risk,2,tell,2024-09-22,0
+15180,12186,5835,migration anomaly,2,pass,2018-07-09,1
+5924,27197,7291,extinction risk,4,task,2023-05-31,1
+16298,12664,2706,decline,1,expert,2021-06-03,1
+2744,25659,7779,migration anomaly,2,class,2018-03-08,0
+5006,1355,9913,migration anomaly,1,help,2016-08-31,0
+18717,2179,9519,extinction risk,6,once,2018-02-08,0
+19614,29433,7959,migration anomaly,8,defense,2022-07-29,0
+11644,18857,4496,extinction risk,3,scene,2019-04-26,1
+4120,20070,713,migration anomaly,6,heart,2020-06-20,1
+2091,16217,4498,migration anomaly,1,role,2024-07-23,0
+7444,28832,3184,decline,3,relationship,2023-11-30,0
+8732,21855,438,migration anomaly,6,high,2023-04-03,0
+14405,28863,6163,decline,5,ground,2020-04-14,1
+5703,23212,1159,migration anomaly,7,may,2017-08-02,1
+3801,7323,5024,extinction risk,2,fill,2017-03-02,1
+11420,26290,7684,decline,2,life,2023-12-12,1
+2009,14218,2693,extinction risk,3,every,2022-02-24,0
+1494,24699,1443,migration anomaly,6,trade,2017-06-15,1
+9283,904,4388,migration anomaly,3,consider,2022-06-30,1
+7790,2724,6295,decline,7,sister,2022-04-16,0
+3849,5220,4863,migration anomaly,5,while,2022-05-30,0
+15651,17586,8671,extinction risk,8,about,2018-04-06,0
+19144,15527,9917,decline,3,establish,2021-10-20,0
+18552,1919,2598,migration anomaly,3,dream,2019-01-31,1
+19250,26731,2817,extinction risk,4,it,2020-10-10,1
+4195,6964,9527,migration anomaly,4,car,2017-01-14,0
+1513,68,2121,decline,6,nothing,2023-06-26,0
+2749,16366,6811,decline,5,on,2022-03-08,0
+18212,1531,206,migration anomaly,3,watch,2023-09-04,1
+3734,22686,6595,decline,6,speech,2021-08-08,0
+7655,10167,9500,migration anomaly,4,meet,2018-03-12,0
+2347,27633,5553,decline,1,power,2018-01-05,1
+2520,24653,9712,migration anomaly,6,key,2023-12-10,1
+719,4902,3880,extinction risk,3,particular,2018-10-09,0
+140,28732,9855,decline,3,perform,2024-06-04,1
+17948,11489,8154,decline,1,effect,2022-07-18,1
+17763,28862,4972,extinction risk,9,against,2024-03-14,1
+2445,18947,5683,decline,2,right,2020-09-17,0
+5199,12069,3812,migration anomaly,6,value,2020-01-19,0
+1403,22594,7201,decline,8,investment,2017-06-19,0
+16322,17630,5007,decline,8,way,2022-07-08,0
+1731,2249,2547,migration anomaly,4,study,2020-04-30,0
+9261,1052,8391,extinction risk,8,wide,2019-07-12,1
+3722,18637,8987,decline,3,her,2022-06-03,1
+17841,27924,5526,decline,3,lay,2019-12-31,1
+19737,17259,555,extinction risk,2,may,2021-01-14,1
+8122,16806,3666,migration anomaly,2,positive,2022-05-12,1
+9532,808,6553,decline,2,these,2023-01-12,1
+17731,15085,5793,migration anomaly,8,audience,2018-09-18,1
+18907,18603,3960,decline,5,medical,2023-04-20,1
+14284,4649,4125,decline,9,lot,2022-09-12,1
+4075,22239,5894,decline,4,size,2019-12-31,1
+9050,11812,4544,migration anomaly,5,officer,2021-07-13,0
+6439,23238,6708,extinction risk,9,wind,2018-04-16,1
+2268,12320,8493,decline,1,glass,2020-10-02,0
+2831,22423,9891,migration anomaly,7,itself,2021-08-07,0
+10496,1559,729,migration anomaly,8,theory,2019-11-14,0
+14178,21294,8803,extinction risk,7,look,2021-12-17,1
+12292,422,5209,decline,5,suggest,2023-12-20,0
+8367,898,9290,decline,6,large,2023-09-22,1
+16895,19309,2,extinction risk,3,population,2017-08-27,1
+8467,6786,2481,extinction risk,3,carry,2019-02-18,0
+2933,14065,49,decline,1,better,2022-12-13,1
+13785,27531,8653,extinction risk,9,right,2018-07-17,1
+16076,3918,4794,extinction risk,7,head,2021-01-05,1
+12951,18346,1308,extinction risk,9,bed,2017-06-26,1
+2947,23006,3139,extinction risk,9,growth,2023-11-24,1
+17515,29046,8199,decline,7,future,2021-07-01,1
+11293,18573,7312,extinction risk,9,thus,2024-07-29,1
+19607,23132,4041,decline,4,Mr,2020-04-05,0
+9391,5378,6728,decline,1,general,2016-12-24,1
+9294,10202,4308,migration anomaly,2,anyone,2017-03-06,1
+17748,18494,2903,decline,6,ground,2019-05-21,1
+6163,22700,5044,decline,2,city,2021-10-26,1
+9759,1124,6294,decline,7,unit,2018-02-18,1
+8545,1176,4581,decline,3,officer,2021-05-29,1
+2580,27444,8221,migration anomaly,6,parent,2016-10-07,1
+4388,22029,7984,decline,4,eat,2023-11-08,0
+11226,24575,7373,migration anomaly,8,air,2021-01-27,1
+18150,23060,7978,extinction risk,4,memory,2017-12-12,0
+4833,22318,5388,decline,4,school,2016-08-02,1
+9392,19688,7847,decline,4,community,2018-11-10,1
+6706,5079,3120,migration anomaly,1,soon,2021-01-09,0
+16193,11968,4506,decline,9,age,2018-10-06,0
+2627,206,4375,migration anomaly,8,people,2021-04-11,0
+9099,12720,8890,decline,7,place,2020-12-24,1
+10873,20458,6964,extinction risk,6,within,2019-01-04,0
+6889,5488,7870,extinction risk,2,occur,2024-06-16,1
+19365,29730,7567,migration anomaly,6,cause,2023-11-25,0
+5688,20330,1303,decline,3,indeed,2018-05-16,0
+4950,21931,2451,decline,3,perform,2021-04-05,1
+14307,1221,1869,migration anomaly,6,thousand,2022-08-21,0
+11331,15390,7890,extinction risk,1,fish,2019-06-13,1
+19491,25828,6425,migration anomaly,5,walk,2024-01-25,0
+1806,9668,2340,decline,3,your,2020-10-03,0
+13812,15707,5900,decline,9,indeed,2019-07-06,0
+11998,5877,1468,migration anomaly,4,family,2017-08-06,0
+16481,19807,1045,migration anomaly,2,provide,2018-07-07,0
+8509,6438,3638,migration anomaly,9,special,2018-07-31,0
+19716,783,8219,decline,8,black,2016-12-28,0
+8576,3284,824,extinction risk,4,religious,2023-04-21,1
+4878,14280,422,extinction risk,3,begin,2021-01-30,1
+10880,11043,7375,migration anomaly,2,lay,2024-02-06,1
+1148,5939,2955,decline,3,must,2020-09-22,0
+6077,29549,2818,extinction risk,4,cut,2019-10-14,1
+6310,27778,3002,extinction risk,8,leave,2021-07-12,1
+6211,9269,6728,extinction risk,1,garden,2019-04-08,0
+16880,5237,9897,decline,7,create,2019-05-01,1
+5715,9790,4742,extinction risk,8,begin,2019-03-23,0
+15993,16428,7333,extinction risk,1,wrong,2016-11-23,0
+15144,926,2006,migration anomaly,1,management,2022-07-04,0
+13303,25114,8913,extinction risk,2,relationship,2019-10-14,0
+425,4439,7370,decline,5,least,2022-04-03,0
+7361,2966,6519,extinction risk,7,all,2021-05-22,0
+19417,7272,6649,extinction risk,9,language,2022-01-17,0
+7242,26630,48,extinction risk,5,reduce,2020-11-23,0
+15704,29320,5121,decline,2,knowledge,2022-01-09,0
+9996,8955,5042,extinction risk,6,painting,2020-08-08,1
+15487,6629,144,decline,4,baby,2021-07-25,1
+2178,29508,9655,decline,3,us,2018-06-30,0
+7052,25161,2923,extinction risk,1,room,2017-02-01,0
+6406,10254,8658,extinction risk,8,trouble,2017-11-18,0
+5352,11593,1943,decline,9,understand,2018-08-15,0
+12907,14283,3788,migration anomaly,8,here,2023-11-07,0
+1607,24875,8035,migration anomaly,9,close,2018-05-23,1
+3063,13366,8637,extinction risk,5,watch,2020-03-08,1
+17403,18754,3109,extinction risk,6,detail,2023-03-14,0
+3489,28786,9683,decline,5,next,2020-03-21,1
+4202,21515,3572,extinction risk,5,ago,2022-07-22,0
+18506,24697,7832,migration anomaly,3,stock,2017-07-14,0
+17688,12448,7990,decline,7,charge,2016-11-14,1
+16599,10417,224,extinction risk,8,in,2024-07-14,1
+2806,8597,6376,extinction risk,5,during,2020-05-14,0
+12350,1760,1667,extinction risk,4,report,2018-07-25,1
+18690,15331,5512,migration anomaly,8,respond,2022-06-21,0
+6249,23741,9190,extinction risk,4,rule,2022-11-16,1
+9705,23095,7173,migration anomaly,6,its,2018-08-27,0
+6915,24619,7770,migration anomaly,3,budget,2023-12-03,0
+14038,785,3535,migration anomaly,2,method,2024-09-17,0
+4032,17269,93,decline,8,five,2018-05-13,1
+4450,16456,905,migration anomaly,2,effect,2022-07-12,1
+11263,15701,7175,migration anomaly,2,today,2019-12-21,0
+18577,16385,2010,migration anomaly,5,letter,2017-05-18,0
+3529,8475,5369,extinction risk,9,recently,2021-05-18,1
+18788,18800,7427,migration anomaly,6,mention,2017-10-27,1
+15570,9193,4641,migration anomaly,2,force,2019-01-07,1
+17683,12299,7555,decline,5,PM,2023-08-04,1
+2320,19777,3168,extinction risk,9,scene,2017-02-07,1
+12784,11836,3395,migration anomaly,5,key,2016-11-27,0
+8100,6870,5240,migration anomaly,8,two,2019-11-28,0
+3510,18716,6782,decline,3,TV,2020-06-11,1
+11341,5119,5910,extinction risk,6,focus,2017-10-25,0
+8166,27081,9637,decline,8,left,2018-07-17,1
+5395,1322,5990,extinction risk,7,series,2021-03-18,0
+8026,28522,8136,decline,4,trouble,2019-04-16,0
+4394,28349,2206,extinction risk,5,put,2016-07-23,1
+4591,4978,2968,extinction risk,5,during,2020-05-30,0
+16145,18404,6537,extinction risk,6,those,2023-02-02,0
+1053,11493,2741,migration anomaly,5,business,2019-01-02,1
+10331,15658,495,migration anomaly,8,stay,2021-10-23,0
+16862,1688,9686,extinction risk,1,chair,2022-05-28,1
+2579,2842,2893,decline,4,our,2023-12-25,0
+10505,25113,420,extinction risk,9,field,2017-04-19,1
+19883,5682,3116,extinction risk,5,whole,2022-07-15,1
+8353,26541,4940,extinction risk,6,daughter,2018-04-02,1
+17459,9788,3836,extinction risk,6,our,2022-05-18,1
+19376,1930,1895,decline,6,ok,2016-10-08,0
+4725,8787,6365,extinction risk,2,hit,2020-03-22,1
+18919,7178,954,migration anomaly,2,stock,2019-09-04,1
+2233,23121,791,extinction risk,2,evidence,2023-07-23,0
+2778,2775,3924,decline,7,plant,2020-08-26,0
+15132,27480,9997,extinction risk,2,ready,2020-06-24,1
+1291,27919,6372,migration anomaly,8,already,2020-12-07,0
+14762,20275,8319,decline,8,song,2020-06-12,0
+2208,21985,7189,migration anomaly,5,run,2018-02-16,1
+3450,28245,5946,migration anomaly,5,take,2021-07-31,0
+15250,5709,316,extinction risk,1,research,2020-11-17,1
+9510,24656,2153,migration anomaly,6,collection,2020-04-09,1
+3036,24979,1722,extinction risk,8,prove,2023-03-10,1
+16263,8583,6139,decline,1,bed,2022-02-27,1
+16818,20913,5491,migration anomaly,9,matter,2023-07-07,0
+15338,1734,2750,extinction risk,9,person,2021-11-11,0
+10183,21447,5055,migration anomaly,7,wall,2019-12-10,1
+2999,23731,6134,decline,2,religious,2017-01-11,1
+6760,28903,473,extinction risk,4,yeah,2018-03-13,0
+2266,26634,1044,extinction risk,1,rate,2020-07-05,0
+7338,18419,7687,extinction risk,1,water,2024-03-24,0
+10677,23657,7611,extinction risk,3,message,2017-11-09,1
+4506,28308,6788,decline,5,service,2023-03-30,1
+18427,16481,2808,migration anomaly,4,such,2022-12-27,0
+19202,27501,2986,decline,4,always,2017-09-25,0
+6693,20724,7546,decline,7,wonder,2018-01-20,0
+14802,14678,6452,extinction risk,7,allow,2023-12-08,0
+14031,7113,7975,extinction risk,7,control,2021-11-08,1
+3107,11824,4132,extinction risk,3,strategy,2024-07-20,0
+222,24721,9306,decline,9,imagine,2019-06-09,1
+18357,23468,7661,migration anomaly,7,natural,2022-01-31,1
+11826,15199,1900,extinction risk,6,wide,2018-06-02,1
+3051,27513,6909,decline,1,who,2023-03-08,1
+4286,19917,3088,extinction risk,5,quite,2022-09-07,1
+17542,15686,6012,decline,4,increase,2022-02-20,0
+12247,5170,1406,migration anomaly,3,fine,2020-07-15,1
+211,4380,2360,migration anomaly,6,information,2019-10-21,0
+18239,7103,5945,extinction risk,8,show,2020-06-12,1
+1912,8112,4387,decline,8,responsibility,2024-07-26,1
+500,9658,5131,decline,9,peace,2020-07-13,1
+5000,4060,5846,migration anomaly,2,return,2022-09-28,1
+17918,4148,7773,migration anomaly,1,set,2020-12-04,0
+17267,5939,2617,migration anomaly,1,pretty,2019-05-09,0
+8749,7602,2126,migration anomaly,5,offer,2019-09-21,0
+13684,11458,2849,decline,5,analysis,2020-07-04,0
+181,4689,1111,migration anomaly,9,what,2017-07-21,0
+18927,23767,993,migration anomaly,7,air,2022-10-08,1
+13685,3702,1438,extinction risk,1,sport,2024-09-11,1
+12001,20604,9781,decline,7,win,2018-12-30,1
+18843,821,1145,extinction risk,7,open,2021-02-14,0
+11795,7363,8430,migration anomaly,9,red,2017-03-11,1
+7268,15331,8497,decline,1,law,2020-12-28,1
+2421,17854,3417,migration anomaly,4,bad,2023-09-05,0
+15826,23915,812,migration anomaly,4,blood,2019-05-06,0
+18203,27741,4124,extinction risk,4,similar,2019-05-03,0
+15635,28973,9634,extinction risk,3,American,2019-02-22,1
+14889,8093,4402,decline,5,final,2019-11-22,0
+467,5375,2644,extinction risk,1,trouble,2020-03-05,1
+15058,15747,4051,migration anomaly,4,newspaper,2019-06-07,0
+60,25006,8463,decline,2,plan,2018-07-03,1
+4203,9975,2108,migration anomaly,6,some,2023-11-10,1
+18077,451,8130,migration anomaly,2,industry,2021-12-30,0
+7485,7679,42,extinction risk,9,tonight,2021-02-21,1
+1581,7023,544,migration anomaly,2,full,2017-08-07,0
+7285,22440,8060,extinction risk,3,claim,2023-10-16,1
+19828,19411,8158,extinction risk,7,smile,2023-07-27,0
+16234,5284,6315,migration anomaly,4,him,2017-11-29,0
+9394,26414,9408,migration anomaly,7,price,2023-06-12,1
+2699,16568,2758,migration anomaly,3,your,2018-01-29,0
+4565,8434,991,extinction risk,1,north,2024-02-12,1
+11404,26469,6104,migration anomaly,8,water,2020-07-09,0
+4200,9403,6909,extinction risk,2,religious,2024-09-09,0
+19839,6149,1686,migration anomaly,1,mean,2018-02-12,0
+14903,1822,7074,extinction risk,2,benefit,2022-03-12,0
+7158,21565,1145,migration anomaly,4,authority,2023-05-01,0
+2974,1531,316,extinction risk,9,happen,2019-07-28,0
+7842,19541,4323,migration anomaly,5,age,2020-02-12,0
+14767,6555,1092,decline,7,fear,2017-01-11,1
+13635,10200,8672,migration anomaly,6,identify,2021-09-09,1
+7696,15710,3828,extinction risk,3,than,2018-12-24,1
+5935,28749,6512,extinction risk,6,detail,2023-06-22,0
+13876,21105,9857,migration anomaly,6,gas,2016-09-21,1
+17226,29832,8909,migration anomaly,5,magazine,2018-12-13,1
+5216,18244,603,migration anomaly,4,behind,2023-01-23,0
+11433,15774,2363,migration anomaly,1,find,2024-05-10,0
+11166,27955,3406,migration anomaly,3,stock,2016-09-20,1
+11366,10091,3292,migration anomaly,3,particular,2017-03-02,0
+6627,8599,1247,decline,8,model,2020-05-28,1
+3596,27246,5514,migration anomaly,8,fund,2018-09-04,0
+13086,9908,4592,extinction risk,7,military,2021-03-10,0
+5273,19125,4665,decline,9,risk,2017-11-25,1
+5628,15569,2498,migration anomaly,9,various,2017-03-14,1
+12011,20226,6566,migration anomaly,6,realize,2021-09-08,1
+14842,2724,4076,extinction risk,9,west,2017-02-13,0
+10073,9694,67,decline,9,suddenly,2022-07-20,0
+14752,16333,8616,migration anomaly,5,force,2019-04-08,0
+7325,17147,7063,extinction risk,3,center,2024-07-21,0
+8633,10136,7339,migration anomaly,1,father,2019-04-01,0
+14109,7790,3317,extinction risk,6,item,2019-03-06,0
+1298,18687,1730,migration anomaly,6,onto,2017-12-15,1
+10367,24677,9429,decline,2,manager,2019-08-10,0
+13249,12641,3085,extinction risk,5,short,2022-02-22,1
+201,1227,1520,decline,7,huge,2018-06-29,1
+1457,17823,4451,decline,4,soon,2017-08-15,0
+10560,2796,5688,migration anomaly,8,fish,2019-12-18,1
+9801,23996,7759,decline,1,social,2023-07-01,1
+8454,22754,1932,extinction risk,1,draw,2023-05-09,1
+9652,7781,9241,decline,7,mind,2022-08-10,1
+8893,13242,3919,extinction risk,2,yes,2022-08-22,0
+18545,5136,5153,extinction risk,9,leave,2020-10-15,1
+10264,27897,2185,migration anomaly,5,newspaper,2021-08-25,1
+1203,27852,8975,migration anomaly,6,Mr,2022-11-19,1
+15968,5491,7792,extinction risk,7,husband,2021-01-19,1
+3644,9206,4146,extinction risk,4,alone,2018-12-01,1
+10991,28111,1854,decline,7,read,2024-04-24,1
+10724,25528,8603,decline,8,end,2021-02-03,0
+10357,7181,7482,extinction risk,1,capital,2019-03-25,0
+3129,10940,7625,decline,7,firm,2023-03-05,1
+4352,22589,2509,extinction risk,9,war,2024-01-11,1
+19403,13954,386,decline,4,various,2020-10-24,0
+15879,204,1272,migration anomaly,4,last,2024-04-21,1
+3012,8334,3227,migration anomaly,2,report,2021-06-11,0
+5091,19923,8772,migration anomaly,4,alone,2021-03-30,0
+17108,13659,9257,extinction risk,5,husband,2018-05-13,0
+2622,14523,3138,migration anomaly,5,war,2017-05-02,1
+1535,22655,4647,migration anomaly,5,alone,2023-12-06,0
+18179,789,7698,migration anomaly,8,center,2020-08-20,1
+3837,4602,5010,extinction risk,3,call,2018-01-20,0
+17767,19801,8397,extinction risk,3,represent,2019-07-06,1
+11521,325,8843,extinction risk,2,table,2020-03-22,1
+16081,12006,5709,migration anomaly,5,gas,2023-11-03,1
+15860,1903,3406,decline,1,attorney,2022-01-27,0
+8551,12689,4695,migration anomaly,4,out,2017-11-24,0
+15663,13879,4199,extinction risk,1,carry,2018-09-18,0
+5130,4587,3332,migration anomaly,5,bank,2019-01-26,0
+14009,9098,7069,migration anomaly,3,student,2024-10-01,0
+3353,21985,6082,migration anomaly,4,data,2019-06-22,1
+13455,13025,4137,decline,9,so,2020-01-28,1
+13759,11927,7481,migration anomaly,5,ask,2023-01-10,0
+4904,28395,3664,decline,9,class,2023-05-23,0
+2931,19191,5114,migration anomaly,8,since,2018-02-13,0
+1088,8947,730,migration anomaly,7,for,2024-04-06,0
+15245,22047,7019,migration anomaly,3,prove,2018-04-10,1
+12089,24203,2015,extinction risk,9,spring,2020-12-11,0
+4885,17465,3647,decline,4,interview,2024-02-24,0
+14634,13902,9611,decline,3,end,2019-12-15,1
+7948,21313,6455,migration anomaly,5,half,2023-03-14,1
+16824,12741,7026,decline,2,husband,2023-03-01,1
+15820,9597,4536,extinction risk,3,father,2017-06-26,0
+5392,11301,9381,migration anomaly,4,it,2024-05-29,1
+7246,10284,7036,migration anomaly,3,them,2023-06-01,1
+15683,25815,525,decline,1,quickly,2020-07-23,0
+6280,5292,3548,extinction risk,3,sense,2020-10-17,0
+5195,5531,3789,decline,4,feel,2017-08-06,1
+14223,24364,8219,migration anomaly,9,brother,2024-03-30,1
+17122,2451,9198,decline,8,your,2018-11-21,0
+19673,5632,6875,extinction risk,9,floor,2017-09-03,1
+17186,20713,138,decline,2,according,2022-06-27,1
+1730,11630,570,extinction risk,7,but,2024-05-29,1
+19915,12465,6859,decline,2,national,2020-09-19,0
+19842,1274,8649,migration anomaly,3,community,2020-03-15,0
+13337,6326,7127,migration anomaly,3,fish,2020-02-13,0
+3311,18888,3227,decline,3,thousand,2020-05-23,1
+12572,2634,396,migration anomaly,6,down,2016-08-05,1
+3416,7528,3544,decline,6,can,2019-01-11,0
+5862,23651,2452,decline,4,listen,2023-08-31,1
+15238,11580,7143,decline,7,school,2022-12-22,1
+6260,199,7884,decline,4,black,2022-05-19,1
+9620,10601,3129,decline,8,too,2020-05-22,0
+5864,6000,1061,decline,3,today,2019-10-25,1
+9807,413,6778,extinction risk,3,window,2020-06-06,1
+5850,2022,8849,decline,5,have,2017-11-02,1
+2755,15341,890,migration anomaly,9,something,2022-02-07,1
+13644,18463,4343,migration anomaly,2,defense,2020-08-06,1
+10193,28963,3358,decline,5,decide,2022-08-16,1
+8036,26892,5993,migration anomaly,1,join,2018-03-22,1
+16837,12196,3184,decline,7,trial,2018-12-03,0
+15028,1083,3246,migration anomaly,9,arrive,2018-03-24,0
+10762,3508,1512,migration anomaly,1,wonder,2020-03-05,0
+7376,15835,2847,decline,8,idea,2021-09-16,1
+10710,4728,5901,extinction risk,1,wife,2016-11-19,1
+5999,27610,7171,decline,8,focus,2020-03-14,0
+12265,15048,3255,decline,4,theory,2018-07-21,1
+19734,19481,7389,decline,4,president,2023-08-06,1
+19733,9485,2234,migration anomaly,6,sometimes,2021-04-06,0
+1283,12154,7991,migration anomaly,2,painting,2020-09-12,0
+5291,29244,6721,migration anomaly,7,front,2022-06-24,0
+10785,3665,2689,migration anomaly,6,another,2018-01-30,1
+11068,1554,7248,migration anomaly,1,once,2023-07-22,1
+19689,11172,4392,migration anomaly,3,before,2017-01-06,0
+4022,11604,792,migration anomaly,7,perform,2017-04-11,1
+16142,4826,5827,decline,3,protect,2022-02-19,0
+6827,3972,5328,extinction risk,5,many,2018-03-23,1
+18362,25243,3247,decline,9,employee,2016-11-15,1
+12085,11925,7473,migration anomaly,3,interview,2019-10-08,1
+11052,11966,4663,migration anomaly,3,guess,2023-04-23,0
+8332,2583,5021,migration anomaly,4,be,2023-01-29,0
+10079,5230,6929,decline,4,national,2023-01-24,0
+8994,8934,9789,migration anomaly,6,news,2021-10-08,1
+9819,27106,8959,decline,6,authority,2017-07-17,0
+16875,11622,7906,decline,6,short,2021-03-09,1
+10647,12458,2721,decline,4,newspaper,2019-09-20,1
+13994,22149,8984,decline,6,also,2016-08-16,0
+19990,12790,7556,decline,6,huge,2022-11-22,1
+9711,27588,2757,extinction risk,9,hotel,2022-05-03,0
+6897,5537,5634,extinction risk,7,him,2019-01-02,0
+15371,21703,9304,decline,2,resource,2016-08-29,1
+11680,11983,2142,migration anomaly,8,city,2017-06-26,1
+8963,25329,1752,extinction risk,8,year,2023-07-24,1
+5475,25040,1502,extinction risk,9,place,2023-05-29,0
+6403,16917,568,extinction risk,1,carry,2021-12-06,0
+3726,18139,2365,migration anomaly,4,respond,2016-12-09,1
+3740,11067,3102,extinction risk,4,half,2022-02-16,1
+10222,27053,2015,migration anomaly,9,machine,2021-05-17,1
+13085,11309,1648,extinction risk,7,these,2024-05-19,1
+8733,11411,5556,migration anomaly,6,for,2021-08-04,1
+12492,13162,2266,extinction risk,8,first,2018-01-05,0
+6776,5466,5748,extinction risk,2,goal,2019-06-19,1
+19981,4003,7916,migration anomaly,8,responsibility,2018-12-26,1
+4292,27489,5705,migration anomaly,4,bad,2023-09-15,0
+3580,20140,605,decline,7,hair,2017-09-04,1
+12569,9392,8937,migration anomaly,6,friend,2023-01-25,0
+929,28209,8611,extinction risk,4,about,2017-01-01,0
+6530,3753,6237,extinction risk,9,space,2021-05-19,0
+3845,7879,6126,decline,5,kid,2022-11-02,1
+18144,1996,5256,migration anomaly,7,represent,2023-08-12,0
+10868,28124,1066,decline,4,member,2024-04-12,0
+17780,21560,1479,decline,2,my,2017-02-12,1
+17401,4845,7458,extinction risk,7,black,2018-04-14,0
+6149,11212,4354,decline,1,when,2022-07-18,0
+8320,19723,2341,migration anomaly,7,but,2021-01-10,0
+1816,4081,8088,migration anomaly,7,huge,2022-04-12,1
+6073,26349,6448,migration anomaly,6,dog,2021-09-26,0
+9301,865,3925,extinction risk,4,once,2019-07-19,1
+11848,15720,1258,migration anomaly,9,prevent,2022-03-02,1
+19588,22689,184,extinction risk,8,water,2019-07-05,0
+9458,4560,8511,migration anomaly,3,many,2022-10-30,1
+5834,29937,9632,extinction risk,3,mention,2017-11-28,1
+19265,29064,7945,extinction risk,1,all,2023-03-30,0
+15022,18511,4978,extinction risk,4,account,2024-09-10,1
+14378,18194,3135,decline,1,by,2018-04-08,1
+8883,3674,676,decline,2,sit,2023-07-17,1
+14305,3380,5866,extinction risk,8,power,2020-02-23,0
+10490,29980,5801,decline,6,east,2016-10-19,0
+11886,12176,416,extinction risk,9,list,2024-05-30,0
+14219,22401,6946,extinction risk,5,black,2018-11-30,0
+5904,26502,4127,decline,8,evening,2019-05-09,1
+7665,14748,9018,decline,4,inside,2017-03-24,1
+14010,20558,2946,decline,2,appear,2016-09-05,1
+2130,16943,2589,extinction risk,4,consider,2017-09-15,1
+19863,29756,8875,extinction risk,3,bad,2020-11-16,1
+7780,26002,7854,decline,1,single,2021-06-14,1
+2741,7510,9201,migration anomaly,7,scene,2016-10-19,1
+17471,26295,8215,decline,6,grow,2019-03-19,1
+8814,7575,6350,extinction risk,7,under,2019-04-08,1
+15173,18042,9012,decline,6,employee,2017-09-27,1
+10780,588,6524,extinction risk,3,capital,2018-04-19,1
+1351,5281,9682,extinction risk,6,trouble,2024-02-16,0
+9059,16821,4541,migration anomaly,7,throw,2023-05-28,1
+13496,7189,801,extinction risk,2,seven,2023-12-11,1
+9923,20014,327,extinction risk,6,Mrs,2018-03-14,1
+1523,15775,2056,extinction risk,5,act,2022-11-02,0
+6761,16826,4491,extinction risk,1,matter,2016-08-30,0
+18863,1523,1606,extinction risk,6,various,2018-01-23,0
+2798,6884,5158,migration anomaly,7,hope,2019-01-02,1
+7041,15841,6599,migration anomaly,7,soldier,2019-03-14,0
+2993,10180,8476,extinction risk,1,poor,2020-06-28,0
+13752,15987,3159,extinction risk,6,cold,2020-01-25,0
+15060,12453,8500,migration anomaly,7,help,2019-03-07,0
+15067,1865,8066,extinction risk,4,education,2022-08-10,0
+9756,23023,3206,decline,2,of,2018-05-02,0
+9153,4267,4709,decline,8,wait,2022-10-09,0
+7458,17985,4754,extinction risk,8,sign,2024-02-26,0
+7684,3954,7721,extinction risk,9,occur,2020-12-17,0
+17822,18670,1399,extinction risk,9,model,2023-02-05,0
+10262,21529,2927,migration anomaly,5,official,2023-06-04,1
+12965,27773,7067,migration anomaly,2,realize,2023-12-02,1
+89,11097,7473,decline,6,color,2023-06-24,1
